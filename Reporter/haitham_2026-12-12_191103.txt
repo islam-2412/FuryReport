@@ -1,0 +1,674 @@
+YassinReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.0.1
+Skin      : YASSIN-FHD 1.11-r173
+Date      : 2026-12-12 19:11:02
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 0 h 42 min
+Load      : 0.52 0.55 0.57 1/254 21415
+Memory    : 1581 MB total, 962 MB available
+Swap      : 790 MB (free 790 MB)
+Flash     : 188604 MB free of 230099 MB
+CPU temp  : 44 C
+
+[TOP PROCESSES]
+top - 19:11:03 up 42 min,  1 user,  load average: 0.52, 0.55, 0.57
+Tasks: 147 total, 1 running, 138 sleep, 0 d-sleep, 0 stopped, 8 zombie
+%Cpu(s):  2.2 us,  4.4 sy,  0.0 ni, 93.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   1581.2 total,    360.0 free,    621.4 used,    631.2 buff/cache     
+MiB Swap:    790.6 total,    790.6 free,      0.0 used.    959.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+31894 root      20   0 1173416 555376  51392 S  13.9  34.3   7:33.79 enigma2
+21417 root      20   0    8676   4156   2200 R   4.6   0.3   0:00.03 top
+    1 root      20   0    1836   1428   1348 S   0.0   0.1   0:01.93 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:01.81 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.34 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:02.57 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.09 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.08 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.06 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/2
+   17 root      rt   0       0      0      0 S   0.0   0.0   0:00.09 migration+
+   18 root      20   0       0      0      0 S   0.0   0.0   0:00.08 ksoftirqd+
+
+[YASSIN LAG LOG - last start]
+19:03:37.117 STALL #708 gap=156 ms | timer-excess=56 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:37.118    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:37.118    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:37.118       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:37.847 STALL #709 gap=183 ms | timer-excess=83 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:37.847    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:37.848    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:37.848       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:38.240 STALL #710 gap=177 ms | timer-excess=77 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:38.240    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:38.240    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:38.240       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:38.842 STALL #711 gap=181 ms | timer-excess=81 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:38.842    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:38.842    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:38.842       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:39.366 STALL #712 gap=203 ms | timer-excess=103 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:39.366    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:39.366    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+19:03:39.366       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+19:03:39.838 STALL #713 gap=174 ms | timer-excess=74 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:39.838    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:39.838    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+19:03:39.839       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+19:03:40.488 STALL #714 gap=224 ms | timer-excess=124 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+19:03:40.488    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:40.488    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:40.488       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:40.838 STALL #715 gap=196 ms | timer-excess=96 ms | screen=ChannelSelection -> ChannelSelection | key=UP 38ms before last heartbeat | samples=1
+19:03:40.838    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:40.838    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:40.838       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:41.753 STALL #716 gap=279 ms | timer-excess=179 ms | screen=ChannelSelection -> ChannelSelection | key=UP 159ms before last heartbeat | samples=2
+19:03:41.753    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:41.753    observed 2/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:41.753       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:41.755    system after stall: load=0.55/0.67/0.63 MemAvailable=1020052kB SwapFree=809584kB VmRSS=514380 kB Threads=64
+19:03:41.755    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=21.5% iowait=0.0% procCPU=40.4% guiCPU=34.6%
+19:03:42.976 STALL #717 gap=308 ms | timer-excess=208 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 168ms before last heartbeat | samples=2
+19:03:42.976    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:42.976    observed 1/2: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+19:03:42.976       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+19:03:42.976    observed 1/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:42.977       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:42.979    system after stall: load=0.55/0.67/0.63 MemAvailable=1019984kB SwapFree=809584kB VmRSS=514380 kB Threads=64
+19:03:42.979    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=30.1% iowait=0.0% procCPU=55.8% guiCPU=33.7%
+19:03:43.838 STALL #718 gap=175 ms | timer-excess=75 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 1168ms before last heartbeat | samples=1
+19:03:43.838    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:43.838    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:43.838       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:44.842 STALL #719 gap=179 ms | timer-excess=79 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 178ms after last heartbeat | samples=1
+19:03:44.842    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:44.842    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:44.842       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:45.185 STALL #720 gap=154 ms | timer-excess=54 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 221ms before last heartbeat | samples=0
+19:03:45.185    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:45.853 STALL #721 gap=178 ms | timer-excess=78 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 821ms before last heartbeat | samples=1
+19:03:45.853    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:45.853    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:45.853       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:46.333 STALL #722 gap=171 ms | timer-excess=71 ms | screen=ChannelSelection -> ChannelSelection | key=LEFT 131ms before last heartbeat | samples=0
+19:03:46.334    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:46.841 STALL #723 gap=184 ms | timer-excess=84 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 14ms after last heartbeat | samples=1
+19:03:46.841    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:46.842    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:46.842       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:47.440 STALL #724 gap=211 ms | timer-excess=111 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 583ms before last heartbeat | samples=0
+19:03:47.440    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:47.838 STALL #725 gap=178 ms | timer-excess=78 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 983ms before last heartbeat | samples=1
+19:03:47.838    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:47.839    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+19:03:47.839       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+19:03:48.843 STALL #726 gap=178 ms | timer-excess=78 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 436ms before last heartbeat | samples=1
+19:03:48.843    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:48.843    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:48.844       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:49.816 STALL #727 gap=280 ms | timer-excess=180 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 1333ms before last heartbeat | samples=0
+19:03:49.816    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:49.824    system after stall: load=0.55/0.66/0.63 MemAvailable=1020600kB SwapFree=809584kB VmRSS=514380 kB Threads=63
+19:03:49.824    recent CPU/IO (background window, not per-call): window=1.12s sysBusy=14.3% iowait=0.0% procCPU=52.5% guiCPU=35.6%
+19:03:50.801 STALL #728 gap=174 ms | timer-excess=74 ms | screen=ChannelSelection -> ChannelSelection | key=DOWN 2433ms before last heartbeat | samples=0
+19:03:50.801    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:51.159 STALL #729 gap=320 ms | timer-excess=220 ms | screen=ChannelSelection -> ChannelSelection | key=OK 125ms after last heartbeat | samples=2
+19:03:51.159    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:51.159    observed 1/2: plugin Extensions/IPAudio7 [image/other] at timeshift.py:37 play
+19:03:51.159       leaf: Navigation.py:293 dispatchEvent | chain: ChannelSelection.zap > Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > timeshift.play > Navigation.playService > Navigation.dispatchEvent
+19:03:51.159    observed 1/2: component ServiceEventTracker [image/other] at ServiceEventTracker.py:83 event
+19:03:51.159       leaf: Screens/VolumeControl.py:378 eventStart | chain: BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > timeshift.play > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > VolumeControl.eventStart
+19:03:51.161    system after stall: load=0.55/0.66/0.63 MemAvailable=1021008kB SwapFree=809584kB VmRSS=514416 kB Threads=63
+19:03:51.161    observed during stall: GUI state=S wchan=0
+19:03:51.161    recent CPU/IO (background window, not per-call): window=1.12s sysBusy=9.3% iowait=0.0% procCPU=26.7% guiCPU=16.9%
+19:03:53.800 STALL #730 gap=295 ms | timer-excess=195 ms | screen=ChannelSelection -> InfoBar | key=OK 883ms before last heartbeat | samples=2
+19:03:53.800    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:53.801    observed 1/2: enigma native or unclassified (not proven) [image/other] at Navigation.py:293 dispatchEvent
+19:03:53.801       leaf: Navigation.py:293 dispatchEvent | chain: base.run > base.mainLoop > Navigation.dispatchEvent
+19:03:53.801    observed 1/2: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+19:03:53.801       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+19:03:53.810    system after stall: load=0.55/0.66/0.63 MemAvailable=1030236kB SwapFree=809584kB VmRSS=507044 kB Threads=61
+19:03:53.810    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=11.1% iowait=0.0% procCPU=40.1% guiCPU=15.6%
+19:03:55.071 STALL #731 gap=340 ms | timer-excess=240 ms | screen=InfoBar -> InfoBar | key=OK 2376ms before last heartbeat | samples=0
+19:03:55.071    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:03:55.075    system after stall: load=0.50/0.65/0.63 MemAvailable=1028076kB SwapFree=809584kB VmRSS=507044 kB Threads=60
+19:03:55.075    recent CPU/IO (background window, not per-call): window=1.08s sysBusy=11.9% iowait=0.0% procCPU=36.2% guiCPU=28.8%
+19:03:56.342 STALL #732 gap=289 ms | timer-excess=189 ms | screen=InfoBar -> InfoBar | key=OK 3676ms before last heartbeat | samples=2
+19:03:56.343    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:56.343    observed 2/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:56.343       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:56.344    system after stall: load=0.50/0.65/0.63 MemAvailable=1028016kB SwapFree=809584kB VmRSS=507044 kB Threads=60
+19:03:56.344    observed during stall: GUI state=S wchan=futex_wait_queue_me
+19:03:56.345    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=7.5% iowait=0.0% procCPU=17.5% guiCPU=10.7%
+19:03:57.600 STALL #733 gap=339 ms | timer-excess=239 ms | screen=InfoBar -> InfoBar | key=OK 4876ms before last heartbeat | samples=2
+19:03:57.600    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:57.601    observed 1/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:57.601       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:57.601    observed 1/2: renderer yassinBackdropX [SKIN] at yassinBackdropX.py:1040 _onWaitBackdrop
+19:03:57.601       leaf: <frozen genericpath>:19 exists | chain: base.run > base.mainLoop > yassinBackdropX._onWaitBackdrop
+19:03:57.601       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/yassinBackdropX.py:1040 _onWaitBackdrop
+19:03:57.603    system after stall: load=0.50/0.65/0.63 MemAvailable=1027804kB SwapFree=809584kB VmRSS=507044 kB Threads=60
+19:03:57.603    observed during stall: GUI state=S wchan=futex_wait_queue_me
+19:03:57.603    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=13.2% iowait=0.0% procCPU=38.9% guiCPU=31.2%
+19:03:58.679 STALL #734 gap=197 ms | timer-excess=97 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:03:58.679    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:58.679    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:58.679       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:58.720 STALL #735 gap=174 ms | timer-excess=74 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:03:58.720    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:58.720    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:58.720       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:03:59.557 STALL #736 gap=191 ms | timer-excess=91 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:03:59.557    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:59.557    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:59.557       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:03:59.840 STALL #737 gap=189 ms | timer-excess=89 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:03:59.840    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:03:59.840    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:03:59.840       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+19:04:00.563 STALL #738 gap=207 ms | timer-excess=107 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:04:00.563    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:00.564    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+19:04:00.564       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+19:04:07.635 STALL #739 gap=151 ms | timer-excess=51 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:04:07.635    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:07.635    observed 1/1: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:04:07.635       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:04:24.990 STALL #740 gap=158 ms | timer-excess=58 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+19:04:24.990    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+19:04:25.240 STALL #741 gap=165 ms | timer-excess=65 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:04:25.240    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:25.240    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:04:25.240       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:04:25.428 STALL #742 gap=181 ms | timer-excess=81 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:04:25.428    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:25.428    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:04:25.428       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:04:42.758 STALL #743 gap=210 ms | timer-excess=110 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+19:04:42.758    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:42.758    observed 1/1: library idna [image/other] at core.py:779 encode
+19:04:42.758       leaf: /usr/lib/python3.14/site-packages/idna/core.py:779 encode | chain: client._getEndpoint > client.endpointForURI > client.creatorForNetloc > _sslverify.optionsForClientTLS > _sslverify.__init__ > _idna._idnaBytes > core.encode
+19:04:43.277 STALL #744 gap=311 ms | timer-excess=211 ms | screen=InfoBar -> InfoBar | key=- | samples=3
+19:04:43.277    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:43.277    observed 2/3: library openssl [image/other] at SSL.py:2307 send
+19:04:43.278       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2307 send | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._unbufferPendingWrites > tls._write > SSL.send
+19:04:43.278       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:04:43.278    observed 1/3: library service_identity [image/other] at hazmat.py:170 from_bytes
+19:04:43.278       leaf: <attrs generated methods service_identity.hazmat.DNSPattern>:22 __init__ | chain: tls._checkHandshakeStatus > SSL.do_handshake > SSL.wrapper > _sslverify.verifyCallback > pyopenssl.extract_patterns > cryptography.extract_patterns > hazmat.from_bytes
+19:04:43.278       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:04:43.280    system after stall: load=0.37/0.60/0.61 MemAvailable=1030972kB SwapFree=809584kB VmRSS=506860 kB Threads=61
+19:04:43.280    observed during stall: GUI state=S wchan=0
+19:04:43.280    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=3.5% iowait=0.0% procCPU=11.0% guiCPU=10.0%
+19:04:50.868 STALL #745 gap=211 ms | timer-excess=111 ms | screen=InfoBar -> InfoBar | key=- | samples=2
+19:04:50.868    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:04:50.868    observed 2/2: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:04:50.868       leaf: /usr/lib/python3.14/weakref.py:105 remove | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:05:18.446 ---- slow screens/actions (count / total timer excess / max excess) ----
+19:05:18.446    460x   45016 ms  max   249 ms  ChannelSelection | -
+19:05:18.446     92x   15368 ms  max   942 ms  InfoBar | -
+19:05:18.446     13x    7535 ms  max  3006 ms  FavTeamToast | -
+19:05:18.446     38x    4952 ms  max   323 ms  ChannelSelection | DOWN
+19:05:18.446     28x    4162 ms  max   301 ms  InfoBar | EPG
+19:05:18.446     20x    3387 ms  max   444 ms  InfoBar | UP
+19:05:18.446     25x    3318 ms  max   254 ms  ChannelSelection | OK
+19:05:18.446     13x    3179 ms  max  1075 ms  GoalToast | EXIT
+19:05:18.446     22x    2695 ms  max   256 ms  InfoBar | OK
+19:05:18.446      5x    1687 ms  max   736 ms  FavTeamToast | EXIT
+19:05:34.145 STALL #746 gap=189 ms | timer-excess=89 ms | screen=PluginBrowser [PluginBrowserGrid] -> PluginBrowser [PluginBrowserGrid] | key=RIGHT 526ms before last heartbeat | samples=1
+19:05:34.145    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:05:34.145    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:05:34.145       leaf: /usr/lib/python3.14/weakref.py:105 remove | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:05:34.752 STALL #747 gap=294 ms | timer-excess=194 ms | screen=PluginBrowser [PluginBrowserGrid] -> GoalToast | key=RIGHT 1039ms before last heartbeat | samples=2
+19:05:34.752    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:05:34.752    observed 1/2: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:05:34.752       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:05:34.752    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:05:34.752       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:05:34.755    system after stall: load=0.38/0.56/0.60 MemAvailable=1028580kB SwapFree=809584kB VmRSS=508760 kB Threads=60
+19:05:34.755    observed during stall: GUI state=R wchan=0
+19:05:34.755    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=47.2% iowait=0.0% procCPU=99.4% guiCPU=83.5%
+19:05:56.919 FREEZE #748 gap=1693 ms | timer-excess=1593 ms | screen=IPAudioProMain -> IPAudioProMain | key=key164 96ms after last heartbeat | samples=1
+19:05:56.920    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:05:56.920    observed 1/1: enigma native or unclassified (not proven) [image/other] at Navigation.py:293 dispatchEvent
+19:05:56.920       leaf: Navigation.py:293 dispatchEvent | chain: base.run > base.mainLoop > ActionMap.action > Navigation.dispatchEvent
+19:05:56.930    system after stall: load=0.27/0.53/0.59 MemAvailable=1002976kB SwapFree=809584kB VmRSS=537152 kB Threads=65
+19:05:56.930    recent CPU/IO (background window, not per-call): window=1.93s sysBusy=8.1% iowait=0.0% procCPU=12.9% guiCPU=7.8%
+19:06:09.415 FREEZE still blocked 953 ms | last screen=IPAudioProMain | load=0.29/0.52/0.58 MemAvailable=993664kB SwapFree=809584kB VmRSS=547272 kB Threads=63
+19:06:09.415    GUI.STACK /usr/lib/python3.14/json/decoder.py:361 raw_decode > /usr/lib/python3.14/json/decoder.py:345 decode > /usr/lib/python3.14/json/__init__.py:352 loads > /usr/lib/enigma2/python/Plugins/Extensions/SimplySports/plugin.py:12977 on_live_summary > /usr/lib/python3.14/site-packages/twisted/internet/defer.py:1082 _runCallbacks
+19:06:09.416    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/defer.py:988 _startRunCallbacks > /usr/lib/python3.14/site-packages/twisted/internet/defer.py:881 callback > /usr/lib/python3.14/site-packages/twisted/web/client.py:257 connectionLost > /usr/lib/python3.14/site-packages/twisted/protocols/policies.py:114 connectionLost > /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:420 connectionLost
+19:06:09.416    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:331 connectionLost > /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:524 connectionLost > /usr/lib/python3.14/site-packages/twisted/internet/posixbase.py:112 _disconnectSelectable > /usr/lib/enigma2/python/e2reactor.py:209 _doReadOrWrite > /usr/lib/python3.14/site-packages/twisted/python/context.py:81 callWithContext
+19:06:09.416    GUI.STACK /usr/lib/python3.14/site-packages/twisted/python/context.py:116 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/log.py:81 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/log.py:97 callWithLogger > /usr/lib/enigma2/python/e2reactor.py:173 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/base.py:697 mainLoop
+19:06:09.416    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/base.py:686 run > /usr/lib/enigma2/python/StartEnigma.py:701 runReactor > /usr/lib/enigma2/python/StartEnigma.py:530 runScreenTest > /usr/lib/enigma2/python/StartEnigma.py:1023 <module>
+19:06:09.448    thread 1  yassin-boxinfo: converter yassinBoxInfo [SKIN] at yassinBoxInfo.py:169 _box_worker
+19:06:09.448    thread 2  FuryEpgTranslate-1: converter YassinEpgEvent [SKIN] at YassinEpgEvent.py:87 _translate_dispatch_worker
+19:06:09.448    thread 3  FuryEpgTranslate-0: converter YassinEpgEvent [SKIN] at YassinEpgEvent.py:87 _translate_dispatch_worker
+19:06:09.448    thread 4  yassinPosterX-Prefetch: renderer yassinPosterX [SKIN] at yassinPosterX.py:619 _prefetch_bg_loop
+19:06:09.448    thread 5  YassinMovieInfo-1: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+19:06:09.448    thread 6  YassinMovieInfo-0: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+19:06:09.551 FREEZE #749 gap=1065 ms | timer-excess=965 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=2
+19:06:09.551    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:09.551    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:06:09.551       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:06:09.551    observed 1/2: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:06:09.551       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:06:09.558    system after stall: load=0.29/0.52/0.58 MemAvailable=993664kB SwapFree=809584kB VmRSS=547272 kB Threads=63
+19:06:09.559    observed during stall: GUI state=R wchan=0
+19:06:09.559    recent CPU/IO (background window, not per-call): window=1.37s sysBusy=30.8% iowait=0.0% procCPU=98.1% guiCPU=87.9%
+19:06:09.782 STALL #750 gap=173 ms | timer-excess=73 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:09.782    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:09.782    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:06:09.782       leaf: /usr/lib/python3.14/json/decoder.py:346 decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:06:10.357 STALL #751 gap=156 ms | timer-excess=56 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:10.357    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:10.357    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:06:10.357       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:06:48.566 STALL #752 gap=237 ms | timer-excess=137 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:48.567    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:48.567    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:11311 _start_adjacent_fetch
+19:06:48.567       leaf: /usr/lib/python3.14/_strptime.py:812 _strptime_datetime_datetime | chain: base.run > base.mainLoop > base.runUntilCurrent > plugin._fire_batch_request > plugin._start_adjacent_fetch
+19:06:48.901 STALL #753 gap=218 ms | timer-excess=118 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:48.901    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:48.901    observed 1/1: library openssl [image/other] at SSL.py:2486 do_handshake
+19:06:48.901       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+19:06:48.901       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:06:49.071 STALL #754 gap=165 ms | timer-excess=65 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:49.071    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:49.071    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:3656 log_dbg
+19:06:49.072       leaf: /usr/lib/python3.14/logging/handlers.py:200 shouldRollover | chain: defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.process_events_data > plugin.ensure_processing_active > plugin.do_lazy_process > plugin._run_lazy_process_events_data > plugin.log_dbg
+19:06:49.577 STALL #755 gap=179 ms | timer-excess=79 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:49.577    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:49.578    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:06:49.578       leaf: /usr/lib/python3.14/weakref.py:105 remove | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:06:49.896 STALL #756 gap=209 ms | timer-excess=109 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:06:49.896    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:06:49.896    observed 1/1: enigma native or unclassified (not proven) [image/other] at defer.py:1082 _runCallbacks
+19:06:49.896       leaf: /usr/lib/python3.14/site-packages/twisted/internet/defer.py:1082 _runCallbacks | chain: tcp.connectionLost > tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks
+19:07:18.483 ---- slow screens/actions (count / total timer excess / max excess) ----
+19:07:18.483    460x   45016 ms  max   249 ms  ChannelSelection | -
+19:07:18.483     92x   15368 ms  max   942 ms  InfoBar | -
+19:07:18.483     13x    7535 ms  max  3006 ms  FavTeamToast | -
+19:07:18.484     38x    4952 ms  max   323 ms  ChannelSelection | DOWN
+19:07:18.484     28x    4162 ms  max   301 ms  InfoBar | EPG
+19:07:18.484     20x    3387 ms  max   444 ms  InfoBar | UP
+19:07:18.484     25x    3318 ms  max   254 ms  ChannelSelection | OK
+19:07:18.484     13x    3179 ms  max  1075 ms  GoalToast | EXIT
+19:07:18.484     22x    2695 ms  max   256 ms  InfoBar | OK
+19:07:18.484      5x    1687 ms  max   736 ms  FavTeamToast | EXIT
+19:07:20.230 STALL #757 gap=163 ms | timer-excess=63 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:07:20.230    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:07:20.230    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+19:07:20.230       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+19:07:20.886 STALL #758 gap=196 ms | timer-excess=96 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:07:20.886    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:07:20.887    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:07:20.887       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:07:29.521 STALL #759 gap=237 ms | timer-excess=137 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:07:29.522    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:07:29.522    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:07:29.522       leaf: /usr/lib/python3.14/json/decoder.py:346 decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:08:00.694 STALL #760 gap=168 ms | timer-excess=68 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:08:00.694    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:08:00.694    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:11506 _fire_batch_request
+19:08:00.694       leaf: /usr/lib/python3.14/site-packages/twisted/internet/_sslverify.py:82 _getExcludedTLSProtocols | chain: client._getEndpoint > client.endpointForURI > client.creatorForNetloc > _sslverify.optionsForClientTLS > deprecate.wrapped > _sslverify.__init__ > _sslverify._getExcludedTLSProtocols
+19:08:10.958 STALL #761 gap=170 ms | timer-excess=70 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:08:10.959    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:08:10.959    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:08:10.959       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:08:35.693 STALL #762 gap=163 ms | timer-excess=63 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:08:35.693    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:08:35.693    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:4519 parse_to_local_datetime
+19:08:35.693       leaf: Plugins/Extensions/SimplySports/plugin.py:4519 parse_to_local_datetime | chain: base.runUntilCurrent > plugin._on_isl_data > plugin.collect_batch_response_incremental > plugin.finalize_batch > plugin.build_match_snapshot_safe > plugin.build_match_snapshot > plugin.parse_to_local_datetime
+19:08:51.522 STALL #763 gap=458 ms | timer-excess=358 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:08:51.522    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:08:51.522    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+19:08:51.522       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+19:08:51.537    system after stall: load=0.42/0.47/0.55 MemAvailable=985460kB SwapFree=809584kB VmRSS=556580 kB Threads=66
+19:08:51.537    observed during stall: GUI state=S wchan=0
+19:08:51.537    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=19.9% iowait=0.0% procCPU=71.6% guiCPU=5.0%
+19:09:12.206 STALL #764 gap=366 ms | timer-excess=266 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=3
+19:09:12.207    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:12.207    observed 1/3: library idna [image/other] at core.py:464 check_label
+19:09:12.207       leaf: /usr/lib/python3.14/site-packages/idna/core.py:464 check_label | chain: _sslverify.optionsForClientTLS > _sslverify.__init__ > _idna._idnaBytes > core.encode > core.alabel > core.ulabel > core.check_label
+19:09:12.207    observed 1/3: library urllib3 [image/other] at connection.py:444 close
+19:09:12.207       leaf: /usr/lib/python3.14/socket.py:505 _real_close | chain: base.run > base.mainLoop > connectionpool._close_pool_connections > connection.close
+19:09:12.207       origin hint: network caller=/usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+19:09:12.207    observed 1/3: library openssl [image/other] at SSL.py:2307 send
+19:09:12.207       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2307 send | chain: base.mainLoop > base.runUntilCurrent > tls._scheduledFlush > tls.flush > tls.write > tls._write > SSL.send
+19:09:12.207       origin hint: network caller=/usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+19:09:12.213    system after stall: load=0.53/0.49/0.55 MemAvailable=988496kB SwapFree=809584kB VmRSS=552580 kB Threads=68
+19:09:12.213    observed during stall: GUI state=R wchan=0
+19:09:12.213    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=24.2% iowait=0.0% procCPU=84.8% guiCPU=17.8%
+19:09:12.426 STALL #765 gap=192 ms | timer-excess=92 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:09:12.426    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:12.426    observed 1/1: library openssl [image/other] at SSL.py:3072 set_connect_state
+19:09:12.426       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:3072 set_connect_state | chain: tcp.doConnect > tcp._connectDone > protocol.makeConnection > endpoints.connectionMade > tls.makeConnection > _tls_legacy.connectionFactory > SSL.set_connect_state
+19:09:12.426       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+19:09:12.655 STALL #766 gap=237 ms | timer-excess=137 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=2
+19:09:12.655    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:12.656    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:3656 log_dbg
+19:09:12.656       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.process_events_data > plugin.ensure_processing_active > plugin.do_lazy_process > plugin._run_lazy_process_events_data > plugin.log_dbg
+19:09:12.656    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:3761 log_diag
+19:09:12.656       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: _newclient._bodyDataFinished_CONNECTED > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.log_diag
+19:09:13.083 STALL #767 gap=428 ms | timer-excess=328 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=4
+19:09:13.083    evidence=repeated candidate (sampling only; not measured function duration)
+19:09:13.083    observed 3/4: library openssl [image/other] at SSL.py:2486 do_handshake
+19:09:13.084       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+19:09:13.084       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:09:13.084    observed 1/4: library openssl [image/other] at SSL.py:509 wrapper
+19:09:13.084       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:509 wrapper | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake > SSL.wrapper
+19:09:13.084       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:09:13.087    system after stall: load=0.53/0.49/0.55 MemAvailable=989168kB SwapFree=809584kB VmRSS=551644 kB Threads=66
+19:09:13.087    observed during stall: GUI state=R wchan=0
+19:09:13.087    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=24.2% iowait=0.0% procCPU=84.8% guiCPU=17.8%
+19:09:14.098 STALL #768 gap=234 ms | timer-excess=134 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:09:14.098    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:14.098    observed 1/1: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:09:14.098       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:09:14.498 STALL #769 gap=175 ms | timer-excess=75 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:09:14.498    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:14.498    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:09:14.498       leaf: /usr/lib/python3.14/weakref.py:311 remove | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:09:14.725 STALL #770 gap=245 ms | timer-excess=145 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=2
+19:09:14.725    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:14.726    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:09:14.726       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:09:14.726    observed 1/2: enigma native or unclassified (not proven) [image/other] at defer.py:1102 _runCallbacks
+19:09:14.726       leaf: /usr/lib/python3.14/site-packages/twisted/internet/defer.py:1102 _runCallbacks | chain: tcp.connectionLost > tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks
+19:09:18.522 ---- slow screens/actions (count / total timer excess / max excess) ----
+19:09:18.523    460x   45016 ms  max   249 ms  ChannelSelection | -
+19:09:18.523     92x   15368 ms  max   942 ms  InfoBar | -
+19:09:18.523     13x    7535 ms  max  3006 ms  FavTeamToast | -
+19:09:18.523     38x    4952 ms  max   323 ms  ChannelSelection | DOWN
+19:09:18.523     28x    4162 ms  max   301 ms  InfoBar | EPG
+19:09:18.523     22x    3634 ms  max   965 ms  IPAudioProMain | -
+19:09:18.523     20x    3387 ms  max   444 ms  InfoBar | UP
+19:09:18.523     25x    3318 ms  max   254 ms  ChannelSelection | OK
+19:09:18.523     13x    3179 ms  max  1075 ms  GoalToast | EXIT
+19:09:18.523     22x    2695 ms  max   256 ms  InfoBar | OK
+19:09:50.602 STALL #771 gap=258 ms | timer-excess=158 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=2
+19:09:50.602    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:50.602    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:11506 _fire_batch_request
+19:09:50.603       leaf: /usr/lib/python3.14/inspect.py:2758 kind | chain: client.request > client._getEndpoint > client.endpointForURI > client.creatorForNetloc > _sslverify.optionsForClientTLS > deprecate.wrapped > deprecate._passedSignature
+19:09:50.603    observed 1/2: plugin Extensions/SimplySports [image/other] at plugin.py:14089 _fetch_isl_data
+19:09:50.603       leaf: /usr/lib/python3.14/threading.py:369 wait | chain: base.run > base.mainLoop > base.runUntilCurrent > plugin._fire_batch_request > plugin._fetch_isl_data
+19:09:50.606    system after stall: load=0.74/0.55/0.57 MemAvailable=987068kB SwapFree=809584kB VmRSS=553828 kB Threads=66
+19:09:50.607    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=9.2% iowait=0.2% procCPU=25.4% guiCPU=4.9%
+19:09:50.932 STALL #772 gap=170 ms | timer-excess=70 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:09:50.932    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:50.933    observed 1/1: library openssl [image/other] at SSL.py:2486 do_handshake
+19:09:50.933       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+19:09:50.933       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+19:09:51.556 STALL #773 gap=157 ms | timer-excess=57 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:09:51.556    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:09:51.557    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:09:51.557       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:10:22.115 STALL #774 gap=158 ms | timer-excess=58 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:10:22.116    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:22.116    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:15863 _run_lazy_process_events_data
+19:10:22.116       leaf: /usr/lib/python3.14/weakref.py:105 remove | chain: defer._startRunCallbacks > defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.process_events_data > plugin.ensure_processing_active > plugin.do_lazy_process > plugin._run_lazy_process_events_data
+19:10:22.434 STALL #775 gap=163 ms | timer-excess=63 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:10:22.434    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:22.434    observed 1/1: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:10:22.435       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:10:22.845 STALL #776 gap=170 ms | timer-excess=70 ms | screen=IPAudioProMain -> IPAudioProMain | key=- | samples=1
+19:10:22.845    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:22.845    observed 1/1: enigma native or unclassified (not proven) [image/other] at tls.py:423 connectionLost
+19:10:22.845       leaf: /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:423 connectionLost | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > posixbase._disconnectSelectable > tcp.connectionLost > tls.connectionLost
+19:10:34.228 STALL #777 gap=162 ms | timer-excess=62 ms | screen=IPAudioProMain -> IPAudioProMain | key=key115 2241ms before last heartbeat | samples=1
+19:10:34.229    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:34.229    observed 1/1: plugin Extensions/SimplySports [image/other] at plugin.py:12977 on_live_summary
+19:10:34.229       leaf: /usr/lib/python3.14/json/decoder.py:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+19:10:49.317 STALL #778 gap=158 ms | timer-excess=58 ms | screen=InfoBar -> PluginBrowser [PluginBrowserGrid] | key=GREEN 39ms before last heartbeat | samples=1
+19:10:49.317    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:49.317    observed 1/1: component YassinCompatibility while building PluginBrowserSummary [SKIN] at YassinCompatibility.py:447 cached_read
+19:10:49.317       leaf: /usr/lib/python3.14/traceback.py:427 _get_code_position | chain: base.run > base.mainLoop > ActionMap.action > InfoBarGenerics.keySelectSubservice > YassinCompatibility.cached_read > skin.readSkin > skin.processScreen
+19:10:54.967 STALL #779 gap=237 ms | timer-excess=137 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 2961ms before last heartbeat | samples=1
+19:10:54.967    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:54.967    observed 1/1: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1658 _openHome
+19:10:54.967       leaf: enigma.py:1929 __init__ | chain: YassinCompatibility.applySkin > GUIComponent.applySkin > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.size > enigma.__init__
+19:10:57.027 STALL #780 gap=181 ms | timer-excess=81 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 57ms after last heartbeat | samples=1
+19:10:57.027    evidence=limited/mixed samples (sampling only; not measured function duration)
+19:10:57.028    observed 1/1: plugin Extensions/YassinSetup while building YassinReportScreen [SKIN] at yassinreport.py:582 openReport
+19:10:57.028       leaf: skin.py:1281 position | chain: yassinreport.openReport > Screen.applySkin > Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.position
+
+[CRASH LOGS]
+found: 16
+
+--- yassin-crash.log (2026-12-12 18:53)
+
+===== 2026-12-12 14:27:24  skin package 1.11-r169 =====
+
+===== 2026-12-12 14:33:05  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:59:29  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:02:38  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:13:12  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:22:16  skin package 1.11-r169 =====
+
+===== 2026-12-12 17:28:39  skin package 1.11-r172 =====
+
+===== 2026-12-12 17:55:17  skin package 1.11-r172 =====
+
+===== 2026-12-12 17:52:32  skin package 1.11-r172 =====
+
+===== 2026-12-12 18:46:37  skin package 1.11-r173 =====
+
+===== 2026-12-12 18:53:18  skin package 1.11-r173 =====
+
+--- 20261212-174415-enigma2-crash.log (2026-12-12 17:44)
+OpenATV Enigma2 crash log
+
+crashdate=Sat Dec 12 17:44:15 2026
+compiledate=Dec  6 2026
+skin=ThamerNavyBlue/skin.xml
+sourcedate=2026-12-06
+branch=8.0
+rev=36375+a11d109
+component=Enigma2
+
+model=vuduo4kse
+machinebuild=vuduo4kse
+imageversion=8.0.1
+imagebuild=20261211
+
+kernelcmdline=kexec=1 libata.force=1:3.0G,2:3.0G,3:3.0G rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M vmalloc=622m bmem=630m@394m bmem=383m@1665m bmem=443m@2625m kernel=duo4kse/linuxrootfs4/zImage root=/dev/sda1 rootsubdir=duo4kse/linuxrootfs4
+
+nimsockets:
+NIM Socket 0:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 0
+NIM Socket 1:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 1
+NIM Socket 2:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 2
+NIM Socket 3:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 3
+NIM Socket 4:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 4
+NIM Socket 5:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 5
+NIM Socket 6:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 6
+NIM Socket 7:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 7
+
+
+
+
+
+
+
+
+
+
+
+17:28:26.9469 [Enigma] Python path is '/usr/lib/enigma2/python'.
+17:28:26.9471 [Enigma] DVB API version 5, DVB API version minor 12.
+17:28:26.9471 [Enigma] Enigma debug level 3.
+17:28:26.9471 [Enigma] sourcedate 2026-12-06 / 8.0 36375+a11d109.
+17:28:41.6967 Traceback (most recent call last):
+17:28:41.6971   File "/usr/lib/enigma2/python/skin.py", line 2528, in processWidget
+17:28:41.6971   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+17:28:41.6972 ModuleNotFoundError: No module named 'Components.Converter.HddState'
+17:28:41.6975 
+During handling of the above exception, another exception occurred:
+
+17:28:41.6976 Traceback (most recent call last):
+17:28:41.6977   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:28:41.6978   File "/usr/lib/enigma2/python/skin.py", line 2530, in processWidget
+17:28:41.6979 skin.SkinError: [Skin] Error: Converter 'HddState' not found!
+17:28:59.3929 [eDVBPESReader] Created. Opening demux
+17:28:59.3931 [eDVBPESReader] Created. Opening demux
+17:29:10.4329 Traceback (most recent call last):
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:29:10.4334 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:37.8363 Traceback (most recent call last):
+17:40:37.8365   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:37.8366   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:37.8366 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:50.9780 Traceback (most recent call last):
+17:40:50.9783   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9784   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9785 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:40:50.9802 Traceback (most recent call last):
+17:40:50.9804   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9805   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9806 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:41:04.2933 Traceback (most recent call last):
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2937 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:41:04.2954 Traceback (most recent call last):
+17:41:04.2955   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2956   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2957 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:44:15.0728 Traceback (most recent call last):
+17:44:15.0748   File "/usr/lib/enigma2/python/StartEnigma.py", line 105, in processDelay
+    callback(*retVal)
+    ~~~~~~~~^^^^^^^^^
+17:44:15.0749   File "/usr/lib/enigma2/python/Plugins/Extensions/SimplySports/plugin.py", line 39057, in single_league_selected
+    self.monitor.set_league(idx)
+    ^^^^^^^^^^^^
+17:44:15.0750 AttributeError: 'SimpleSportsScreen' object has no attribute 'monitor'
+17:44:15.0751 [ePyObject] (PyObject_CallObject(<bound method Session.processDelay of <__main__.Session object at 0xa6b15af8>>,()) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-audiopulse - 1.0.55
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r1
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 1:2.07-r99
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-minitv - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-quadpip - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.60
+enigma2-plugin-extensions-skybluebrowser - 9.3.1
+enigma2-plugin-extensions-skyblueiptv - 13.1.3
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-smarttranslator - 2.2
+enigma2-plugin-extensions-telnet7recording - 1.1
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-settings-defaultsat - 8.0.1+git137+6b809e40+6b809e4e4d-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.1-r7
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-thamer7 - 10.8.3
+enigma2-plugin-skins-thamernavyblue - 1.1.20
+enigma2-plugin-skins-yassin-fhd - 1.11-r173
+enigma2-plugin-softcams-ncam - V16.2-r0
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1217+006a6190+006a619c45-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git438+d7c648d0+d7c648db4b-r0
+enigma2-plugin-systemplugins-bluetoothsetup - V1.0-git48+31275730+31275737d8-r1
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
