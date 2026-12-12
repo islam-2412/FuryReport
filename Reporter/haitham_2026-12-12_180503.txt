@@ -1,0 +1,668 @@
+YassinReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.0.1
+Skin      : YASSIN-FHD 1.11-r172
+Date      : 2026-12-12 18:05:02
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 1 h 22 min
+Load      : 1.62 1.40 0.97 1/232 23149
+Memory    : 1581 MB total, 1011 MB available
+Swap      : 790 MB (free 790 MB)
+Flash     : 188748 MB free of 230099 MB
+CPU temp  : 44 C
+
+[TOP PROCESSES]
+top - 18:05:03 up  1:22,  1 user,  load average: 1.62, 1.40, 0.97
+Tasks: 141 total, 1 running, 135 sleep, 0 d-sleep, 0 stopped, 5 zombie
+%Cpu(s):  3.3 us,  3.3 sy,  0.0 ni, 93.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   1581.2 total,    436.0 free,    572.1 used,    603.2 buff/cache     
+MiB Swap:    790.6 total,    790.6 free,      0.0 used.   1009.1 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 9890 root      20   0 1098636 505728  46856 S   9.3  31.2   6:47.26 enigma2
+23151 root      20   0    8676   4216   2260 R   9.3   0.3   0:00.03 top
+    1 root      20   0    1836   1400   1320 S   0.0   0.1   0:01.97 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:03.19 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:04.60 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.18 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.18 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.09 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/2
+   17 root      rt   0       0      0      0 S   0.0   0.0   0:00.18 migration+
+   18 root      20   0       0      0      0 S   0.0   0.0   0:00.08 ksoftirqd+
+   19 root      20   0       0      0      0 S   0.0   0.0   0:00.23 kworker/2+
+
+[YASSIN LAG LOG - last start]
+18:03:50.465    recent CPU/IO (background window, not per-call): window=1.68s sysBusy=26.9% iowait=0.1% procCPU=85.1% guiCPU=87.5%
+18:03:51.485 FREEZE #506 gap=1212 ms | timer-excess=1112 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:51.485    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:51.515    system after stall: load=1.78/1.32/0.91 MemAvailable=1040696kB SwapFree=809584kB VmRSS=497240 kB Threads=59
+18:03:51.515    recent CPU/IO (background window, not per-call): window=3.20s sysBusy=27.0% iowait=0.0% procCPU=86.6% guiCPU=94.4%
+18:03:51.515 STALL #507 gap=246 ms | timer-excess=146 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:51.515    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:51.557 STALL #508 gap=601 ms | timer-excess=501 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:51.557    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:51.815    system after stall: load=1.78/1.32/0.91 MemAvailable=1041508kB SwapFree=809584kB VmRSS=497240 kB Threads=59
+18:03:51.815    recent CPU/IO (background window, not per-call): window=3.20s sysBusy=27.0% iowait=0.0% procCPU=86.6% guiCPU=94.4%
+18:03:52.226 STALL #509 gap=271 ms | timer-excess=171 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:52.226    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:52.235    system after stall: load=1.78/1.32/0.91 MemAvailable=1040452kB SwapFree=809584kB VmRSS=497240 kB Threads=59
+18:03:52.236    recent CPU/IO (background window, not per-call): window=1.38s sysBusy=35.0% iowait=0.2% procCPU=102.6% guiCPU=43.4%
+18:03:52.373 STALL #510 gap=262 ms | timer-excess=162 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:52.373    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:52.388    system after stall: load=1.78/1.32/0.91 MemAvailable=1040096kB SwapFree=809584kB VmRSS=497240 kB Threads=60
+18:03:52.388    recent CPU/IO (background window, not per-call): window=1.38s sysBusy=35.0% iowait=0.2% procCPU=102.6% guiCPU=43.4%
+18:03:53.534 STALL #511 gap=533 ms | timer-excess=433 ms | screen=InfoBar -> InfoBar | key=- | samples=2
+18:03:53.535    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:03:53.535    observed 2/2: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:03:53.535       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo.getAgc > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:03:53.930    system after stall: load=1.78/1.32/0.91 MemAvailable=1041716kB SwapFree=809584kB VmRSS=497240 kB Threads=61
+18:03:53.930    recent CPU/IO (background window, not per-call): window=1.18s sysBusy=45.4% iowait=0.0% procCPU=81.1% guiCPU=65.9%
+18:03:53.930 STALL #512 gap=250 ms | timer-excess=150 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:53.930    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:54.213    system after stall: load=1.78/1.32/0.91 MemAvailable=1041716kB SwapFree=809584kB VmRSS=497304 kB Threads=61
+18:03:54.213    recent CPU/IO (background window, not per-call): window=1.18s sysBusy=45.4% iowait=0.0% procCPU=81.1% guiCPU=65.9%
+18:03:54.214 STALL #513 gap=254 ms | timer-excess=154 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:54.214    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:54.340    system after stall: load=1.78/1.32/0.91 MemAvailable=1041716kB SwapFree=809584kB VmRSS=497304 kB Threads=60
+18:03:54.340    recent CPU/IO (background window, not per-call): window=1.18s sysBusy=45.4% iowait=0.0% procCPU=81.1% guiCPU=65.9%
+18:03:54.340 STALL #514 gap=515 ms | timer-excess=415 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:54.340    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:54.731    system after stall: load=1.78/1.32/0.91 MemAvailable=1041716kB SwapFree=809584kB VmRSS=497304 kB Threads=60
+18:03:54.731    recent CPU/IO (background window, not per-call): window=1.18s sysBusy=45.4% iowait=0.0% procCPU=81.1% guiCPU=65.9%
+18:03:54.732 STALL #515 gap=247 ms | timer-excess=147 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:54.732    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:54.732 STALL #516 gap=241 ms | timer-excess=141 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:54.732    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:55.348 STALL #517 gap=503 ms | timer-excess=403 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+18:03:55.348    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:03:55.348    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+18:03:55.348       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+18:03:55.481    system after stall: load=1.78/1.32/0.91 MemAvailable=1041736kB SwapFree=809584kB VmRSS=497156 kB Threads=59
+18:03:55.481    recent CPU/IO (background window, not per-call): window=1.70s sysBusy=27.6% iowait=0.0% procCPU=109.4% guiCPU=95.9%
+18:03:55.481 STALL #518 gap=240 ms | timer-excess=140 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:55.481    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:56.568 STALL #519 gap=259 ms | timer-excess=159 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+18:03:56.568    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:03:56.569    observed 1/1: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:03:56.569       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:03:56.570    system after stall: load=1.80/1.33/0.91 MemAvailable=1041752kB SwapFree=809584kB VmRSS=497156 kB Threads=59
+18:03:56.571    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:56.571 STALL #520 gap=542 ms | timer-excess=442 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:56.571    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:56.572    system after stall: load=1.80/1.33/0.91 MemAvailable=1041752kB SwapFree=809584kB VmRSS=497156 kB Threads=59
+18:03:56.572    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:56.572 STALL #521 gap=241 ms | timer-excess=141 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:03:56.572    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:57.357 STALL #522 gap=566 ms | timer-excess=466 ms | screen=InfoBar -> InfoBar | key=DOWN 4ms after last heartbeat | samples=5
+18:03:57.357    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:03:57.357    observed 1/5: plugin Extensions/Chromium2HbbTV [image/other] at <server>:147 log
+18:03:57.357       leaf: Plugins/Extensions/Chromium2HbbTV/<server>:147 log | chain: ChannelSelection.zapCheckTimeshiftCallback > timeshift.play > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > plugin.serviceStarted > debuglog.log
+18:03:57.357    observed 1/5: plugin Extensions/IPAudio7 [image/other] at <server>:37 play
+18:03:57.357       leaf: <server>:293 dispatchEvent | chain: ChannelSelection.zap > Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > timeshift.play > Navigation.playService > Navigation.dispatchEvent
+18:03:57.357    observed 1/5: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at <server>:268 _cpu
+18:03:57.357       leaf: Components/Converter/<server>:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+18:03:57.357    observed 1/5: component ScrollLabel [image/other] at <server>:178 setText
+18:03:57.358       leaf: Components/<server>:178 setText | chain: timeshift.play > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > InfoBarGenerics.getEvent > InfoBarGenerics.setEvent > ScrollLabel.setText
+18:03:57.358    observed 1/5: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:03:57.358       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:03:57.869    system after stall: load=1.80/1.33/0.91 MemAvailable=1044056kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:03:57.869    observed during stall: GUI state=S wchan=0
+18:03:57.869    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:57.869 STALL #523 gap=253 ms | timer-excess=153 ms | screen=InfoBar -> InfoBar | key=DOWN 561ms before last heartbeat | samples=0
+18:03:57.869    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:58.303    system after stall: load=1.80/1.33/0.91 MemAvailable=1042848kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:03:58.303    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:58.303 STALL #524 gap=520 ms | timer-excess=420 ms | screen=InfoBar -> InfoBar | key=DOWN 815ms before last heartbeat | samples=0
+18:03:58.304    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:58.326    system after stall: load=1.80/1.33/0.91 MemAvailable=1042972kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:03:58.327    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:58.327 STALL #525 gap=250 ms | timer-excess=150 ms | screen=InfoBar -> InfoBar | key=DOWN 1336ms before last heartbeat | samples=0
+18:03:58.327    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:58.968    system after stall: load=1.80/1.33/0.91 MemAvailable=1042972kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:03:58.969    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:58.969 STALL #526 gap=162 ms | timer-excess=62 ms | screen=InfoBar -> InfoBar | key=DOWN 1617ms before last heartbeat | samples=0
+18:03:58.969    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:58.969 STALL #527 gap=282 ms | timer-excess=182 ms | screen=InfoBar -> InfoBar | key=DOWN 1780ms before last heartbeat | samples=0
+18:03:58.969    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:03:59.387    system after stall: load=1.80/1.33/0.91 MemAvailable=1044180kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:03:59.387    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:03:59.387 STALL #528 gap=516 ms | timer-excess=416 ms | screen=InfoBar -> InfoBar | key=DOWN 2063ms before last heartbeat | samples=0
+18:03:59.387    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:00.030    system after stall: load=1.80/1.33/0.91 MemAvailable=1044180kB SwapFree=809584kB VmRSS=497128 kB Threads=60
+18:04:00.030    recent CPU/IO (background window, not per-call): window=1.57s sysBusy=26.3% iowait=0.0% procCPU=87.5% guiCPU=77.3%
+18:04:00.030 STALL #529 gap=243 ms | timer-excess=143 ms | screen=InfoBar -> InfoBar | key=DOWN 2582ms before last heartbeat | samples=0
+18:04:00.030    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:00.030 STALL #530 gap=240 ms | timer-excess=140 ms | screen=InfoBar -> InfoBar | key=DOWN 2990ms before last heartbeat | samples=0
+18:04:00.030    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:00.727 STALL #531 gap=511 ms | timer-excess=411 ms | screen=InfoBar -> InfoBar | key=DOWN 3230ms before last heartbeat | samples=0
+18:04:00.727    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:01.018    system after stall: load=1.82/1.34/0.92 MemAvailable=1044336kB SwapFree=809584kB VmRSS=497012 kB Threads=59
+18:04:01.018    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:01.019 STALL #532 gap=266 ms | timer-excess=166 ms | screen=InfoBar -> InfoBar | key=DOWN 3743ms before last heartbeat | samples=0
+18:04:01.019    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:01.967    system after stall: load=1.82/1.34/0.92 MemAvailable=1044184kB SwapFree=809584kB VmRSS=497012 kB Threads=60
+18:04:01.967    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:01.968 STALL #533 gap=289 ms | timer-excess=189 ms | screen=InfoBar -> InfoBar | key=DOWN 4184ms before last heartbeat | samples=0
+18:04:01.968    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:02.362    system after stall: load=1.82/1.34/0.92 MemAvailable=1043992kB SwapFree=809584kB VmRSS=497012 kB Threads=61
+18:04:02.362    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:02.363 STALL #534 gap=540 ms | timer-excess=440 ms | screen=InfoBar -> InfoBar | key=DOWN 4473ms before last heartbeat | samples=0
+18:04:02.363    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:02.912    system after stall: load=1.82/1.34/0.92 MemAvailable=1042764kB SwapFree=809584kB VmRSS=497036 kB Threads=59
+18:04:02.912    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:02.912 STALL #535 gap=266 ms | timer-excess=166 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:04:02.912    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:03.059    system after stall: load=1.82/1.34/0.92 MemAvailable=1043220kB SwapFree=809584kB VmRSS=497036 kB Threads=61
+18:04:03.059    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:03.059 STALL #536 gap=244 ms | timer-excess=144 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:04:03.059    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:03.059 STALL #537 gap=564 ms | timer-excess=464 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:04:03.059    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:03.190    system after stall: load=1.82/1.34/0.92 MemAvailable=1043220kB SwapFree=809584kB VmRSS=497036 kB Threads=59
+18:04:03.190    recent CPU/IO (background window, not per-call): window=3.74s sysBusy=30.8% iowait=0.0% procCPU=102.2% guiCPU=87.2%
+18:04:03.191 STALL #538 gap=249 ms | timer-excess=149 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:04:03.191    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:03.473 STALL #539 gap=273 ms | timer-excess=173 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+18:04:03.473    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:03.501    system after stall: load=1.82/1.34/0.92 MemAvailable=1043220kB SwapFree=809584kB VmRSS=497036 kB Threads=59
+18:04:03.501    recent CPU/IO (background window, not per-call): window=3.17s sysBusy=42.4% iowait=0.0% procCPU=81.8% guiCPU=73.2%
+18:04:04.208 STALL #540 gap=224 ms | timer-excess=124 ms | screen=InfoBar -> InfoBar | key=EXIT 462ms before last heartbeat | samples=2
+18:04:04.208    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:04.208    observed 2/2: library openssl [image/other] at <server>:2356 recv
+18:04:04.208       leaf: /usr/lib/python3.14/site-packages/OpenSSL/<server>:2356 recv | chain: log.callWithContext > context.callWithContext > tcp.doRead > tcp._dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+18:04:04.209       origin hint: network caller=/usr/lib/enigma2/python/<server>:190 _doReadOrWrite
+18:04:07.157 FREEZE still blocked 1401 ms | last screen=InfoBar | load=1.83/1.35/0.93 MemAvailable=1043268kB SwapFree=809584kB VmRSS=497040 kB Threads=59
+18:04:07.157    GUI.STACK <frozen genericpath>:19 exists > /usr/lib/enigma2/python/Plugins/Extensions/SkyBlueSatPicons/<server>:972 _smart_picon_fallback > /usr/lib/enigma2/python/Plugins/Extensions/SkyBlueSatPicons/<server>:1001 _sb_getPiconName > /usr/lib/enigma2/python/Components/Renderer/<server>:119 getChannelSelectionPiconName > /usr/lib/enigma2/python/Plugins/Extensions/SkyBlueSatPicons/<server>:969 _smart_picon_fallback
+18:04:07.157    GUI.STACK /usr/lib/enigma2/python/Plugins/Extensions/SkyBlueSatPicons/<server>:1015 _sb_getChannelSelectionPiconName > /usr/lib/enigma2/python/<server>:44 poll > /usr/lib/enigma2/python/<server>:155 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/<server>:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/<server>:686 run
+18:04:07.157    GUI.STACK /usr/lib/enigma2/python/<server>:701 runReactor > /usr/lib/enigma2/python/<server>:530 runScreenTest > /usr/lib/enigma2/python/<server>:1023 <module>
+18:04:07.182    thread 1  YassinEcmInfo: converter PliExtraInfo [SKIN] obj=_YassinAsyncEcm at <server>:64 _run
+18:04:07.182    thread 2  yassinPosterX-Prefetch: renderer yassinPosterX [SKIN] at <server>:619 _prefetch_bg_loop
+18:04:07.182    thread 3  FuryEpgTranslate-1: converter YassinEpgEvent [SKIN] at <server>:87 _translate_dispatch_worker
+18:04:07.183    thread 4  FuryEpgTranslate-0: converter YassinEpgEvent [SKIN] at <server>:87 _translate_dispatch_worker
+18:04:07.183    thread 5  YassinMovieInfo-1: converter YassinMovieInfo [SKIN] at <server>:271 _movieinfo_local_worker
+18:04:07.183    thread 6  YassinMovieInfo-0: converter YassinMovieInfo [SKIN] at <server>:271 _movieinfo_local_worker
+18:04:07.520 FREEZE #541 gap=2237 ms | timer-excess=2137 ms | screen=InfoBar -> ChannelSelection | key=OK 72ms before last heartbeat | samples=3
+18:04:07.520    evidence=repeated candidate (sampling only; not measured function duration)
+18:04:07.520    observed 3/3: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:07.520       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Progress.changed > Element.wrapper > yassinFrontendInfo.getValue > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:07.786    system after stall: load=1.83/1.35/0.93 MemAvailable=1043188kB SwapFree=809584kB VmRSS=497112 kB Threads=61
+18:04:07.786    observed during stall: GUI state=S wchan=futex_wait_queue_me
+18:04:07.786    recent CPU/IO (background window, not per-call): window=1.81s sysBusy=34.6% iowait=0.1% procCPU=103.3% guiCPU=68.5%
+18:04:07.787 STALL #542 gap=274 ms | timer-excess=174 ms | screen=ChannelSelection -> ChannelSelection | key=OK 2370ms before last heartbeat | samples=0
+18:04:07.787    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:07.802    system after stall: load=1.83/1.35/0.93 MemAvailable=1043172kB SwapFree=809584kB VmRSS=497112 kB Threads=61
+18:04:07.802    recent CPU/IO (background window, not per-call): window=1.81s sysBusy=34.6% iowait=0.1% procCPU=103.3% guiCPU=68.5%
+18:04:07.802 STALL #543 gap=245 ms | timer-excess=145 ms | screen=ChannelSelection -> ChannelSelection | key=OK 2665ms before last heartbeat | samples=0
+18:04:07.802    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:09.599 FREEZE #544 gap=1754 ms | timer-excess=1654 ms | screen=ChannelSelection -> ChannelSelection | key=OK 2943ms before last heartbeat | samples=1
+18:04:09.599    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:09.599    observed 1/1: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:09.599       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Progress.changed > Element.wrapper > yassinFrontendInfo.getValue > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:09.628    system after stall: load=1.83/1.35/0.93 MemAvailable=1043220kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:09.628    observed during stall: GUI state=S wchan=futex_wait_queue_me
+18:04:09.628    recent CPU/IO (background window, not per-call): window=1.09s sysBusy=28.5% iowait=0.0% procCPU=144.4% guiCPU=148.0%
+18:04:09.937 STALL #545 gap=241 ms | timer-excess=141 ms | screen=ChannelSelection -> ChannelSelection | key=OK 4800ms before last heartbeat | samples=0
+18:04:09.937    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:11.252 STALL #546 gap=527 ms | timer-excess=427 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+18:04:11.252    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:11.252    observed 1/1: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:11.252       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: Progress.changed > Element.wrapper > yassinFrontendInfo.getValue > yassinFrontendInfo.getAgc > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:11.261    system after stall: load=1.93/1.38/0.94 MemAvailable=1043548kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:11.261    recent CPU/IO (background window, not per-call): window=1.21s sysBusy=41.0% iowait=0.0% procCPU=103.3% guiCPU=90.9%
+18:04:11.261 STALL #547 gap=260 ms | timer-excess=160 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:11.261    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:11.265    system after stall: load=1.93/1.38/0.94 MemAvailable=1043548kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:11.266    recent CPU/IO (background window, not per-call): window=1.21s sysBusy=41.0% iowait=0.0% procCPU=103.3% guiCPU=90.9%
+18:04:11.266 STALL #548 gap=494 ms | timer-excess=394 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:11.266    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:11.268    system after stall: load=1.93/1.38/0.94 MemAvailable=1043548kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:11.268    recent CPU/IO (background window, not per-call): window=1.21s sysBusy=41.0% iowait=0.0% procCPU=103.3% guiCPU=90.9%
+18:04:11.730 STALL #549 gap=252 ms | timer-excess=152 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+18:04:11.730    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:11.730    observed 1/1: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:11.730       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Progress.changed > Element.wrapper > yassinFrontendInfo.getValue > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:12.820    system after stall: load=1.93/1.38/0.94 MemAvailable=1043300kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:12.820    recent CPU/IO (background window, not per-call): window=1.21s sysBusy=41.0% iowait=0.0% procCPU=103.3% guiCPU=90.9%
+18:04:12.820 FREEZE #550 gap=1210 ms | timer-excess=1110 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:12.820    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:13.072    system after stall: load=1.93/1.38/0.94 MemAvailable=1043300kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:13.072    recent CPU/IO (background window, not per-call): window=1.21s sysBusy=41.0% iowait=0.0% procCPU=103.3% guiCPU=90.9%
+18:04:13.313 STALL #551 gap=483 ms | timer-excess=383 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:13.313    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:13.561    system after stall: load=1.93/1.38/0.94 MemAvailable=1043396kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:13.561    recent CPU/IO (background window, not per-call): window=2.31s sysBusy=26.5% iowait=0.1% procCPU=92.9% guiCPU=86.0%
+18:04:13.561 STALL #552 gap=238 ms | timer-excess=138 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:13.561    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:13.846 STALL #553 gap=171 ms | timer-excess=71 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+18:04:13.847    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:13.847    observed 1/1: library openssl [image/other] at <server>:3072 set_connect_state
+18:04:13.847       leaf: /usr/lib/python3.14/site-packages/OpenSSL/<server>:3072 set_connect_state | chain: tcp.doConnect > tcp._connectDone > protocol.makeConnection > endpoints.connectionMade > tls.makeConnection > _tls_legacy.connectionFactory > SSL.set_connect_state
+18:04:13.847       origin hint: network caller=/usr/lib/enigma2/python/<server>:193 _doReadOrWrite
+18:04:15.080 STALL #554 gap=487 ms | timer-excess=387 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=2
+18:04:15.080    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:15.081    observed 2/2: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:15.081       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo.getAgc > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:15.215    system after stall: load=1.93/1.38/0.94 MemAvailable=1042452kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:15.215    recent CPU/IO (background window, not per-call): window=1.51s sysBusy=26.7% iowait=0.0% procCPU=108.9% guiCPU=104.2%
+18:04:15.215 STALL #555 gap=238 ms | timer-excess=138 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:15.215    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:15.215 STALL #556 gap=487 ms | timer-excess=387 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:15.215    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:15.722    system after stall: load=1.93/1.38/0.94 MemAvailable=1043276kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:15.722    recent CPU/IO (background window, not per-call): window=1.51s sysBusy=26.7% iowait=0.0% procCPU=108.9% guiCPU=104.2%
+18:04:15.722 STALL #557 gap=264 ms | timer-excess=164 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:15.722    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:15.731    system after stall: load=1.93/1.39/0.94 MemAvailable=1043244kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:15.731    recent CPU/IO (background window, not per-call): window=1.51s sysBusy=26.7% iowait=0.0% procCPU=108.9% guiCPU=104.2%
+18:04:15.731 STALL #558 gap=495 ms | timer-excess=395 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:15.731    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:15.733    system after stall: load=1.93/1.39/0.94 MemAvailable=1043340kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:15.733    recent CPU/IO (background window, not per-call): window=1.51s sysBusy=26.7% iowait=0.0% procCPU=108.9% guiCPU=104.2%
+18:04:17.735 FREEZE #559 gap=1213 ms | timer-excess=1113 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=2
+18:04:17.735    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:17.735    observed 2/2: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:17.735       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:18.369    system after stall: load=1.93/1.39/0.94 MemAvailable=1043284kB SwapFree=809584kB VmRSS=497128 kB Threads=59
+18:04:18.369    observed during stall: GUI state=S wchan=futex_wait_queue_me
+18:04:18.369    recent CPU/IO (background window, not per-call): window=1.23s sysBusy=25.9% iowait=0.0% procCPU=120.6% guiCPU=121.4%
+18:04:18.369 STALL #560 gap=242 ms | timer-excess=142 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:18.369    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:18.370 STALL #561 gap=484 ms | timer-excess=384 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:18.370    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:18.562    system after stall: load=1.93/1.39/0.94 MemAvailable=1042540kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:18.563    recent CPU/IO (background window, not per-call): window=1.23s sysBusy=25.9% iowait=0.0% procCPU=120.6% guiCPU=121.4%
+18:04:18.563 STALL #562 gap=253 ms | timer-excess=153 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:18.563    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:18.567    system after stall: load=1.93/1.39/0.94 MemAvailable=1042540kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:18.567    recent CPU/IO (background window, not per-call): window=1.23s sysBusy=25.9% iowait=0.0% procCPU=120.6% guiCPU=121.4%
+18:04:18.567 STALL #563 gap=499 ms | timer-excess=399 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:18.567    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:18.570    system after stall: load=1.93/1.39/0.94 MemAvailable=1042540kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:18.570    recent CPU/IO (background window, not per-call): window=1.23s sysBusy=25.9% iowait=0.0% procCPU=120.6% guiCPU=121.4%
+18:04:18.912 STALL #564 gap=295 ms | timer-excess=195 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=2
+18:04:18.913    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:18.913    observed 1/2: enigma native or unclassified (not proven) [image/other] at <server>:246 doRead
+18:04:18.913       leaf: /usr/lib/python3.14/site-packages/twisted/internet/<server>:246 doRead | chain: base.run > base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > tcp.doRead
+18:04:18.913    observed 1/2: library openssl [image/other] at <server>:2356 recv
+18:04:18.913       leaf: /usr/lib/python3.14/site-packages/OpenSSL/<server>:2356 recv | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+18:04:18.913       origin hint: network caller=/usr/lib/enigma2/python/<server>:190 _doReadOrWrite
+18:04:19.526    system after stall: load=1.93/1.39/0.94 MemAvailable=1042924kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:19.526    observed during stall: GUI state=R wchan=0
+18:04:19.526    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:19.526 STALL #565 gap=258 ms | timer-excess=158 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:19.526    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:19.903    system after stall: load=1.93/1.39/0.94 MemAvailable=1042924kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:19.903    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:19.903 STALL #566 gap=479 ms | timer-excess=379 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:19.903    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:20.885    system after stall: load=1.93/1.39/0.94 MemAvailable=1043092kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:20.885    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:20.885 STALL #567 gap=252 ms | timer-excess=152 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:20.885    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:21.811    system after stall: load=1.86/1.38/0.94 MemAvailable=1044252kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:21.811    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:21.811 STALL #568 gap=480 ms | timer-excess=380 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:21.811    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:22.174    system after stall: load=1.86/1.38/0.94 MemAvailable=1044252kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:22.175    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:22.175 FREEZE #569 gap=1532 ms | timer-excess=1432 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:22.175    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:22.313    system after stall: load=1.86/1.38/0.94 MemAvailable=1044252kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:22.313    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:22.313 STALL #570 gap=498 ms | timer-excess=398 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:22.313    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:22.317    system after stall: load=1.86/1.38/0.94 MemAvailable=1044252kB SwapFree=809584kB VmRSS=497568 kB Threads=59
+18:04:22.317    recent CPU/IO (background window, not per-call): window=1.61s sysBusy=27.5% iowait=0.2% procCPU=72.7% guiCPU=60.9%
+18:04:22.788 STALL #571 gap=251 ms | timer-excess=151 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=1
+18:04:22.788    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:22.788    observed 1/1: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:22.788       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Progress.changed > Element.wrapper > yassinFrontendInfo.getValue > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:23.404    system after stall: load=1.86/1.38/0.94 MemAvailable=1044368kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:23.405    recent CPU/IO (background window, not per-call): window=3.75s sysBusy=37.4% iowait=0.0% procCPU=93.8% guiCPU=85.6%
+18:04:23.405 STALL #572 gap=488 ms | timer-excess=388 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:23.405    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:23.896    system after stall: load=1.86/1.38/0.94 MemAvailable=1044368kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:23.896    recent CPU/IO (background window, not per-call): window=3.75s sysBusy=37.4% iowait=0.0% procCPU=93.8% guiCPU=85.6%
+18:04:23.896 STALL #573 gap=240 ms | timer-excess=140 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:23.896    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:24.639 STALL #574 gap=492 ms | timer-excess=392 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:24.639    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:24.890    system after stall: load=1.86/1.38/0.94 MemAvailable=1044244kB SwapFree=809584kB VmRSS=497656 kB Threads=60
+18:04:24.890    recent CPU/IO (background window, not per-call): window=1.67s sysBusy=26.2% iowait=0.0% procCPU=99.1% guiCPU=93.1%
+18:04:24.890 STALL #575 gap=240 ms | timer-excess=140 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:24.890    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:24.891 STALL #576 gap=487 ms | timer-excess=387 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:24.891    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:24.911    system after stall: load=1.86/1.38/0.94 MemAvailable=1044244kB SwapFree=809584kB VmRSS=497656 kB Threads=60
+18:04:24.911    recent CPU/IO (background window, not per-call): window=1.67s sysBusy=26.2% iowait=0.0% procCPU=99.1% guiCPU=93.1%
+18:04:24.911 STALL #577 gap=247 ms | timer-excess=147 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:24.911    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:26.592 FREEZE #578 gap=1221 ms | timer-excess=1121 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:26.592    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:27.446    system after stall: load=2.11/1.44/0.97 MemAvailable=1044300kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:27.446    recent CPU/IO (background window, not per-call): window=1.47s sysBusy=27.3% iowait=0.0% procCPU=150.8% guiCPU=135.7%
+18:04:27.446 STALL #579 gap=494 ms | timer-excess=394 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:27.446    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:27.715    system after stall: load=2.11/1.44/0.97 MemAvailable=1044308kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:27.716    recent CPU/IO (background window, not per-call): window=1.47s sysBusy=27.3% iowait=0.0% procCPU=150.8% guiCPU=135.7%
+18:04:27.716 STALL #580 gap=239 ms | timer-excess=139 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:27.716    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:27.716 STALL #581 gap=489 ms | timer-excess=389 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:27.716    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:28.239    system after stall: load=2.11/1.44/0.97 MemAvailable=1042828kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:28.239    recent CPU/IO (background window, not per-call): window=1.47s sysBusy=27.3% iowait=0.0% procCPU=150.8% guiCPU=135.7%
+18:04:28.239 STALL #582 gap=244 ms | timer-excess=144 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:28.239    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:28.239 STALL #583 gap=499 ms | timer-excess=399 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:28.239    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:28.277    system after stall: load=2.11/1.44/0.97 MemAvailable=1042084kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:28.277    recent CPU/IO (background window, not per-call): window=1.47s sysBusy=27.3% iowait=0.0% procCPU=150.8% guiCPU=135.7%
+18:04:28.856 STALL #584 gap=497 ms | timer-excess=397 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=3
+18:04:28.856    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:28.856    observed 1/3: library openssl [image/other] at <server>:2356 recv
+18:04:28.856       leaf: /usr/lib/python3.14/site-packages/OpenSSL/<server>:2356 recv | chain: log.callWithContext > context.callWithContext > tcp.doRead > tcp._dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+18:04:28.856       origin hint: network caller=/usr/lib/enigma2/python/<server>:190 _doReadOrWrite
+18:04:28.856    observed 1/3: library openssl [image/other] at <server>:2486 do_handshake
+18:04:28.856       leaf: /usr/lib/python3.14/site-packages/OpenSSL/<server>:2486 do_handshake | chain: log.callWithContext > context.callWithContext > tcp.doRead > tcp._dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+18:04:28.856       origin hint: network caller=/usr/lib/enigma2/python/<server>:190 _doReadOrWrite
+18:04:28.856    observed 1/3: source FrontendStatus [image/other] at <server>:45 getFrontendStatus
+18:04:28.856       leaf: Components/Sources/<server>:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+18:04:30.578    system after stall: load=2.11/1.44/0.97 MemAvailable=1042700kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:30.579    observed during stall: GUI state=S wchan=0
+18:04:30.579    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:30.579 STALL #585 gap=479 ms | timer-excess=379 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:30.579    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:31.416    system after stall: load=2.10/1.45/0.97 MemAvailable=1043576kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:31.416    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:31.416 STALL #586 gap=251 ms | timer-excess=151 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:31.416    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:32.167    system after stall: load=2.10/1.45/0.97 MemAvailable=1043576kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:32.168    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:32.168 STALL #587 gap=500 ms | timer-excess=400 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:32.168    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:32.171    system after stall: load=2.10/1.45/0.97 MemAvailable=1043576kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:32.171    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:32.171 STALL #588 gap=248 ms | timer-excess=148 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:32.171    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:32.171 FREEZE #589 gap=1195 ms | timer-excess=1095 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:32.171    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:32.185    system after stall: load=2.10/1.45/0.97 MemAvailable=1043576kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:32.185    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:32.185 STALL #590 gap=479 ms | timer-excess=379 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:32.185    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:32.203    system after stall: load=2.10/1.45/0.97 MemAvailable=1043384kB SwapFree=809584kB VmRSS=497656 kB Threads=59
+18:04:32.204    recent CPU/IO (background window, not per-call): window=2.83s sysBusy=30.9% iowait=0.0% procCPU=62.6% guiCPU=55.9%
+18:04:32.204 STALL #591 gap=246 ms | timer-excess=146 ms | screen=ChannelSelection -> ChannelSelection | key=- | samples=0
+18:04:32.204    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+18:04:33.039 STALL #592 gap=227 ms | timer-excess=127 ms | screen=ChannelSelection -> InfoBar | key=OK 623ms before last heartbeat | samples=2
+18:04:33.039    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:33.040    observed 2/2: plugin Extensions/SimplySports [image/other] at <server>:12977 on_live_summary
+18:04:33.040       leaf: /usr/lib/python3.14/json/<server>:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+18:04:33.393 STALL #593 gap=188 ms | timer-excess=88 ms | screen=InfoBar -> InfoBar | key=OK 1000ms before last heartbeat | samples=1
+18:04:33.393    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:33.394    observed 1/1: plugin Extensions/SimplySports [image/other] at <server>:12977 on_live_summary
+18:04:33.394       leaf: /usr/lib/python3.14/json/<server>:361 raw_decode | chain: tls.connectionLost > policies.connectionLost > client.connectionLost > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.on_live_summary
+18:04:35.170 STALL #594 gap=213 ms | timer-excess=113 ms | screen=InfoBar -> PluginBrowser [PluginBrowserGrid] | key=GREEN 203ms before last heartbeat | samples=1
+18:04:35.171    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:35.171    observed 1/1: picture LoadPixmap while building PluginBrowser [image/other] at <server>:21 LoadPixmap
+18:04:35.171       leaf: Tools/<server>:21 LoadPixmap | chain: PluginBrowser.createGUIScreen > Screen.createGUIScreen > PluginBrowser.layoutFinished > PluginBrowser.updatePluginList > Plugin.__getattribute__ > Plugin.icon > LoadPixmap.LoadPixmap
+18:04:35.171       picture: /usr/lib/enigma2/python/Plugins/Extensions/IPaudioPro/logo.png
+18:04:41.673 STALL #595 gap=183 ms | timer-excess=83 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 3026ms before last heartbeat | samples=1
+18:04:41.674    evidence=limited/mixed samples (sampling only; not measured function duration)
+18:04:41.674    observed 1/1: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at <server>:1139 _readFirst
+18:04:41.674       leaf: Plugins/Extensions/YassinSetup/<server>:1139 _readFirst | chain: base.mainLoop > plugin.<lambda> > plugin._openHome > Screen.applySkin > Screen.createGUIScreen > plugin._fill > plugin._readFirst
+18:04:49.585 FREEZE still blocked 733 ms | last screen=YassinReportScreen | load=2.00/1.46/0.98 MemAvailable=1035360kB SwapFree=809584kB VmRSS=505876 kB Threads=59
+18:04:49.586    GUI.STACK /usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/<server>:154 _run > /usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/<server>:230 buildReport > /usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/<server>:456 preview > /usr/lib/enigma2/python/Components/<server>:277 action > /usr/lib/enigma2/python/<server>:44 poll
+18:04:49.586    GUI.STACK /usr/lib/enigma2/python/<server>:155 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/<server>:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/<server>:686 run > /usr/lib/enigma2/python/<server>:701 runReactor > /usr/lib/enigma2/python/<server>:530 runScreenTest
+18:04:49.586    GUI.STACK /usr/lib/enigma2/python/<server>:1023 <module>
+18:04:49.606    thread 1  YassinEcmInfo: converter PliExtraInfo [SKIN] obj=_YassinAsyncEcm at <server>:64 _run
+18:04:49.607    thread 2  yassinPosterX-Prefetch: renderer yassinPosterX [SKIN] at <server>:619 _prefetch_bg_loop
+18:04:49.607    thread 3  FuryEpgTranslate-1: converter YassinEpgEvent [SKIN] at <server>:87 _translate_dispatch_worker
+18:04:49.607    thread 4  FuryEpgTranslate-0: converter YassinEpgEvent [SKIN] at <server>:87 _translate_dispatch_worker
+18:04:49.607    thread 5  YassinMovieInfo-1: converter YassinMovieInfo [SKIN] at <server>:271 _movieinfo_local_worker
+18:04:49.607    thread 6  YassinMovieInfo-0: converter YassinMovieInfo [SKIN] at <server>:271 _movieinfo_local_worker
+18:04:49.856 FREEZE #596 gap=994 ms | timer-excess=894 ms | screen=YassinReportScreen -> YassinReportPreview | key=YELLOW 198ms before last heartbeat | samples=10
+18:04:49.856    evidence=repeated candidate (sampling only; not measured function duration)
+18:04:49.856    observed 7/10: plugin Extensions/YassinSetup [SKIN] at <server>:154 _run
+18:04:49.856       leaf: Plugins/Extensions/YassinSetup/<server>:154 _run | chain: base.run > base.mainLoop > ActionMap.action > yassinreport.preview > yassinreport.buildReport > yassinreport._run
+18:04:49.856    observed 2/10: component ScrollLabel while building YassinReportPreview [image/other] at <server>:220 setText
+18:04:49.856       leaf: Components/<server>:220 setText | chain: base.mainLoop > ActionMap.action > yassinreport.preview > Screen.applySkin > Screen.createGUIScreen > ScrollLabel.applySkin > ScrollLabel.setText
+18:04:49.857    observed 1/10: plugin Extensions/YassinSetup [SKIN] at <server>:142 clean
+18:04:49.857       leaf: Plugins/Extensions/YassinSetup/<server>:142 clean | chain: base.run > base.mainLoop > ActionMap.action > yassinreport.preview > yassinreport.buildReport > yassinreport.clean
+18:04:49.861    system after stall: load=2.00/1.46/0.98 MemAvailable=1035604kB SwapFree=809584kB VmRSS=505724 kB Threads=59
+18:04:49.862    observed during stall: GUI state=S wchan=hrtimer_nanosleep
+18:04:49.862    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=8.2% iowait=0.2% procCPU=17.7% guiCPU=14.7%
+
+[CRASH LOGS]
+found: 16
+
+--- yassin-crash.log (2026-12-12 17:55)
+
+===== 2026-12-12 14:27:24  skin package 1.11-r169 =====
+
+===== 2026-12-12 14:33:05  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:59:29  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:02:38  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:13:12  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:22:16  skin package 1.11-r169 =====
+
+===== 2026-12-12 17:28:39  skin package 1.11-r172 =====
+
+===== 2026-12-12 17:55:17  skin package 1.11-r172 =====
+
+--- 20261212-174415-enigma2-crash.log (2026-12-12 17:44)
+OpenATV Enigma2 crash log
+
+crashdate=Sat Dec 12 17:44:15 2026
+compiledate=Dec  6 2026
+skin=ThamerNavyBlue/skin.xml
+sourcedate=2026-12-06
+branch=8.0
+rev=36375+a11d109
+component=Enigma2
+
+model=vuduo4kse
+machinebuild=vuduo4kse
+imageversion=8.0.1
+imagebuild=20261211
+
+kernelcmdline=kexec=1 libata.force=1:3.0G,2:3.0G,3:3.0G rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M vmalloc=622m bmem=630m@394m bmem=383m@1665m bmem=443m@2625m kernel=duo4kse/linuxrootfs4/zImage root=/dev/sda1 rootsubdir=duo4kse/linuxrootfs4
+
+nimsockets:
+NIM Socket 0:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 0
+NIM Socket 1:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 1
+NIM Socket 2:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 2
+NIM Socket 3:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 3
+NIM Socket 4:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 4
+NIM Socket 5:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 5
+NIM Socket 6:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 6
+NIM Socket 7:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 7
+
+
+
+
+
+
+
+
+
+
+
+17:28:26.9469 [Enigma] Python path is '/usr/lib/enigma2/python'.
+17:28:26.9471 [Enigma] DVB API version 5, DVB API version minor 12.
+17:28:26.9471 [Enigma] Enigma debug level 3.
+17:28:26.9471 [Enigma] sourcedate 2026-12-06 / 8.0 36375+a11d109.
+17:28:41.6967 Traceback (most recent call last):
+17:28:41.6971   File "/usr/lib/enigma2/python/skin.py", line 2528, in processWidget
+17:28:41.6971   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+17:28:41.6972 ModuleNotFoundError: No module named 'Components.Converter.HddState'
+17:28:41.6975 
+During handling of the above exception, another exception occurred:
+
+17:28:41.6976 Traceback (most recent call last):
+17:28:41.6977   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:28:41.6978   File "/usr/lib/enigma2/python/skin.py", line 2530, in processWidget
+17:28:41.6979 skin.SkinError: [Skin] Error: Converter 'HddState' not found!
+17:28:59.3929 [eDVBPESReader] Created. Opening demux
+17:28:59.3931 [eDVBPESReader] Created. Opening demux
+17:29:10.4329 Traceback (most recent call last):
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:29:10.4334 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:37.8363 Traceback (most recent call last):
+17:40:37.8365   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:37.8366   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:37.8366 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:50.9780 Traceback (most recent call last):
+17:40:50.9783   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9784   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9785 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:40:50.9802 Traceback (most recent call last):
+17:40:50.9804   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9805   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9806 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:41:04.2933 Traceback (most recent call last):
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2937 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:41:04.2954 Traceback (most recent call last):
+17:41:04.2955   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2956   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2957 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:44:15.0728 Traceback (most recent call last):
+17:44:15.0748   File "/usr/lib/enigma2/python/StartEnigma.py", line 105, in processDelay
+    callback(*retVal)
+    ~~~~~~~~^^^^^^^^^
+17:44:15.0749   File "/usr/lib/enigma2/python/Plugins/Extensions/SimplySports/plugin.py", line 39057, in single_league_selected
+    self.monitor.set_league(idx)
+    ^^^^^^^^^^^^
+17:44:15.0750 AttributeError: 'SimpleSportsScreen' object has no attribute 'monitor'
+17:44:15.0751 [ePyObject] (PyObject_CallObject(<bound method Session.processDelay of <__main__.Session object at 0xa6b15af8>>,()) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-audiopulse - 1.0.55
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r1
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 1:2.07-r99
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-minitv - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-quadpip - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.60
+enigma2-plugin-extensions-skybluebrowser - 9.3.1
+enigma2-plugin-extensions-skyblueiptv - 13.1.3
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-smarttranslator - 2.2
+enigma2-plugin-extensions-telnet7recording - 1.1
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-settings-defaultsat - 8.0.1+git137+6b809e40+6b809e4e4d-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.1-r7
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-thamer7 - 10.8.3
+enigma2-plugin-skins-thamernavyblue - 1.1.20
+enigma2-plugin-skins-yassin-fhd - 1.11-r172
+enigma2-plugin-softcams-ncam - V16.2-r0
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1217+006a6190+006a619c45-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git438+d7c648d0+d7c648db4b-r0
+enigma2-plugin-systemplugins-bluetoothsetup - V1.0-git48+31275730+31275737d8-r1
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
