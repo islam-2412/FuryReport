@@ -1,0 +1,488 @@
+YassinReport
+============================================================
+User      : yassin
+Receiver  : Octagon SF8008 4K Twin · PurE2 7.6
+Skin      : YASSIN-FHD 1.11-r175
+Date      : 2026-12-12 20:23:43
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 2 h 12 min
+Load      : 14.52 14.28 14.11 1/267 17305
+Memory    : 926 MB total, 507 MB available
+Swap      : none (free 0 MB)
+Flash     : 1096 MB free of 1945 MB
+
+[TOP PROCESSES]
+top - 20:23:43 up  2:12,  2 users,  load average: 14.52, 14.28, 14.11
+Tasks: 167 total, 1 running, 153 sleep, 13 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  9.4 us,  9.4 sy,  0.0 ni, 79.2 id,  1.9 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :    926.5 total,    491.5 free,    421.9 used,     61.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.    504.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+16064 root      20   0  605248 158280  15540 S  15.8  16.7   1:00.87 enigma2
+ 1063 root      rt   0       0      0      0 D   7.9   0.0   4:33.91 HI_VPSS_S+
+15992 root      20   0  378940   5584   1972 S   7.9   0.6   0:16.36 libreader
+16002 root      20   0       0      0      0 D   7.9   0.0   0:04.65 AoEngineT+
+16343 root      20   0       0      0      0 S   7.9   0.0   0:08.71 DmxPrivat+
+    1 root      20   0    1736    712    624 S   0.0   0.1   0:01.27 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:02.10 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:08.96 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.21 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.03 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.04 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.26 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:01.47 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.03 watchdog/2
+
+[YASSIN LAG LOG - last start]
+##### YassinLag 1.7 start | python 3.13.12 | skin YASSIN-FHD/skin.xml | heartbeat=100 ms | gap >= 150 ms, freeze >= 700 ms | detail=False #####
+20:20:59.192 skin package 1.11-r175
+20:20:59.193 boot: skin start 14.7 s after enigma2 started (image, plugins and skin loading before it)
+20:20:59.193 r77 compatibility mode=r73-compatible | openbh-r77=False
+20:21:00.152 boot: main loop running 1.0 s after skin start
+20:21:00.154 boot: InfoBar on screen 1.0 s after skin start (15.7 s after enigma2 started)
+20:21:08.162 STALL #1 gap=191 ms | timer-excess=91 ms | screen=NoneType -> InfoBar | key=- | samples=2
+20:21:08.162    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:08.162    observed 2/2: converter ServicePosition [image/other] obj=ServicePosition(1) at ServicePosition.py:82 getPosition
+20:21:08.162       leaf: Components/Converter/ServicePosition.py:82 getPosition | chain: ServicePosition.changed > CList.__call__ > Label.changed > Element.wrapper > ServicePosition.getText > Element.wrapper > ServicePosition.getPosition
+20:21:08.634 STALL #2 gap=182 ms | timer-excess=82 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+20:21:08.634    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:08.634    observed 1/1: converter ServicePosition [image/other] obj=ServicePosition(1) at ServicePosition.py:82 getPosition
+20:21:08.634       leaf: Components/Converter/ServicePosition.py:82 getPosition | chain: ServicePosition.changed > CList.__call__ > Progress.changed > Element.wrapper > ServicePosition.getValue > Element.wrapper > ServicePosition.getPosition
+20:21:10.591 STALL #3 gap=169 ms | timer-excess=69 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+20:21:10.591    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:10.592    observed 1/1: converter ServicePosition [image/other] obj=ServicePosition(1) at ServicePosition.py:82 getPosition
+20:21:10.592       leaf: Components/Converter/ServicePosition.py:82 getPosition | chain: ServicePosition.changed > CList.__call__ > Label.changed > Element.wrapper > ServicePosition.getText > Element.wrapper > ServicePosition.getPosition
+20:21:17.272 STALL #4 gap=151 ms | timer-excess=51 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+20:21:17.272    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+20:21:19.331 STALL #5 gap=376 ms | timer-excess=276 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+20:21:19.331    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:19.332    observed 1/1: plugin Extensions/FurySubTrans [image/other] at fst_manager.py:462 currentRef
+20:21:19.332       leaf: Plugins/Extensions/FurySubTrans/fst_manager.py:462 currentRef | chain: pure2startup.runScreenTest > pure2startup.runReactor > base.run > base.mainLoop > fst_manager.onTick > fst_manager.tickVoice > fst_manager.currentRef
+20:21:19.337    system after stall: load=14.15/14.03/14.01 MemAvailable=502512kB SwapFree=0kB VmRSS=179256 kB Threads=42
+20:21:19.337    observed during stall: GUI state=R wchan=0
+20:21:19.337    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=37.3% iowait=0.0% procCPU=61.9% guiCPU=11.0%
+20:21:27.579 FREEZE still blocked 1027 ms | last screen=InfoBar | load=14.30/14.07/14.02 MemAvailable=502892kB SwapFree=0kB VmRSS=182440 kB Threads=42
+20:21:27.580    GUI.STACK /usr/lib/enigma2/python/Plugins/Extensions/FurySubTrans/fst_voice.py:1519 timeshift > /usr/lib/enigma2/python/Plugins/Extensions/FurySubTrans/fst_voice.py:1698 tick > /usr/lib/enigma2/python/Plugins/Extensions/FurySubTrans/fst_manager.py:1404 tickVoice > /usr/lib/enigma2/python/Plugins/Extensions/FurySubTrans/fst_manager.py:2343 onTick > /usr/lib/enigma2/python/e2reactor.py:44 poll
+20:21:27.580    GUI.STACK /usr/lib/enigma2/python/e2reactor.py:155 doPoll > /usr/lib/python3.13/site-packages/twisted/internet/base.py:708 mainLoop > /usr/lib/python3.13/site-packages/twisted/internet/base.py:697 run > /usr/lib/enigma2/python/pure2startup.py:645 runReactor > /usr/lib/enigma2/python/pure2startup.py:475 runScreenTest
+20:21:27.580    GUI.STACK /usr/lib/enigma2/python/pure2startup.py:966 <module>
+20:21:27.659    thread 1  YassinMovieInfo-1: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+20:21:27.659    thread 2  YassinMovieInfo-0: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+20:21:27.660    thread 3  yassinepg-epg-save: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:24054 _events_link_epg_save_worker
+20:21:27.660    thread 4  yassinPosterX-Decode: renderer yassinPosterX [SKIN] at yassinPosterX.py:5872 _poster_decode_worker
+20:21:27.661    thread 5  YassinEPGWorker-0: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:8204 _worker
+20:21:27.661    thread 6  yassinReceiverInfo-cache: component YassinCompatibility [SKIN] at YassinCompatibility.py:123 worker_pause
+20:21:27.702 FREEZE #6 gap=1079 ms | timer-excess=979 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+20:21:27.702    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:27.702    observed 1/1: plugin Extensions/FurySubTrans [image/other] at fst_manager.py:941 tunedSportsBouquet
+20:21:27.702       leaf: Plugins/Extensions/FurySubTrans/fst_manager.py:941 tunedSportsBouquet | chain: pure2startup.runScreenTest > pure2startup.runReactor > base.run > base.mainLoop > fst_manager.onTick > fst_manager.sportsReason > fst_manager.tunedSportsBouquet
+20:21:27.704    system after stall: load=14.30/14.07/14.02 MemAvailable=504820kB SwapFree=0kB VmRSS=183312 kB Threads=42
+20:21:27.704    observed during stall: GUI state=R wchan=0
+20:21:27.704    recent CPU/IO (background window, not per-call): window=1.12s sysBusy=30.4% iowait=12.9% procCPU=35.9% guiCPU=2.7%
+20:21:55.974 FREEZE still blocked 2396 ms | last screen=InfoBar | load=14.80/14.20/14.07 MemAvailable=509084kB SwapFree=0kB VmRSS=181008 kB Threads=42
+20:21:56.016 FREEZE #7 gap=2449 ms | timer-excess=2349 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+20:21:56.016    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:21:56.016    observed 1/1: plugin Extensions/FurySubTrans [image/other] at fst_base.py:506 log
+20:21:56.016       leaf: Plugins/Extensions/FurySubTrans/fst_base.py:506 log | chain: base.run > base.mainLoop > fst_manager.onTick > fst_manager.tickVoice > fst_voice.tick > fst_voice.heard > fst_base.log
+20:21:56.031    system after stall: load=14.80/14.20/14.07 MemAvailable=509016kB SwapFree=0kB VmRSS=181008 kB Threads=42
+20:21:56.032    observed during stall: GUI state=R wchan=0
+20:21:56.032    recent CPU/IO (background window, not per-call): window=3.13s sysBusy=18.8% iowait=13.6% procCPU=26.5% guiCPU=2.6%
+20:22:58.955 ---- slow screens/actions (count / total timer excess / max excess) ----
+20:22:58.955      7x    3897 ms  max  2349 ms  InfoBar | -
+20:23:33.329 STALL #8 gap=601 ms | timer-excess=501 ms | screen=InfoBar -> PluginBrowser [PluginBrowserGrid] | key=GREEN 13ms before last heartbeat | samples=5
+20:23:33.329    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:23:33.329    observed 1/5: plugin SystemPlugins/AutoBouquetsMaker [image/other] at __init__.py:17 _
+20:23:33.329       leaf: <string>:0 <module> | chain: ButtonSetup.ButtonSetupGlobal > ButtonSetup.getKeyFunctions > ButtonSetup.getButtonSetupFunctions > PluginComponent.getPluginsForMenu > Plugin.__call__ > plugin.AutoBouquetsMakerSetup > __init__._
+20:23:33.329    observed 1/5: plugin Extensions/DreamCC [image/other] at __init__.py:24 _
+20:23:33.329       leaf: <frozen genericpath>:19 exists | chain: ButtonSetup.ButtonSetupGlobal > ButtonSetup.getKeyFunctions > ButtonSetup.getButtonSetupFunctions > PluginComponent.getPluginsForMenu > Plugin.__call__ > plugin.startSetup > __init__._
+20:23:33.329       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/DreamCC/__init__.py:24 _
+20:23:33.330    observed 1/5: screen InfoBarGenerics [image/other] at InfoBarGenerics.py:4155 keySelectSubservice
+20:23:33.330       leaf: Components/ActionMap.py:250 doUnbind | chain: pure2startup.open > pure2startup.pushCurrent > pure2startup.execEnd > Screen.execEnd > ActionMap.execEnd > ActionMap.checkBind > ActionMap.doUnbind
+20:23:33.330    observed 1/5: component YassinCompatibility while building PluginBrowser [SKIN] at YassinCompatibility.py:364 _fixed_artwork
+20:23:33.330       leaf: Components/YassinCompatibility.py:364 _fixed_artwork | chain: YassinCompatibility.cached_read > skin.readSkin > skin.processScreen > skin.processWidget > skin.collectAttributes > YassinCompatibility.cached_isfile > YassinCompatibility._fixed_artwork
+20:23:33.331       picture: /usr/share/enigma2/YASSIN-FHD/yassin/r2/pill300.png
+20:23:33.331    observed 1/5: plugin Plugin.py while building PluginBrowser [image/other] at Plugin.py:100 __getattribute__
+20:23:33.331       leaf: Plugins/Plugin.py:100 __getattribute__ | chain: pure2startup.doInstantiateDialog > Screen.applySkin > PluginBrowser.createGUIScreen > Screen.createGUIScreen > PluginBrowser.layoutFinished > PluginBrowser.updatePluginList > Plugin.__getattribute__
+20:23:33.339    system after stall: load=14.60/14.29/14.11 MemAvailable=514412kB SwapFree=0kB VmRSS=156136 kB Threads=41
+20:23:33.339    observed during stall: GUI state=D wchan=__wait_on_buffer
+20:23:33.340    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=35.0% iowait=7.3% procCPU=30.8% guiCPU=17.3%
+20:23:33.340 STALL #9 gap=210 ms | timer-excess=110 ms | screen=PluginBrowser [PluginBrowserGrid] -> PluginBrowser [PluginBrowserGrid] | key=GREEN 620ms before last heartbeat | samples=0
+20:23:33.340    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+20:23:39.472 STALL #10 gap=427 ms | timer-excess=327 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 3057ms before last heartbeat | samples=4
+20:23:39.472    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:23:39.472    observed 1/4: picture LoadPixmap while building YassinSetupHome [image/other] at LoadPixmap.py:21 LoadPixmap
+20:23:39.472       leaf: Tools/LoadPixmap.py:21 LoadPixmap | chain: Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > skin.parsePixmap > LoadPixmap.LoadPixmap
+20:23:39.473       picture: /usr/share/enigma2/YASSIN-FHD/yassin/r2/r3_nav_report.png
+20:23:39.473    observed 1/4: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1122 _systemInfo
+20:23:39.473       leaf: Plugins/Extensions/YassinSetup/plugin.py:1122 _systemInfo | chain: pure2startup.open > pure2startup.instantiateDialog > pure2startup.doInstantiateDialog > Screen.applySkin > Screen.createGUIScreen > plugin._fill > plugin._systemInfo
+20:23:39.473    observed 1/4: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1249 _posterStats
+20:23:39.473       leaf: <frozen genericpath>:86 getsize | chain: pure2startup.open > pure2startup.instantiateDialog > pure2startup.doInstantiateDialog > Screen.applySkin > Screen.createGUIScreen > plugin._fill > plugin._posterStats
+20:23:39.473       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/plugin.py:1249 _posterStats
+20:23:39.473    observed 1/4: renderer FixedLabel [image/other] at Renderer.py:11 onShow
+20:23:39.473       leaf: Components/Element.py:66 setSuspend | chain: Element.setSuspend > Element.checkSuspend > Element.setSuspend > Element.checkSuspend > Element.setSuspend > Element.checkSuspend > Element.setSuspend
+20:23:39.481    system after stall: load=14.52/14.28/14.11 MemAvailable=519236kB SwapFree=0kB VmRSS=158016 kB Threads=42
+20:23:39.481    observed during stall: GUI state=D wchan=__wait_on_buffer
+20:23:39.482    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=16.8% iowait=0.3% procCPU=34.6% guiCPU=15.8%
+20:23:40.734 STALL #11 gap=201 ms | timer-excess=101 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 48ms after last heartbeat | samples=1
+20:23:40.734    evidence=limited/mixed samples (sampling only; not measured function duration)
+20:23:40.734    observed 1/1: plugin Extensions/YassinSetup while building YassinReportScreen [SKIN] at yassinreport.py:123 crashLogs
+20:23:40.734       leaf: /usr/lib/python3.13/glob.py:177 _iterdir | chain: pure2startup.instantiateDialog > pure2startup.doInstantiateDialog > Screen.applySkin > Screen.createGUIScreen > yassinreport._fill > yassinreport.snapshot > yassinreport.crashLogs
+
+[CRASH LOGS]
+found: 9
+
+--- yassin-crash.log (2026-12-12 20:20)
+
+===== 2026-12-11 07:06:27  skin package 1.11-r149 =====
+
+===== 2026-12-11 07:08:02  skin package 1.11-r149 =====
+
+===== 2026-12-11 07:08:54  skin package 1.11-r149 =====
+
+===== 2026-12-11 07:09:57  skin package 1.11-r149 =====
+
+===== 2026-12-11 07:14:08  skin package 1.11-r149 =====
+
+===== 2026-12-11 07:18:40  skin package 1.11-r150 =====
+
+===== 2026-12-11 07:20:13  skin package 1.11-r150 =====
+
+===== 2026-12-11 07:22:13  skin package 1.11-r150 =====
+
+===== 2026-12-11 07:24:24  skin package 1.11-r150 =====
+
+===== 2026-12-11 07:27:19  skin package 1.11-r151 =====
+
+===== 2026-12-11 07:28:53  skin package 1.11-r151 =====
+Fatal Python error: Segmentation fault
+
+Thread 0x9d4603a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 363 in wait
+  File "/usr/lib/python3.13/queue.py", line 210 in get
+  File "/usr/lib/enigma2/python/Components/Renderer/yassinPosterX.py", line 6956 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0x9dc613a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+  File "/usr/lib/python3.13/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Components/Renderer/yassinPosterX.py", line 6500 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0x9e4623a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+... (215 lines cut) ...
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa50fb3a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+  File "/usr/lib/python3.13/queue.py", line 199 in get
+  File "/usr/lib/python3.13/site-packages/twisted/_threads/_threadworker.py", line 74 in work
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa58fc3a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+  File "/usr/lib/python3.13/queue.py", line 199 in get
+  File "/usr/lib/python3.13/site-packages/twisted/_threads/_threadworker.py", line 74 in work
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa43483a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinTemp.py", line 300 in _temperature_worker
+  File "/usr/lib/enigma2/python/Components/Converter/yassinTemp.py", line 237 in _runner
+
+Thread 0xa82ff3a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinCaidInfo3.py", line 287 in _ecm_cache_worker
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa7afe3a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassin2Access.py", line 280 in _yassin_ecm_worker
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa32c63a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinBase.py", line 68 in _proc_video_worker
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa94ff3a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+  File "/usr/lib/python3.13/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Components/Renderer/yassinBackdropX.py", line 436 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa60fd3a0 (most recent call first):
+  File "/usr/lib/python3.13/selectors.py", line 398 in select
+  File "/usr/lib/python3.13/socketserver.py", line 235 in serve_forever
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xaaec03a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/YassinLag.py", line 629 in _watch
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa9e163a0 (most recent call first):
+  File "/usr/lib/python3.13/threading.py", line 359 in wait
+  File "/usr/lib/python3.13/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/YassinLag.py", line 127 in _writer
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa70ff3a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Plugins/Extensions/IPAudio7/core/epg.py", line 260 in loop
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xa8cfe3a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Plugins/Extensions/IPAudio7/core/safelog.py", line 140 in _watch
+  File "/usr/lib/python3.13/threading.py", line 995 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xad7703a0 (most recent call first):
+  File "/usr/lib/enigma2/python/Components/StackTrace.py", line 52 in run
+  File "/usr/lib/python3.13/threading.py", line 1044 in _bootstrap_inner
+  File "/usr/lib/python3.13/threading.py", line 1015 in _bootstrap
+
+Thread 0xb35aa020 (most recent call first):
+  File "/usr/lib/enigma2/python/e2reactor.py", line 44 in poll
+  File "/usr/lib/enigma2/python/e2reactor.py", line 155 in doPoll
+  File "/usr/lib/python3.13/site-packages/twisted/internet/base.py", line 708 in mainLoop
+  File "/usr/lib/python3.13/site-packages/twisted/internet/base.py", line 697 in run
+  File "/usr/lib/enigma2/python/pure2startup.py", line 645 in runReactor
+  File "/usr/lib/enigma2/python/pure2startup.py", line 475 in runScreenTest
+  File "/usr/lib/enigma2/python/pure2startup.py", line 966 in <module>
+
+Extension modules: _enigma, eBaseImpl, eConsoleImpl, zope.interface._zope_interface_coptimizations, _cffi_backend, netifaces, dvbreader, plugin, boxbranding, fstabViewer, dirSelect, Plugins.SystemPlugins.MountManager.dirSelect, Plugins.SystemPlugins.MountManager.fstabViewer, Plugins.SystemPlugins.MountManager.plugin, Plugins.SystemPlugins.NetworkBrowser.netscan, settings, FNCMessage, Plugins.SystemPlugins.FileManagerFNC.FNCMessage, Plugins.SystemPlugins.ServiceApp.serviceapp, Plugins.SystemPlugins.FileManagerFNC.settings, main, PIL._imaging, cchardet._cchardet, FileList, Plugins.SystemPlugins.FileManagerFNC.FileList, mount, Plugins.SystemPlugins.FileManagerFNC.mount, services, Plugins.SystemPlugins.FileManagerFNC.services, popup, Plugins.SystemPlugins.FileManagerFNC.popup, FileInfo, Plugins.SystemPlugins.FileManagerFNC.FileInfo, archive, Plugins.SystemPlugins.FileManagerFNC.archive, ticker, Plugins.SystemPlugins.FileManagerFNC.ticker, Plugins.SystemPlugins.FileManagerFNC.main, variable, Plugins.Extensions.TicTacToeFNC.variable, entry, Plugins.Extensions.TicTacToeFNC.main, Plugins.Extensions.TicTacToeFNC.entry, Plugins.Extensions.TicTacToeFNC.plugin, Plugins.Extensions.WAZZupFNC.FNCMessage, Plugins.Extensions.WAZZupFNC.settings, wrapper, Plugins.Extensions.WAZZupFNC.wrapper, Plugins.Extensions.WAZZupFNC.main, Plugins.Extensions.WAZZupFNC.plugin, Plugins.Extensions.PacmanFNC.variable, maze, Plugins.Extensions.PacmanFNC.main, Plugins.Extensions.PacmanFNC.entry, Plugins.Extensions.PacmanFNC.maze, Plugins.Extensions.PacmanFNC.plugin, Plugins.Extensions.SolitaireFNC.variable, Plugins.Extensions.SolitaireFNC.main, Plugins.Extensions.SolitaireFNC.entry, Plugins.Extensions.SolitaireFNC.plugin, EstuaryConfig, lxml._elementpath, lxml.etree, Plugins.Extensions.EstuaryConfig.EstuaryConfig, Plugins.Extensions.EstuaryConfig.plugin, Plugins.Extensions.AirNetFNC.variable, dialog, Plugins.Extensions.AirNetFNC.dialog, util, Plugins.Extensions.AirNetFNC.util, Plugins.Extensions.AirNetFNC.settings, Plugins.Extensions.AirNetFNC.wrapper, lyrics, donation, Plugins.Extensions.AirNetFNC.donation, Plugins.Extensions.AirNetFNC.lyrics, playlists, Plugins.Extensions.AirNetFNC.playlists, recticker, Plugins.Extensions.AirNetFNC.recticker, gt.core, Plugins.Extensions.AirNetFNC.gt.core, Plugins.Extensions.AirNetFNC.main, Plugins.Extensions.AirNetFNC.plugin, Plugins.Extensions.Pure2Images.variable, Plugins.Extensions.Pure2Images.ticker, Plugins.Extensions.Pure2Images.main, Plugins.Extensions.Pure2Images.plugin, subtitles, utils, Plugins.Extensions.SubsSupport.utils, seek, seeker, utilities, Plugins.Extensions.SubsSupport.seekers.utilities, Plugins.Extensions.SubsSupport.seekers.seeker, xbmc_subtitles, service, Plugins.Extensions.SubsSupport.seekers.OpenSubtitlesOrgFNC.util, Plugins.Extensions.SubsSupport.seekers.OpenSubtitlesOrgFNC.service, Plugins.Extensions.SubsSupport.seekers.OpenSubtitlesComFNC.util, Plugins.Extensions.SubsSupport.seekers.OpenSubtitlesComFNC.service, Plugins.Extensions.SubsSupport.seekers.TitloviComFNC.util, Plugins.Extensions.SubsSupport.seekers.TitloviComFNC.service, Plugins.Extensions.SubsSupport.seekers.WyzieRuFNC.util, Plugins.Extensions.SubsSupport.seekers.WyzieRuFNC.service, Plugins.Extensions.SubsSupport.seekers.TitloviComApiFNC.util, Plugins.Extensions.SubsSupport.seekers.TitloviComApiFNC.service, Plugins.Extensions.SubsSupport.seekers.PrijevodiOnlineOrgFNC.util, Plugins.Extensions.SubsSupport.seekers.PrijevodiOnlineOrgFNC.service, Plugins.Extensions.SubsSupport.seekers.YifyFNC.util, Plugins.Extensions.SubsSupport.seekers.YifyFNC.service, Plugins.Extensions.SubsSupport.seekers.PodnapisiNetFNC.util, Plugins.Extensions.SubsSupport.seekers.PodnapisiNetFNC.service, Plugins.Extensions.SubsSupport.seekers.SubDllComFNC.util, Plugins.Extensions.SubsSupport.seekers.SubDllComFNC.service, Plugins.Extensions.SubsSupport.seekers.IndexSubtitleCcFNC.util, Plugins.Extensions.SubsSupport.seekers.IndexSubtitleCcFNC.service, Plugins.Extensions.SubsSupport.seekers.SubtitlecatComFNC.util, Plugins.Extensions.SubsSupport.seekers.SubtitlecatComFNC.service, Plugins.Extensions.SubsSupport.seekers.SubSourceNetFNC.util, Plugins.Extensions.SubsSupport.seekers.SubSourceNetFNC.service, Plugins.Extensions.SubsSupport.seekers.MySubsCoFNC.util, Plugins.Extensions.SubsSupport.seekers.MySubsCoFNC.service, Plugins.Extensions.SubsSupport.seekers.xbmc_subtitles, Plugins.Extensions.SubsSupport.seek, subrip, baseparser, Plugins.Extensions.SubsSupport.parsers.baseparser, Plugins.Extensions.SubsSupport.parsers.subrip, microdvd, Plugins.Extensions.SubsSupport.parsers.microdvd, subsprocess, Plugins.Extensions.SubsSupport.subsprocess, compat, Plugins.Extensions.SubsSupport.compat, e2_utils, Plugins.Extensions.SubsSupport.e2_utils, Plugins.Extensions.SubsSupport.subtitles, subtitlesdvb, Plugins.Extensions.SubsSupport.subtitlesdvb, Plugins.Extensions.SubsSupport.plugin, Plugins.Extensions.ChessFNC.variable, Plugins.Extensions.ChessFNC.main, Plugins.Extensions.ChessFNC.entry, Plugins.Extensions.ChessFNC.plugin, Plugins.Extensions.JollyPokerFNC.variable, Plugins.Extensions.JollyPokerFNC.main, Plugins.Extensions.JollyPokerFNC.entry, Plugins.Extensions.JollyPokerFNC.plugin, ui, Plugins.Extensions.pManager.ui, pure2swap, Plugins.Extensions.pManager.pure2swap, scriptman, Plugins.Extensions.pManager.scriptman, FNCinfo, psutil._psutil_linux, psutil._psutil_posix, FNCpiLayInfo, Components.Converter.FNCpiLayInfo, Plugins.Extensions.pManager.FNCinfo, Plugins.Extensions.pManager.plugin, movie, Plugins.Extensions.IMDbFNC.movie, extra, Plugins.Extensions.IMDbFNC.FNCMessage, Plugins.Extensions.IMDbFNC.extra, trailer, Plugins.Extensions.IMDbFNC.trailer, Plugins.Extensions.IMDbFNC.plugin, Plugins.Extensions.LiveFeedsFNC.settings, Plugins.Extensions.LiveFeedsFNC.FNCMessage, Plugins.Extensions.LiveFeedsFNC.util, Plugins.Extensions.LiveFeedsFNC.wrapper, Plugins.Extensions.LiveFeedsFNC.main, Plugins.Extensions.LiveFeedsFNC.plugin, Plugins.Extensions.SnakeFNC.variable, Plugins.Extensions.SnakeFNC.main, Plugins.Extensions.SnakeFNC.entry, Plugins.Extensions.SnakeFNC.plugin, Cheetah._namemapper, Plugins.Extensions.HiSilFRQ.plugin, Plugins.Extensions.LoydPuzzleFNC.main, Plugins.Extensions.LoydPuzzleFNC.plugin, PIL._imagingmath, PIL._webp (total: 187)
+
+===== 2026-12-11 07:50:07  skin package 1.11-r153 =====
+
+===== 2026-12-11 07:51:32  skin package 1.11-r153 =====
+
+===== 2026-12-11 07:53:25  skin package 1.11-r154 =====
+
+===== 2026-12-11 07:54:14  skin package 1.11-r154 =====
+
+===== 2026-12-11 07:55:07  skin package 1.11-r154 =====
+
+===== 2026-12-11 07:56:01  skin package 1.11-r154 =====
+
+===== 2026-12-11 08:06:25  skin package 1.11-r154 =====
+
+===== 2026-12-11 18:49:55  skin package 1.11-r154 =====
+
+===== 2026-12-11 18:51:42  skin package 1.11-r154 =====
+
+===== 2026-12-11 18:53:00  skin package 1.11-r167 =====
+
+===== 2026-12-11 18:55:59  skin package 1.11-r167 =====
+
+===== 2026-12-11 18:57:09  skin package 1.11-r167 =====
+
+===== 2026-12-11 18:57:47  skin package 1.11-r167 =====
+
+===== 2026-12-11 19:02:06  skin package 1.11-r168 =====
+
+===== 2026-12-11 19:06:26  skin package 1.11-r169 =====
+
+===== 2026-12-11 19:10:40  skin package 1.11-r169 =====
+
+===== 2026-12-11 19:19:10  skin package 1.11-r169 =====
+
+===== 2026-12-11 19:42:55  skin package 1.11-r169 =====
+
+===== 2026-12-11 19:51:57  skin package 1.11-r169 =====
+
+===== 2026-12-12 05:18:03  skin package 1.11-r169 =====
+
+===== 2026-12-12 05:21:54  skin package 1.11-r169 =====
+
+===== 2026-12-12 18:12:22  skin package 1.11-r169 =====
+
+===== 2026-12-12 19:17:04  skin package 1.11-r169 =====
+
+===== 2026-12-12 19:20:22  skin package 1.11-r175 =====
+
+===== 2026-12-12 19:39:37  skin package 1.11-r175 =====
+
+===== 2026-12-12 19:49:46  skin package 1.11-r175 =====
+
+===== 2026-12-12 19:51:46  skin package 1.11-r175 =====
+
+===== 2026-12-12 19:53:13  skin package 1.11-r175 =====
+
+===== 2026-12-12 20:12:22  skin package 1.11-r175 =====
+
+===== 2026-12-12 20:20:59  skin package 1.11-r175 =====
+
+--- 20261211-072942-enigma2-crash.log (2026-12-11 07:29)
+PurE2 Enigma2 crash log
+
+crashdate=Fri Dec 11 07:29:42 2026
+compiledate=Jun 10 2026
+skin=YASSIN-FHD/skin.xml
+sourcedate=2026-06-10
+branch=7.6new
+rev=33789+50d5011
+component=enigma2, signal
+
+model=sf8008t
+machinebuild=sf8008
+imageversion=7.6
+imagebuild=
+
+kernelcmdline=console=ttyAMA0,115200 root=/dev/sda14 rootfstype=ext4 kernel=/dev/sda13 rootwait blkdevparts=mmcblk0:1M(boot),1M(bootargs),1M(bootoptions),3M(baseparam),4M(pqparam),4M(logo),4M(deviceinfo),4M(softwareinfo),4M(loaderdb),32M(loader),8M(trustedcore),16M(linuxkernel1),16M(linuxkernel2),16M(linuxkernel3),16M(linuxkernel4),-(userdata) coherent_pool=2M mem=1G mmz=ddr,0,0,72M vmalloc=500M MACHINEBUILD=sf8008 OEM=octagon MODEL=sf8008
+
+nimsockets:
+NIM Socket 0:
+Type: DVB-S2X
+Name: Si2166D
+Has_Outputs: no
+Frontend_Device: 0
+I2C_Device: 0
+NIM Socket 1:
+Type: DVB-S2X
+Name: Si2166D
+Has_Outputs: no
+Frontend_Device: 1
+I2C_Device: 1
+
+
+
+07:28:42.3312 [Enigma] Python path is '/usr/lib/enigma2/python'.
+07:28:42.3315 [Enigma] DVB API version 5, DVB API version minor 12.
+07:28:42.3315 [Enigma] Enigma debug level 3.
+07:28:42.3315 [Enigma] sourcedate 2026-06-10 / 7.6new 33789+50d5011.
+07:28:44.9623 [eDVBCSAEngine] libdvbcsa not found (dlopen failed)
+07:28:54.4076 [eDVBCSAEngine] init: csa_load_library failed
+07:28:54.4077 [eDVBCSASession] Failed to initialize CSA engine
+07:28:54.4077 [eDVBServicePlay] Failed to initialize CSA session
+07:28:54.8649 [eDVBPESReader] Created. Opening demux
+07:28:54.8650 [eDVBPESReader] Created. Opening demux
+07:29:16.2400 [eDVBPESReader] Created. Opening demux
+07:29:16.2401 [eDVBPESReader] Created. Opening demux
+07:29:16.3287 [eDVBCSAEngine] init: csa_load_library failed
+07:29:16.3287 [eDVBCSASession] Failed to initialize CSA engine
+07:29:16.3288 [eDVBServicePlay] Failed to initialize CSA session
+07:29:26.3253 [eDVBPESReader] Created. Opening demux
+07:29:26.3254 [eDVBPESReader] Created. Opening demux
+07:29:26.4150 [eDVBCSAEngine] init: csa_load_library failed
+07:29:26.4154 [eDVBCSASession] Failed to initialize CSA engine
+07:29:26.4154 [eDVBServicePlay] Failed to initialize CSA session
+07:29:30.6471 [eDVBCSAEngine] init: csa_load_library failed
+07:29:30.6472 [eDVBCSASession] Failed to initialize CSA engine
+07:29:30.6472 [eDVBServicePlay] Failed to initialize CSA session
+07:29:31.0063 [eDVBPESReader] Created. Opening demux
+07:29:31.0065 [eDVBPESReader] Created. Opening demux
+07:29:42.0544 PC: b4b6d36c
+07:29:42.0545 Fault Address: 0000002a
+07:29:42.0545 Error Code:: 23
+07:29:42.0549 Backtrace:
+07:29:42.0552 /usr/bin/enigma2(_Z17handleFatalSignaliP9siginfo_tPv) [0x8B02C]
+07:29:42.0553 /lib/libc.so.6(__default_rt_sa_restorer) [0xB4B342A0]
+07:29:42.0554 /lib/libc.so.6(n/a) [0xB4B6D36C]
+07:29:42.0555 /lib/libc.so.6(gsignal) [0xB4B3358C]
+07:29:42.0556 /lib/libc.so.6(__default_sa_restorer) [0xB4B34290]
+07:29:42.0556 -------FATAL SIGNAL
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r2
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8188fu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8192cu-rev2 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-airnet-fnc - 6.1-r0
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-btdevicesmanager - 7.6+gitr4290+ff918800+ff91880eb5-r3
+enigma2-plugin-extensions-chess-fnc - 1.0-r1
+enigma2-plugin-extensions-cutlisteditor - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-extensions-dreamcc - 2.0-r9
+enigma2-plugin-extensions-dvdplayer - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-extensions-epgsearch - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-extensions-furysubtrans - 5.18-r24
+enigma2-plugin-extensions-imdb-fnc - 6.0-r2
+enigma2-plugin-extensions-ipaudio7 - 1:2.07-r99
+enigma2-plugin-extensions-jollypoker-fnc - 2.0-r3
+enigma2-plugin-extensions-livefeeds-fnc - 1.4-r3
+enigma2-plugin-extensions-loydpuzzlefnc-fnc - 1.0-r1
+enigma2-plugin-extensions-mediaplayer2 - 0.90-r9-py3
+enigma2-plugin-extensions-mediascanner - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-extensions-openwebif - 2.3.3-git394+82dd9e70+82dd9e7a21-r0
+enigma2-plugin-extensions-openwebif-themes - 2.3.3-git394+82dd9e70+82dd9e7a21-r0
+enigma2-plugin-extensions-openwebif-vxg - 2.3.3-git394+82dd9e70+82dd9e7a21-r0
+enigma2-plugin-extensions-pacman-fnc - 1.0-r8
+enigma2-plugin-extensions-pictureplayer - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-extensions-pmanager - 3.4-r2
+enigma2-plugin-extensions-pure2images - 1.0-r2
+enigma2-plugin-extensions-snake-fnc - 1.0-r4
+enigma2-plugin-extensions-solitaire-fnc - 1.0-r1
+enigma2-plugin-extensions-subssupport - 3.1-r1-pure2
+enigma2-plugin-extensions-tictactoe-fnc - 1.0-r1
+enigma2-plugin-extensions-wazzup-fnc - 2.1-r4
+enigma2-plugin-extensions-weatherplugin - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-external-extra-feed - 7.6-r0
+enigma2-plugin-font-wqy-microhei - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-skincomponents-weathercomponent - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-skins-estuary - 7.6+git351+ae91a650+ae91a65238-r18
+enigma2-plugin-skins-estuary-components-components - 7.6+git3+4cee1d40+4cee1d4624-7.6.3
+enigma2-plugin-skins-estuary-components-config - 7.6+git3+4cee1d40+4cee1d4624-7.6.3
+enigma2-plugin-skins-estuary-fonts - 7.6+git351+ae91a650+ae91a65238-r18
+enigma2-plugin-skins-yassin-fhd - 1.11-r175
+enigma2-plugin-softcams-oscam-emu-pcsc-levi45 - 12034-803
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1199+ba6010b0+ba6010b90b-r0
+enigma2-plugin-systemplugins-blindscan - 7.6+gitr4290+ff918800+ff91880eb5-r3
+enigma2-plugin-systemplugins-cablescan - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-filemanager-fnc - 2.6-r3
+enigma2-plugin-systemplugins-hisilfrq - 0.1-r8
+enigma2-plugin-systemplugins-hotplug - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-keymapmanager - 0.1-r7
+enigma2-plugin-systemplugins-mmanager - 1.6-r1
+enigma2-plugin-systemplugins-multitranscodingsetup - 7.6+gitr4290+ff918800+ff91880eb5-r3
+enigma2-plugin-systemplugins-networkbrowser - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-systemplugins-networkwizard - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-positionersetup - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-satfinder - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-serviceapp - 0.5+git217+95e5a4f0+95e5a4f41d-r7
+enigma2-plugin-systemplugins-softwaremanager - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-toolkit - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-systemplugins-videoenhancement - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-videotune - 7.6+git33789+50d50110+50d5011a09-r0
+enigma2-plugin-systemplugins-weathercomponenthandler - 7.6+gitr8192+03c00830+03c0083f97-r10
+enigma2-plugin-systemplugins-wirelesslan - 7.6+git33789+50d50110+50d5011a09-r0
