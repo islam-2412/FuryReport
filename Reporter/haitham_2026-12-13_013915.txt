@@ -1,0 +1,539 @@
+YassinReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.1.0~beta
+Skin      : YASSIN-FHD 1.11-r173
+Date      : 2026-12-13 01:39:14
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 1 h 18 min
+Load      : 0.59 0.75 0.54 3/243 14517
+Memory    : 1581 MB total, 868 MB available
+Swap      : 8982 MB (free 8980 MB)
+Flash     : 189874 MB free of 230099 MB
+CPU temp  : 42 C
+
+[TOP PROCESSES]
+top - 01:39:14 up  1:18,  2 users,  load average: 0.59, 0.75, 0.54
+Tasks: 154 total, 1 running, 138 sleep, 0 d-sleep, 0 stopped, 15 zombie
+%Cpu(s):  8.3 us, 22.9 sy,  0.0 ni, 67.7 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MiB Mem :   1581.2 total,      9.3 free,    717.4 used,   1025.3 buff/cache     
+MiB Swap:   8982.6 total,   8980.4 free,      2.2 used.    863.8 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  428 root      20   0       0      0      0 S  17.7   0.0   0:03.65 kswapd0
+ 9105 root      20   0 1595544 503684  47496 S  13.2  31.1   3:09.12 enigma2
+14532 root      20   0    8676   4264   2308 R   4.4   0.3   0:00.04 top
+    1 root      20   0    1836   1304   1224 S   0.0   0.1   0:01.98 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:01.37 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:03.47 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.17 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.16 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.15 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/2
+   17 root      rt   0       0      0      0 S   0.0   0.0   0:00.17 migration+
+   18 root      20   0       0      0      0 S   0.0   0.0   0:00.17 ksoftirqd+
+
+[YASSIN LAG LOG - last start]
+01:37:09.551    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:09.551    observed 1/1: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:09.551       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:10.027 STALL #181 gap=241 ms | timer-excess=141 ms | screen=InfoBar -> InfoBar | key=DOWN 2506ms before last heartbeat | samples=1
+01:37:10.027    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:10.027    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:10.027       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:10.860 STALL #182 gap=181 ms | timer-excess=81 ms | screen=InfoBar -> InfoBar | key=DOWN 3497ms before last heartbeat | samples=1
+01:37:10.860    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:10.860    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:10.860       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:11.227 STALL #183 gap=254 ms | timer-excess=154 ms | screen=InfoBar -> InfoBar | key=DOWN 3793ms before last heartbeat | samples=1
+01:37:11.227    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:11.227    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:11.227       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:11.256    system after stall: load=1.61/0.82/0.52 MemAvailable=924104kB SwapFree=9196012kB VmRSS=466028 kB Threads=66
+01:37:11.256    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=30.6% iowait=0.0% procCPU=102.5% guiCPU=23.9%
+01:37:11.916 STALL #184 gap=264 ms | timer-excess=164 ms | screen=InfoBar -> InfoBar | key=DOWN 4497ms before last heartbeat | samples=1
+01:37:11.916    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:11.916    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:11.916       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:11.928    system after stall: load=1.61/0.82/0.52 MemAvailable=921012kB SwapFree=9196012kB VmRSS=466028 kB Threads=66
+01:37:11.929    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=38.5% iowait=0.0% procCPU=108.1% guiCPU=26.1%
+01:37:12.480 STALL #185 gap=316 ms | timer-excess=216 ms | screen=InfoBar -> InfoBar | key=DOWN 4996ms before last heartbeat | samples=3
+01:37:12.480    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:12.480    observed 1/3: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:12.481       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:12.481    observed 1/3: converter YassinLightBitrate [SKIN] at YassinLightBitrate.py:199 _data
+01:37:12.481       leaf: Components/Converter/YassinLightBitrate.py:199 _data | chain: base.run > base.mainLoop > YassinLightBitrate._data
+01:37:12.481    observed 1/3: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:12.481       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:12.489    system after stall: load=1.72/0.86/0.53 MemAvailable=921248kB SwapFree=9196012kB VmRSS=466424 kB Threads=67
+01:37:12.489    observed during stall: GUI state=S wchan=0
+01:37:12.489    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=38.5% iowait=0.0% procCPU=108.1% guiCPU=26.1%
+01:37:12.848 STALL #186 gap=181 ms | timer-excess=81 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:12.848    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:12.848    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:12.848       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:13.476 STALL #187 gap=196 ms | timer-excess=96 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:13.476    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:13.476    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:13.476       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:13.853 STALL #188 gap=169 ms | timer-excess=69 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:13.853    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:13.853    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:13.853       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:14.556 STALL #189 gap=263 ms | timer-excess=163 ms | screen=InfoBar -> InfoBar | key=EPG 311ms before last heartbeat | samples=1
+01:37:14.557    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:14.557    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+01:37:14.557       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+01:37:14.578    system after stall: load=1.72/0.86/0.53 MemAvailable=919856kB SwapFree=9196012kB VmRSS=467744 kB Threads=67
+01:37:14.579    observed during stall: GUI state=R wchan=futex_wait_queue_me
+01:37:14.579    recent CPU/IO (background window, not per-call): window=1.13s sysBusy=25.9% iowait=0.0% procCPU=93.4% guiCPU=30.8%
+01:37:15.548 STALL #190 gap=203 ms | timer-excess=103 ms | screen=InfoBar -> InfoBar | key=EPG 1406ms before last heartbeat | samples=1
+01:37:15.548    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:15.548    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:15.548       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:16.538 STALL #191 gap=181 ms | timer-excess=81 ms | screen=InfoBar -> InfoBar | key=EPG 2401ms before last heartbeat | samples=1
+01:37:16.538    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:16.538    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:16.538       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:16.871 STALL #192 gap=186 ms | timer-excess=86 ms | screen=InfoBar -> InfoBar | key=EPG 2703ms before last heartbeat | samples=1
+01:37:16.871    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:16.871    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:16.871       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:17.552 STALL #193 gap=177 ms | timer-excess=77 ms | screen=InfoBar -> InfoBar | key=EPG 3404ms before last heartbeat | samples=1
+01:37:17.552    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:17.552    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:17.552       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:18.018 STALL #194 gap=234 ms | timer-excess=134 ms | screen=InfoBar -> InfoBar | key=EPG 3806ms before last heartbeat | samples=1
+01:37:18.019    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:18.019    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:18.019       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:18.538 STALL #195 gap=173 ms | timer-excess=73 ms | screen=InfoBar -> InfoBar | key=EPG 4407ms before last heartbeat | samples=1
+01:37:18.539    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:18.539    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:18.539       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:19.543 STALL #196 gap=180 ms | timer-excess=80 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:19.543    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:19.543    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:19.543       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:20.206 STALL #197 gap=153 ms | timer-excess=53 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+01:37:20.207    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:20.550 STALL #198 gap=162 ms | timer-excess=62 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:20.550    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:20.550    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:20.551       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:21.492 STALL #199 gap=310 ms | timer-excess=210 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:21.493    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:21.493    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+01:37:21.493       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+01:37:21.511    system after stall: load=1.66/0.86/0.54 MemAvailable=916040kB SwapFree=9196012kB VmRSS=474352 kB Threads=65
+01:37:21.512    observed during stall: GUI state=R wchan=0
+01:37:21.512    recent CPU/IO (background window, not per-call): window=1.23s sysBusy=22.2% iowait=0.0% procCPU=80.4% guiCPU=29.2%
+01:37:24.052 STALL #200 gap=600 ms | timer-excess=500 ms | screen=InfoBar -> InfoBar | key=DOWN 18ms after last heartbeat | samples=3
+01:37:24.052    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:24.052    observed 1/3: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:24.052       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:24.052    observed 1/3: component Timeshift [image/other] obj=InfoBar at Timeshift.py:680 checkTimeshiftRunning
+01:37:24.052       leaf: Navigation.py:530 playService | chain: ButtonSetup.execButtonSetupProtected > InfoBarGenerics.zapUp > ChannelSelection.zap > Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService
+01:37:24.053    observed 1/3: source FrontendInfo [image/other] at FrontendInfo.py:52 updateTunerMask
+01:37:24.053       leaf: Tools/CList.py:5 __call__ | chain: FrontendInfo.updateTunerMask > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Element.changed > CList.__call__
+01:37:24.058    system after stall: load=1.61/0.87/0.54 MemAvailable=916800kB SwapFree=9196012kB VmRSS=474852 kB Threads=65
+01:37:24.058    observed during stall: GUI state=R wchan=futex_wait_queue_me
+01:37:24.059    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=20.6% iowait=0.0% procCPU=78.7% guiCPU=4.9%
+01:37:24.456 STALL #201 gap=185 ms | timer-excess=85 ms | screen=InfoBar -> InfoBar | key=DOWN 781ms before last heartbeat | samples=1
+01:37:24.456    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:24.456    observed 1/1: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:24.456       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:24.773 STALL #202 gap=326 ms | timer-excess=226 ms | screen=InfoBar -> InfoBar | key=DOWN 986ms before last heartbeat | samples=0
+01:37:24.773    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:24.783    system after stall: load=1.61/0.87/0.54 MemAvailable=915188kB SwapFree=9196012kB VmRSS=475200 kB Threads=65
+01:37:24.783    recent CPU/IO (background window, not per-call): window=1.13s sysBusy=25.4% iowait=0.0% procCPU=105.6% guiCPU=67.4%
+01:37:25.896 STALL #203 gap=205 ms | timer-excess=105 ms | screen=InfoBar -> InfoBar | key=DOWN 2081ms before last heartbeat | samples=1
+01:37:25.896    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:25.896    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+01:37:25.896       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+01:37:25.938 STALL #204 gap=160 ms | timer-excess=60 ms | screen=InfoBar -> InfoBar | key=DOWN 2286ms before last heartbeat | samples=1
+01:37:25.938    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:25.938    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:25.938       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:26.449 STALL #205 gap=188 ms | timer-excess=88 ms | screen=InfoBar -> InfoBar | key=DOWN 2785ms before last heartbeat | samples=1
+01:37:26.449    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:26.449    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:200 load_settings
+01:37:26.449       leaf: <skyshield2:plugin>:200 load_settings | chain: base.run > base.mainLoop
+01:37:26.732 STALL #206 gap=168 ms | timer-excess=68 ms | screen=InfoBar -> InfoBar | key=DOWN 3082ms before last heartbeat | samples=0
+01:37:26.732    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:27.131 STALL #207 gap=257 ms | timer-excess=157 ms | screen=InfoBar -> InfoBar | key=DOWN 3387ms before last heartbeat | samples=1
+01:37:27.132    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:27.132    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:27.132       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:27.152    system after stall: load=1.61/0.87/0.54 MemAvailable=913076kB SwapFree=9196012kB VmRSS=475424 kB Threads=65
+01:37:27.152    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=28.2% iowait=0.0% procCPU=90.8% guiCPU=28.9%
+01:37:27.747 STALL #208 gap=174 ms | timer-excess=74 ms | screen=InfoBar -> InfoBar | key=DOWN 4083ms before last heartbeat | samples=1
+01:37:27.747    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:27.747    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+01:37:27.747       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+01:37:28.267 STALL #209 gap=187 ms | timer-excess=87 ms | screen=InfoBar -> InfoBar | key=DOWN 4581ms before last heartbeat | samples=1
+01:37:28.267    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:28.267    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:28.267       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:28.992 STALL #210 gap=437 ms | timer-excess=337 ms | screen=InfoBar -> InfoBar | key=DOWN 157ms after last heartbeat | samples=3
+01:37:28.992    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:28.992    observed 1/3: plugin SystemPlugins/TSsatEditor [image/other] at __init__.py:16 _
+01:37:28.992       leaf: <frozen genericpath>:19 exists | chain: ButtonSetup.ButtonSetupGlobal > ButtonSetup.getKeyFunctions > ButtonSetup.getButtonSetupFunctions > PluginComponent.getPluginsForMenu > Plugin.__call__ > plugin.SatellitesEditorStart > __init__._
+01:37:28.993       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/SystemPlugins/TSsatEditor/__init__.py:16 _
+01:37:28.993    observed 1/3: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:28.993       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:28.993    observed 1/3: converter ConditionalShowHide [image/other] at ConditionalShowHide.py:57 changed
+01:37:28.993       leaf: Components/Element.py:38 <genexpr> | chain: ConditionalShowHide.changed > Element.changed > CList.__call__ > Pixmap.changed > Renderer.updateAnimationPolicy > Element.getIsAnimated > Element.<genexpr>
+01:37:29.028    system after stall: load=1.72/0.90/0.55 MemAvailable=915508kB SwapFree=9196012kB VmRSS=476744 kB Threads=65
+01:37:29.028    observed during stall: GUI state=S wchan=0
+01:37:29.028    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=25.9% iowait=0.0% procCPU=94.9% guiCPU=30.0%
+01:37:29.327 STALL #211 gap=176 ms | timer-excess=76 ms | screen=InfoBar -> InfoBar | key=DOWN 444ms before last heartbeat | samples=1
+01:37:29.328    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:29.328    observed 1/1: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:29.328       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:29.663 STALL #212 gap=274 ms | timer-excess=174 ms | screen=InfoBar -> InfoBar | key=DOWN 643ms before last heartbeat | samples=2
+01:37:29.663    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:29.663    observed 2/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:29.663       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > plugin.fired > plugin.request > plugin._read > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:29.685    system after stall: load=1.72/0.90/0.55 MemAvailable=914752kB SwapFree=9196012kB VmRSS=476744 kB Threads=65
+01:37:29.685    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=25.9% iowait=0.0% procCPU=94.9% guiCPU=30.0%
+01:37:30.831 STALL #213 gap=271 ms | timer-excess=171 ms | screen=InfoBar -> InfoBar | key=DOWN 1842ms before last heartbeat | samples=1
+01:37:30.832    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:30.832    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:30.832       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:30.841    system after stall: load=1.72/0.90/0.55 MemAvailable=914636kB SwapFree=9196012kB VmRSS=477008 kB Threads=65
+01:37:30.842    recent CPU/IO (background window, not per-call): window=1.08s sysBusy=22.7% iowait=0.0% procCPU=83.5% guiCPU=26.0%
+01:37:31.732 STALL #214 gap=168 ms | timer-excess=68 ms | screen=InfoBar -> InfoBar | key=DOWN 2841ms before last heartbeat | samples=1
+01:37:31.732    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:31.732    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:31.732       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:31.951 STALL #215 gap=194 ms | timer-excess=94 ms | screen=InfoBar -> InfoBar | key=DOWN 3044ms before last heartbeat | samples=0
+01:37:31.951    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:32.744 STALL #216 gap=486 ms | timer-excess=386 ms | screen=InfoBar -> InfoBar | key=DOWN 87ms after last heartbeat | samples=4
+01:37:32.744    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:32.744    observed 2/4: component Timeshift [image/other] obj=InfoBar at Timeshift.py:680 checkTimeshiftRunning
+01:37:32.744       leaf: <frozen genericpath>:19 exists | chain: ButtonSetup.execButtonSetupProtected > InfoBarGenerics.zapUp > ChannelSelection.zap > Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService
+01:37:32.744       origin hint: filesystem caller=/usr/lib/enigma2/python/Navigation.py:434 playService
+01:37:32.744    observed 1/4: converter ConditionalShowHide [image/other] at ConditionalShowHide.py:57 changed
+01:37:32.744       leaf: Components/Element.py:38 <genexpr> | chain: ConditionalShowHide.changed > Element.changed > CList.__call__ > Pixmap.changed > Renderer.updateAnimationPolicy > Element.getIsAnimated > Element.<genexpr>
+01:37:32.744    observed 1/4: component ServiceEventTracker [image/other] at ServiceEventTracker.py:83 event
+01:37:32.744       leaf: Screens/VolumeControl.py:378 eventStart | chain: Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > VolumeControl.eventStart
+01:37:32.764    system after stall: load=1.58/0.89/0.55 MemAvailable=914120kB SwapFree=9196012kB VmRSS=477856 kB Threads=65
+01:37:32.765    observed during stall: GUI state=S wchan=0
+01:37:32.765    recent CPU/IO (background window, not per-call): window=1.12s sysBusy=24.5% iowait=0.0% procCPU=85.1% guiCPU=27.8%
+01:37:33.070 STALL #217 gap=222 ms | timer-excess=122 ms | screen=InfoBar -> InfoBar | key=DOWN 513ms before last heartbeat | samples=1
+01:37:33.071    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:33.071    observed 1/1: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:33.071       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:33.327 STALL #218 gap=222 ms | timer-excess=122 ms | screen=InfoBar -> InfoBar | key=DOWN 741ms before last heartbeat | samples=1
+01:37:33.327    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:33.327    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:33.327       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > plugin.fired > plugin.request > plugin._read > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:34.047 STALL #219 gap=268 ms | timer-excess=168 ms | screen=InfoBar -> InfoBar | key=DOWN 1426ms before last heartbeat | samples=0
+01:37:34.048    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:34.055    system after stall: load=1.58/0.89/0.55 MemAvailable=912972kB SwapFree=9196012kB VmRSS=478648 kB Threads=65
+01:37:34.056    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=36.4% iowait=0.0% procCPU=92.6% guiCPU=34.1%
+01:37:34.456 STALL #220 gap=187 ms | timer-excess=87 ms | screen=InfoBar -> InfoBar | key=DOWN 1910ms before last heartbeat | samples=1
+01:37:34.456    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:34.456    observed 1/1: plugin Extensions/AudioPulse [image/other] at webremote.py:45 drain
+01:37:34.456       leaf: Plugins/Extensions/AudioPulse/core/webremote.py:45 drain | chain: base.run > base.mainLoop > webremote.drain
+01:37:34.967 STALL #221 gap=198 ms | timer-excess=98 ms | screen=InfoBar -> InfoBar | key=DOWN 2410ms before last heartbeat | samples=1
+01:37:34.967    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:34.967    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:34.967       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:35.568 STALL #222 gap=189 ms | timer-excess=89 ms | screen=InfoBar -> InfoBar | key=DOWN 3013ms before last heartbeat | samples=1
+01:37:35.568    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:35.568    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:35.569       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:35.966 STALL #223 gap=190 ms | timer-excess=90 ms | screen=InfoBar -> InfoBar | key=DOWN 3414ms before last heartbeat | samples=1
+01:37:35.966    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:35.966    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:35.966       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:36.525 STALL #224 gap=331 ms | timer-excess=231 ms | screen=InfoBar -> InfoBar | key=DOWN 79ms after last heartbeat | samples=3
+01:37:36.525    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:36.525    observed 2/3: component Timeshift [image/other] obj=InfoBar at Timeshift.py:680 checkTimeshiftRunning
+01:37:36.525       leaf: Navigation.py:293 dispatchEvent | chain: InfoBarGenerics.zapUp > ChannelSelection.zap > Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService > Navigation.dispatchEvent
+01:37:36.525    observed 1/3: component ServiceEventTracker [image/other] at ServiceEventTracker.py:83 event
+01:37:36.525       leaf: Screens/VolumeControl.py:378 eventStart | chain: Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > VolumeControl.eventStart
+01:37:36.536    system after stall: load=1.58/0.89/0.55 MemAvailable=912428kB SwapFree=9196012kB VmRSS=479504 kB Threads=65
+01:37:36.536    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=23.9% iowait=0.0% procCPU=81.9% guiCPU=27.0%
+01:37:36.773 STALL #225 gap=181 ms | timer-excess=81 ms | screen=InfoBar -> InfoBar | key=DOWN 338ms before last heartbeat | samples=1
+01:37:36.773    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:36.774    observed 1/1: converter YassinInfo [SKIN] obj=YassinInfo(CpuLoad) at YassinInfo.py:268 _cpu
+01:37:36.774       leaf: Components/Converter/YassinInfo.py:268 _cpu | chain: YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo._cpu
+01:37:37.057 STALL #226 gap=188 ms | timer-excess=88 ms | screen=InfoBar -> InfoBar | key=DOWN 532ms before last heartbeat | samples=1
+01:37:37.057    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:37.057    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:37.057       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:37.961 STALL #227 gap=189 ms | timer-excess=89 ms | screen=InfoBar -> InfoBar | key=DOWN 1523ms before last heartbeat | samples=1
+01:37:37.961    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:37.961    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:37.962       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:38.967 STALL #228 gap=183 ms | timer-excess=83 ms | screen=InfoBar -> InfoBar | key=OK 36ms after last heartbeat | samples=1
+01:37:38.967    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:38.968    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:38.968       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:39.354 STALL #229 gap=305 ms | timer-excess=205 ms | screen=InfoBar -> ChannelSelection [ChannelSelection_PIG] | key=OK 251ms before last heartbeat | samples=1
+01:37:39.354    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:39.354    observed 1/1: renderer Picon [image/other] at Picon.py:102 findPicon
+01:37:39.354       leaf: <frozen genericpath>:19 exists | chain: plugin._sb_getChannelSelectionPiconName > plugin._smart_picon_fallback > Picon.getChannelSelectionPiconName > plugin._sb_getPiconName > plugin._smart_picon_fallback > Picon.getPiconName > Picon.findPicon
+01:37:39.354       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/Picon.py:102 findPicon
+01:37:39.359    system after stall: load=1.54/0.89/0.55 MemAvailable=910580kB SwapFree=9196012kB VmRSS=481088 kB Threads=65
+01:37:39.359    recent CPU/IO (background window, not per-call): window=1.10s sysBusy=26.6% iowait=0.0% procCPU=95.0% guiCPU=28.1%
+01:37:40.463 STALL #230 gap=170 ms | timer-excess=70 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 1353ms before last heartbeat | samples=0
+01:37:40.463    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:41.307 STALL #231 gap=158 ms | timer-excess=58 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 2349ms before last heartbeat | samples=0
+01:37:41.307    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:41.602 STALL #232 gap=230 ms | timer-excess=130 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 2550ms before last heartbeat | samples=1
+01:37:41.603    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:41.603    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:41.603       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:42.336 STALL #233 gap=153 ms | timer-excess=53 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 3353ms before last heartbeat | samples=1
+01:37:42.336    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:42.336    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+01:37:42.336       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+01:37:42.727 STALL #234 gap=163 ms | timer-excess=63 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 3752ms before last heartbeat | samples=1
+01:37:42.727    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:42.727    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:42.727       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:43.324 STALL #235 gap=154 ms | timer-excess=54 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 4349ms before last heartbeat | samples=1
+01:37:43.324    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:43.324    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:43.324       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:43.867 STALL #236 gap=185 ms | timer-excess=85 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 4850ms before last heartbeat | samples=1
+01:37:43.867    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:43.868    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+01:37:43.868       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+01:37:45.086 STALL #237 gap=213 ms | timer-excess=113 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 201ms after last heartbeat | samples=1
+01:37:45.086    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:45.086    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:45.086       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:45.262 STALL #238 gap=270 ms | timer-excess=170 ms | screen=ChannelSelection [ChannelSelection_PIG] -> InfoBar | key=OK 11ms before last heartbeat | samples=2
+01:37:45.262    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:45.263    observed 1/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:45.263       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: Element.setSuspend > Element.checkSuspend > Element.setSuspend > plugin._patchedDoSuspend > FrontendStatus.doSuspend > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:45.263    observed 1/2: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:45.263       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:45.265    system after stall: load=1.57/0.91/0.56 MemAvailable=905940kB SwapFree=9196012kB VmRSS=485644 kB Threads=64
+01:37:45.265    observed during stall: GUI state=R wchan=0
+01:37:45.265    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=30.0% iowait=0.0% procCPU=79.9% guiCPU=24.1%
+01:37:46.640 STALL #239 gap=474 ms | timer-excess=374 ms | screen=InfoBar -> InfoBar | key=DOWN 297ms after last heartbeat | samples=4
+01:37:46.640    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:46.640    observed 1/4: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:46.640       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:46.640    observed 1/4: plugin SystemPlugins/TSsatEditor [image/other] at __init__.py:16 _
+01:37:46.640       leaf: <frozen genericpath>:19 exists | chain: ButtonSetup.ButtonSetupGlobal > ButtonSetup.getKeyFunctions > ButtonSetup.getButtonSetupFunctions > PluginComponent.getPluginsForMenu > Plugin.__call__ > plugin.SatellitesEditorStart > __init__._
+01:37:46.640       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/SystemPlugins/TSsatEditor/__init__.py:16 _
+01:37:46.640    observed 1/4: source FrontendInfo [image/other] at FrontendInfo.py:34 serviceEnd
+01:37:46.641       leaf: Tools/CList.py:3 __getattr__ | chain: Navigation.dispatchEvent > PerServiceDisplay.event > FrontendInfo.serviceEnd > Element.changed > CList.__call__ > Element.changed > CList.__getattr__
+01:37:46.641    observed 1/4: component ServiceEventTracker [image/other] at ServiceEventTracker.py:83 event
+01:37:46.641       leaf: Screens/VolumeControl.py:378 eventStart | chain: Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > VolumeControl.eventStart
+01:37:46.649    system after stall: load=1.57/0.91/0.56 MemAvailable=906652kB SwapFree=9196012kB VmRSS=485592 kB Threads=64
+01:37:46.649    observed during stall: GUI state=R wchan=0
+01:37:46.649    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=9.2% iowait=0.0% procCPU=33.7% guiCPU=30.7%
+01:37:46.836 STALL #240 gap=185 ms | timer-excess=85 ms | screen=InfoBar -> InfoBar | key=DOWN 210ms before last heartbeat | samples=1
+01:37:46.836    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:46.836    observed 1/1: enigma native or unclassified (not proven) [image/other] at Navigation.py:293 dispatchEvent
+01:37:46.836       leaf: Navigation.py:293 dispatchEvent | chain: base.run > base.mainLoop > Navigation.dispatchEvent
+01:37:47.072 STALL #241 gap=207 ms | timer-excess=107 ms | screen=InfoBar -> InfoBar | key=DOWN 402ms before last heartbeat | samples=1
+01:37:47.072    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:47.073    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:47.073       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > plugin.fired > plugin.request > plugin._read > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:48.252 STALL #242 gap=268 ms | timer-excess=168 ms | screen=InfoBar -> InfoBar | key=DOWN 1502ms before last heartbeat | samples=2
+01:37:48.252    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:48.252    observed 2/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:48.252       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:48.254    system after stall: load=1.61/0.92/0.57 MemAvailable=904852kB SwapFree=9196012kB VmRSS=485592 kB Threads=64
+01:37:48.254    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=31.1% iowait=0.0% procCPU=54.9% guiCPU=44.9%
+01:37:48.786 STALL #243 gap=311 ms | timer-excess=211 ms | screen=InfoBar -> InfoBar | key=DOWN 7ms after last heartbeat | samples=2
+01:37:48.787    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:48.787    observed 1/2: renderer Picon [image/other] at Picon.py:102 findPicon
+01:37:48.787       leaf: <frozen genericpath>:19 exists | chain: Element.changed > CList.__call__ > Picon.changed > plugin._sb_getPiconName > plugin._smart_picon_fallback > Picon.getPiconName > Picon.findPicon
+01:37:48.787       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/Picon.py:102 findPicon
+01:37:48.787    observed 1/2: component ServiceEventTracker [image/other] at ServiceEventTracker.py:83 event
+01:37:48.787       leaf: Screens/VolumeControl.py:378 eventStart | chain: Timeshift.checkTimeshiftRunning > BoundFunction.__call__ > ChannelSelection.zapCheckTimeshiftCallback > Navigation.playService > Navigation.dispatchEvent > ServiceEventTracker.event > VolumeControl.eventStart
+01:37:48.802    system after stall: load=1.61/0.92/0.57 MemAvailable=906764kB SwapFree=9196012kB VmRSS=485592 kB Threads=64
+01:37:48.803    observed during stall: GUI state=R wchan=futex_wait_queue_me
+01:37:48.803    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=10.9% iowait=0.0% procCPU=39.3% guiCPU=32.4%
+01:37:49.284 STALL #244 gap=246 ms | timer-excess=146 ms | screen=InfoBar -> InfoBar | key=DOWN 539ms before last heartbeat | samples=1
+01:37:49.285    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:49.285    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:49.285       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > plugin.fired > plugin.request > plugin._read > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:50.020 STALL #245 gap=243 ms | timer-excess=143 ms | screen=InfoBar -> InfoBar | key=DOWN 1292ms before last heartbeat | samples=2
+01:37:50.020    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:50.021    observed 1/2: renderer Picon [image/other] at Picon.py:102 findPicon
+01:37:50.021       leaf: <frozen genericpath>:19 exists | chain: Element.changed > CList.__call__ > Picon.changed > plugin._sb_getPiconName > plugin._smart_picon_fallback > Picon.getPiconName > Picon.findPicon
+01:37:50.021       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/Picon.py:102 findPicon
+01:37:50.021    observed 1/2: converter YassinEvents [SKIN] obj=YassinEvents(4) at YassinEvents.py:250 getBoolean
+01:37:50.021       leaf: Components/Converter/YassinEvents.py:250 getBoolean | chain: CList.__call__ > Element.changed > CList.__call__ > ConditionalShowHide.changed > ConditionalShowHide.calcVisibility > Element.wrapper > YassinEvents.getBoolean
+01:37:50.219 STALL #246 gap=162 ms | timer-excess=62 ms | screen=InfoBar -> InfoBar | key=DOWN 1589ms before last heartbeat | samples=0
+01:37:50.219    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:51.121 STALL #247 gap=169 ms | timer-excess=69 ms | screen=InfoBar -> InfoBar | key=DOWN 2492ms before last heartbeat | samples=1
+01:37:51.121    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:51.121    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:51.121       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:51.574 STALL #248 gap=158 ms | timer-excess=58 ms | screen=InfoBar -> InfoBar | key=DOWN 2892ms before last heartbeat | samples=1
+01:37:51.574    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:51.574    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:51.574       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+01:37:52.125 STALL #249 gap=151 ms | timer-excess=51 ms | screen=InfoBar -> InfoBar | key=DOWN 3492ms before last heartbeat | samples=1
+01:37:52.125    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:52.125    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+01:37:52.125       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+01:37:52.629 STALL #250 gap=179 ms | timer-excess=79 ms | screen=InfoBar -> InfoBar | key=DOWN 3992ms before last heartbeat | samples=0
+01:37:52.629    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:53.745 STALL #251 gap=199 ms | timer-excess=99 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+01:37:53.745    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+01:37:54.902 STALL #252 gap=224 ms | timer-excess=124 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:54.903    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:54.903    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12007 _import_prepared_epg_raw
+01:37:54.903       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12007 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+01:37:55.128 STALL #253 gap=152 ms | timer-excess=52 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+01:37:55.128    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:55.128    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+01:37:55.128       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: CList.__call__ > Label.changed > Element.wrapper > yassinFrontendInfo.getText > yassinFrontendInfo._signal > yassinFrontendInfo._signalSnapshot > FrontendStatus.getFrontendStatus
+01:37:56.134 STALL #254 gap=261 ms | timer-excess=161 ms | screen=InfoBar -> InfoBar | key=key114 247ms after last heartbeat | samples=1
+01:37:56.134    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:37:56.134    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:200 load_settings
+01:37:56.134       leaf: <skyshield2:plugin>:200 load_settings | chain: base.run > base.mainLoop
+01:37:56.136    system after stall: load=1.56/0.93/0.57 MemAvailable=901340kB SwapFree=9196012kB VmRSS=487232 kB Threads=64
+01:37:56.136    recent CPU/IO (background window, not per-call): window=1.12s sysBusy=15.2% iowait=0.4% procCPU=41.1% guiCPU=36.7%
+01:38:01.281 STALL #255 gap=301 ms | timer-excess=201 ms | screen=InfoBar -> PluginBrowser [PluginBrowserGrid] | key=GREEN 180ms before last heartbeat | samples=2
+01:38:01.281    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:38:01.281    observed 2/2: picture LoadPixmap while building PluginBrowser [image/other] at LoadPixmap.py:21 LoadPixmap
+01:38:01.282       leaf: Tools/LoadPixmap.py:21 LoadPixmap | chain: PluginBrowser.createGUIScreen > Screen.createGUIScreen > PluginBrowser.layoutFinished > PluginBrowser.updatePluginList > Plugin.__getattribute__ > Plugin.icon > LoadPixmap.LoadPixmap
+01:38:01.282       picture: /usr/lib/enigma2/python/Plugins/Extensions/ElieSatPanelInstaller/assets/icon/panel_logo.png
+01:38:01.283    system after stall: load=1.43/0.91/0.57 MemAvailable=894120kB SwapFree=9196012kB VmRSS=497320 kB Threads=64
+01:38:01.283    observed during stall: GUI state=R wchan=0
+01:38:01.283    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=6.2% iowait=0.0% procCPU=16.9% guiCPU=15.9%
+01:38:09.142 STALL #256 gap=187 ms | timer-excess=87 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 3028ms before last heartbeat | samples=1
+01:38:09.143    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:38:09.143    observed 1/1: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1249 _posterStats
+01:38:09.143       leaf: <frozen genericpath>:86 getsize | chain: base.mainLoop > plugin.<lambda> > plugin._openHome > Screen.applySkin > Screen.createGUIScreen > plugin._fill > plugin._posterStats
+01:38:09.143       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/plugin.py:1249 _posterStats
+01:38:12.410 STALL #257 gap=151 ms | timer-excess=51 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 25ms after last heartbeat | samples=1
+01:38:12.410    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:38:12.410    observed 1/1: plugin Extensions/YassinSetup while building YassinReportScreen [SKIN] at yassinreport.py:582 openReport
+01:38:12.410       leaf: skin.py:1084 backgroundColor | chain: yassinreport.openReport > Screen.applySkin > Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.backgroundColor
+01:38:14.361 STALL #258 gap=207 ms | timer-excess=107 ms | screen=YassinReportScreen -> NewVirtualKeyBoard | key=OK 56ms after last heartbeat | samples=1
+01:38:14.361    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:38:14.361    observed 1/1: plugin Extensions/YassinSetup while building NewVirtualKeyBoard [SKIN] at yassinreport.py:442 editName
+01:38:14.361       leaf: skin.py:1509 zPosition | chain: Screen.createGUIScreen > YassinCompatibility.applySkin > GUIComponent.applySkin > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.zPosition
+01:38:49.138 STALL #259 gap=171 ms | timer-excess=71 ms | screen=NewVirtualKeyBoard -> NewVirtualKeyBoard | key=OK 1312ms before last heartbeat | samples=1
+01:38:49.138    evidence=limited/mixed samples (sampling only; not measured function duration)
+01:38:49.138    observed 1/1: component ScrollLabel [image/other] at ScrollLabel.py:225 setText
+01:38:49.139       leaf: Components/ScrollLabel.py:225 setText | chain: base.run > base.mainLoop > Navigation.dispatchEvent > ServiceEventTracker.event > InfoBarGenerics.getEvent > InfoBarGenerics.setEvent > ScrollLabel.setText
+01:38:50.104 ---- slow screens/actions (count / total timer excess / max excess) ----
+01:38:50.104     82x   12617 ms  max   519 ms  InfoBar | DOWN
+01:38:50.104     37x    8317 ms  max  3380 ms  ChannelSelection [ChannelSelection_PIG] | OK
+01:38:50.104     39x    6336 ms  max   640 ms  InfoBar | UP
+01:38:50.104     20x    6103 ms  max  1948 ms  ChannelSelection [ChannelSelection_PIG] | -
+01:38:50.104     16x    5079 ms  max  3416 ms  InfoBar | OK
+01:38:50.104      7x    1452 ms  max   511 ms  InfoBar | EXIT
+01:38:50.104     11x    1362 ms  max   169 ms  ChannelSelection [ChannelSelection_PIG] | DOWN
+01:38:50.104      5x    1281 ms  max   517 ms  ChannelSelection [ChannelSelection_PIG] | RIGHT
+01:38:50.104      8x    1127 ms  max   222 ms  ChannelSelection [ChannelSelection_PIG] | UP
+01:38:50.104      6x    1122 ms  max   475 ms  ChannelSelection [ChannelSelection_PIG] | LEFT
+
+[CRASH LOGS]
+found: 1
+
+--- yassin-crash.log (2026-12-13 01:34)
+
+===== 2026-12-13 01:29:26  skin package 1.11-r173 =====
+
+===== 2026-12-13 01:34:49  skin package 1.11-r173 =====
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r4
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-audiopulse - 1.0.55
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-cacheflush - V1.17-git36+34549520+3454952d74-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r2
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-dvdplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 207-r90
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-mediascanner - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-minitv - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-quadpip - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.62
+enigma2-plugin-extensions-skybluebrowser - 9.3.4
+enigma2-plugin-extensions-skyblueiptv - 13.2.2
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin - V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-settings-defaultsat - 8.1.0~beta+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-yassin-fhd - 1.11-r173
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1217+006a6190+006a619c45-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-hotplug - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-videotune - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
