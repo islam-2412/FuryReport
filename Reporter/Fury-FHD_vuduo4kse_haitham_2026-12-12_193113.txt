@@ -1,0 +1,281 @@
+FuryReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.0.1
+Skin      : Fury-FHD 9.2-r14
+Date      : 2026-12-12 19:31:13
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 1 h 2 min
+Load      : 1.02 0.94 0.69 1/238 13984
+Memory    : 1581 MB total, 1024 MB available
+Swap      : 790 MB (free 790 MB)
+Flash     : 188734 MB free of 230099 MB
+CPU temp  : 46 C
+
+[TOP PROCESSES]
+top - 19:31:13 up  1:02,  1 user,  load average: 1.02, 0.94, 0.69
+Tasks: 138 total, 1 running, 137 sleep, 0 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  3.3 us,  3.3 sy,  0.0 ni, 92.3 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st 
+MiB Mem :   1581.2 total,    469.3 free,    559.9 used,    583.4 buff/cache     
+MiB Swap:    790.6 total,    790.6 free,      0.0 used.   1021.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 9100 root      20   0 1058888 494460  52148 S  14.0  30.5   2:45.24 enigma2
+13986 root      20   0    8676   4212   2256 R   4.7   0.3   0:00.03 top
+    1 root      20   0    1836   1428   1348 S   0.0   0.1   0:01.96 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:02.71 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.40 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:03.79 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.12 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.13 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/2
+   17 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration+
+   18 root      20   0       0      0      0 S   0.0   0.0   0:00.14 ksoftirqd+
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 16
+
+--- yassin-crash.log (2026-12-12 19:28)
+
+===== 2026-12-12 14:27:24  skin package 1.11-r169 =====
+
+===== 2026-12-12 14:33:05  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:59:29  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:02:38  skin package 1.11-r169 =====
+
+===== 2026-12-12 16:13:12  skin package 1.11-r169 =====
+
+===== 2026-12-12 15:22:16  skin package 1.11-r169 =====
+
+===== 2026-12-12 17:28:39  skin package 1.11-r172 =====
+
+===== 2026-12-12 17:55:17  skin package 1.11-r172 =====
+
+===== 2026-12-12 17:52:32  skin package 1.11-r172 =====
+
+===== 2026-12-12 18:46:37  skin package 1.11-r173 =====
+
+===== 2026-12-12 18:53:18  skin package 1.11-r173 =====
+
+===== 2026-12-12 19:25:02  skin package 1.11-r173 =====
+
+===== 2026-12-12 19:26:18  skin package 1.11-r173 =====
+
+===== 2026-12-12 19:28:19  skin package 1.11-r173 =====
+
+--- 20261212-174415-enigma2-crash.log (2026-12-12 17:44)
+OpenATV Enigma2 crash log
+
+crashdate=Sat Dec 12 17:44:15 2026
+compiledate=Dec  6 2026
+skin=ThamerNavyBlue/skin.xml
+sourcedate=2026-12-06
+branch=8.0
+rev=36375+a11d109
+component=Enigma2
+
+model=vuduo4kse
+machinebuild=vuduo4kse
+imageversion=8.0.1
+imagebuild=20261211
+
+kernelcmdline=kexec=1 libata.force=1:3.0G,2:3.0G,3:3.0G rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M vmalloc=622m bmem=630m@394m bmem=383m@1665m bmem=443m@2625m kernel=duo4kse/linuxrootfs4/zImage root=/dev/sda1 rootsubdir=duo4kse/linuxrootfs4
+
+nimsockets:
+NIM Socket 0:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 0
+NIM Socket 1:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 1
+NIM Socket 2:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 2
+NIM Socket 3:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 3
+NIM Socket 4:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 4
+NIM Socket 5:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 5
+NIM Socket 6:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 6
+NIM Socket 7:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(45308X FBC)
+	Frontend_Device: 7
+
+
+
+
+
+
+
+
+
+
+
+17:28:26.9469 [Enigma] Python path is '/usr/lib/enigma2/python'.
+17:28:26.9471 [Enigma] DVB API version 5, DVB API version minor 12.
+17:28:26.9471 [Enigma] Enigma debug level 3.
+17:28:26.9471 [Enigma] sourcedate 2026-12-06 / 8.0 36375+a11d109.
+17:28:41.6967 Traceback (most recent call last):
+17:28:41.6971   File "/usr/lib/enigma2/python/skin.py", line 2528, in processWidget
+17:28:41.6971   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+17:28:41.6972 ModuleNotFoundError: No module named 'Components.Converter.HddState'
+17:28:41.6975 
+During handling of the above exception, another exception occurred:
+
+17:28:41.6976 Traceback (most recent call last):
+17:28:41.6977   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:28:41.6978   File "/usr/lib/enigma2/python/skin.py", line 2530, in processWidget
+17:28:41.6979 skin.SkinError: [Skin] Error: Converter 'HddState' not found!
+17:28:59.3929 [eDVBPESReader] Created. Opening demux
+17:28:59.3931 [eDVBPESReader] Created. Opening demux
+17:29:10.4329 Traceback (most recent call last):
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:29:10.4333   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:29:10.4334 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:37.8363 Traceback (most recent call last):
+17:40:37.8365   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:37.8366   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:37.8366 skin.SkinError: [Skin] Error: The source 'desc' was not found in screen 'PluginBrowserSummary'!
+17:40:50.9780 Traceback (most recent call last):
+17:40:50.9783   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9784   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9785 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:40:50.9802 Traceback (most recent call last):
+17:40:50.9804   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:40:50.9805   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:40:50.9806 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:41:04.2933 Traceback (most recent call last):
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2936   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2937 skin.SkinError: [Skin] Error: The source 'parent.Text' was not found in screen 'MessageBox_summary'!
+17:41:04.2954 Traceback (most recent call last):
+17:41:04.2955   File "/usr/lib/enigma2/python/skin.py", line 2655, in processScreen
+17:41:04.2956   File "/usr/lib/enigma2/python/skin.py", line 2478, in processWidget
+17:41:04.2957 skin.SkinError: [Skin] Error: The source 'parent.selectedChoice' was not found in screen 'MessageBox_summary'!
+17:44:15.0728 Traceback (most recent call last):
+17:44:15.0748   File "/usr/lib/enigma2/python/StartEnigma.py", line 105, in processDelay
+    callback(*retVal)
+    ~~~~~~~~^^^^^^^^^
+17:44:15.0749   File "/usr/lib/enigma2/python/Plugins/Extensions/SimplySports/plugin.py", line 39057, in single_league_selected
+    self.monitor.set_league(idx)
+    ^^^^^^^^^^^^
+17:44:15.0750 AttributeError: 'SimpleSportsScreen' object has no attribute 'monitor'
+17:44:15.0751 [ePyObject] (PyObject_CallObject(<bound method Session.processDelay of <__main__.Session object at 0xa6b15af8>>,()) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-audiopulse - 1.0.55
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r1
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 1:2.07-r99
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-minitv - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-quadpip - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.60
+enigma2-plugin-extensions-skybluebrowser - 9.3.1
+enigma2-plugin-extensions-skyblueiptv - 13.1.3
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-smarttranslator - 2.2
+enigma2-plugin-extensions-telnet7recording - 1.1
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-settings-defaultsat - 8.0.1+git137+6b809e40+6b809e4e4d-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3023+6d059200+6d05920ce2-r1
+enigma2-plugin-skins-thamer7 - 10.8.3
+enigma2-plugin-skins-thamernavyblue - 1.1.20
+enigma2-plugin-skins-yassin-fhd - 1.11-r173
+enigma2-plugin-softcams-ncam - V16.2-r0
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1217+006a6190+006a619c45-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git438+d7c648d0+d7c648db4b-r0
+enigma2-plugin-systemplugins-bluetoothsetup - V1.0-git48+31275730+31275737d8-r1
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36375+a11d1090+a11d109d4a-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
