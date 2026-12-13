@@ -1,0 +1,542 @@
+YassinReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.1.0~beta
+Skin      : YASSIN-FHD 1.11-r177
+Date      : 2026-12-13 13:56:51
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 0 h 11 min
+Load      : 0.32 0.48 0.36 1/228 13304
+Memory    : 1581 MB total, 1080 MB available
+Swap      : 790 MB (free 790 MB)
+Flash     : 188422 MB free of 230099 MB
+CPU temp  : 41 C
+
+[TOP PROCESSES]
+top - 13:56:52 up 11 min,  1 user,  load average: 0.32, 0.48, 0.36
+Tasks: 139 total, 1 running, 136 sleep, 0 d-sleep, 0 stopped, 2 zombie
+%Cpu(s):  8.8 us, 22.0 sy,  0.0 ni, 68.1 id,  0.0 wa,  0.0 hi,  1.1 si,  0.0 st 
+MiB Mem :   1581.2 total,    637.0 free,    505.6 used,    462.7 buff/cache     
+MiB Swap:    790.6 total,    790.6 free,      0.0 used.   1075.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 5189 root      20   0 1486496 443492  47288 S  14.0  27.4   3:12.99 enigma2
+13300 root      20   0    3156   2840   2292 S  14.0   0.2   0:00.03 odhcp6c-u+
+ 1523 root      20   0  533480   4124   3960 S   4.7   0.3   0:10.74 dvb_server
+13306 root      20   0    8676   4268   2312 R   4.7   0.3   0:00.03 top
+    1 root      20   0    1836   1372   1292 S   0.0   0.1   0:01.92 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:00.21 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.04 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:00.71 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.07 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/2
+
+[YASSIN LAG LOG - last start]
+13:52:32.544    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:32.878 STALL #35 gap=168 ms | timer-excess=68 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 31ms before last heartbeat | samples=1
+13:52:32.878    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:32.878    observed 1/1: renderer yassinNxtEvnt [SKIN] at yassinNxtEvnt.py:571 _furynxt_lang_rows_cache_get_latest
+13:52:32.878       leaf: Components/Renderer/yassinNxtEvnt.py:571 _furynxt_lang_rows_cache_get_latest | chain: ChannelSelection.updateEventInfo > ServiceEvent.newService > Element.changed > CList.__call__ > yassinNxtEvnt.changed > yassinNxtEvnt._furynxt_furyepg_language_events > yassinNxtEvnt._furynxt_lang_rows_cache_get_latest
+13:52:33.338 STALL #36 gap=177 ms | timer-excess=77 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 135ms before last heartbeat | samples=0
+13:52:33.338    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:33.823 STALL #37 gap=261 ms | timer-excess=161 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 462ms before last heartbeat | samples=2
+13:52:33.824    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:33.824    observed 1/2: enigma native or unclassified (not proven) [image/other] at <skyshield2:recovery>:156 tick
+13:52:33.824       leaf: <skyshield2:recovery>:156 tick | chain: base.run > base.mainLoop
+13:52:33.824    observed 1/2: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:52:33.824       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:52:33.907    system after stall: load=0.63/0.63/0.35 MemAvailable=1118812kB SwapFree=809584kB VmRSS=429996 kB Threads=57
+13:52:33.907    recent CPU/IO (background window, not per-call): window=1.05s sysBusy=26.0% iowait=0.0% procCPU=98.7% guiCPU=19.9%
+13:52:34.909 STALL #38 gap=217 ms | timer-excess=117 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1659ms before last heartbeat | samples=1
+13:52:34.909    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:34.909    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+13:52:34.909       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+13:52:35.051 STALL #39 gap=166 ms | timer-excess=66 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1876ms before last heartbeat | samples=1
+13:52:35.051    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:35.051    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:200 load_settings
+13:52:35.051       leaf: <skyshield2:plugin>:200 load_settings | chain: base.run > base.mainLoop
+13:52:37.145 STALL #40 gap=161 ms | timer-excess=61 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 3959ms before last heartbeat | samples=1
+13:52:37.145    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:37.145    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:52:37.145       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:52:38.264 STALL #41 gap=176 ms | timer-excess=76 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:52:38.264    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:38.264    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:52:38.264       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:52:39.381 STALL #42 gap=188 ms | timer-excess=88 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:52:39.381    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:39.381    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:52:39.381       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:52:40.502 STALL #43 gap=207 ms | timer-excess=107 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:52:40.503    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:40.503    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:52:40.503       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:52:43.819 STALL #44 gap=162 ms | timer-excess=62 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:43.819    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:44.937 STALL #45 gap=178 ms | timer-excess=78 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:44.938    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:46.050 STALL #46 gap=193 ms | timer-excess=93 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:46.051    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:47.176 STALL #47 gap=213 ms | timer-excess=113 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:47.176    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:48.283 ---- slow screens/actions (count / total timer excess / max excess) ----
+13:52:48.283      8x   10520 ms  max  3190 ms  InfoBar | -
+13:52:48.283      6x    1893 ms  max   945 ms  Menu [Menumainmenu] | MENU
+13:52:48.284     11x     936 ms  max   113 ms  ChannelSelection [ChannelSelection_PIG] | -
+13:52:48.284      9x     803 ms  max   161 ms  ChannelSelection [ChannelSelection_PIG] | DOWN
+13:52:48.284      2x     625 ms  max   524 ms  Menu [Menumainmenu] | -
+13:52:48.284      1x     566 ms  max   566 ms  FavTeamToast | -
+13:52:48.284      4x     519 ms  max   256 ms  ChannelSelection [ChannelSelection_PIG] | OK
+13:52:48.284      2x     501 ms  max   251 ms  InformationDistribution | OK
+13:52:48.284      1x     196 ms  max   196 ms  PluginBrowser [PluginBrowserGrid] | GREEN
+13:52:48.284      2x     185 ms  max    97 ms  ChannelSelection [ChannelSelection_PIG] | LEFT
+13:52:50.523 STALL #48 gap=163 ms | timer-excess=63 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:50.523    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:51.644 STALL #49 gap=182 ms | timer-excess=82 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:51.644    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:52.754 STALL #50 gap=197 ms | timer-excess=97 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:52.754    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:53.876 STALL #51 gap=214 ms | timer-excess=114 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:53.876    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:56.142 STALL #52 gap=151 ms | timer-excess=51 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:52:56.142    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:52:56.142    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:52:56.142       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:52:57.229 STALL #53 gap=169 ms | timer-excess=69 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:57.229    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:58.346 STALL #54 gap=185 ms | timer-excess=85 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:58.346    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:52:59.463 STALL #55 gap=199 ms | timer-excess=99 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:52:59.463    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:00.577 STALL #56 gap=216 ms | timer-excess=116 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:00.577    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:01.744 STALL #57 gap=157 ms | timer-excess=57 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:53:01.744    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:01.744    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:53:01.744       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:53:02.859 STALL #58 gap=164 ms | timer-excess=64 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:53:02.859    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:02.859    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:53:02.859       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:53:03.939 STALL #59 gap=183 ms | timer-excess=83 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:03.940    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:05.059 STALL #60 gap=198 ms | timer-excess=98 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:05.059    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:06.178 STALL #61 gap=212 ms | timer-excess=112 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:06.178    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:08.443 STALL #62 gap=151 ms | timer-excess=51 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:53:08.443    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:08.443    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+13:53:08.443       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+13:53:09.524 STALL #63 gap=165 ms | timer-excess=65 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:09.525    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:10.638 STALL #64 gap=177 ms | timer-excess=77 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:10.638    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:11.757 STALL #65 gap=193 ms | timer-excess=93 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:11.757    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:12.873 STALL #66 gap=211 ms | timer-excess=111 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:12.873    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:16.263 STALL #67 gap=172 ms | timer-excess=72 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:53:16.263    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:16.263    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:53:16.263       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:53:17.346 STALL #68 gap=184 ms | timer-excess=84 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:17.346    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:18.455 STALL #69 gap=199 ms | timer-excess=99 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:18.455    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:19.578 STALL #70 gap=213 ms | timer-excess=113 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:19.578    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:21.810 STALL #71 gap=153 ms | timer-excess=53 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:21.810    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:22.930 STALL #72 gap=169 ms | timer-excess=69 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:22.930    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:24.050 STALL #73 gap=187 ms | timer-excess=87 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:24.050    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:25.160 STALL #74 gap=201 ms | timer-excess=101 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:25.161    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:28.513 STALL #75 gap=156 ms | timer-excess=56 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:28.513    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:29.628 STALL #76 gap=169 ms | timer-excess=69 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:29.628    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:30.757 STALL #77 gap=190 ms | timer-excess=90 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:30.757    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:31.865 STALL #78 gap=204 ms | timer-excess=104 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:31.865    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:35.221 STALL #79 gap=164 ms | timer-excess=64 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:35.221    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:36.335 STALL #80 gap=175 ms | timer-excess=75 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:36.335    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:37.456 STALL #81 gap=193 ms | timer-excess=93 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:37.456    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:38.619 STALL #82 gap=218 ms | timer-excess=118 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 889ms before last heartbeat | samples=1
+13:53:38.620    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:38.620    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:53:38.620       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:53:39.742 STALL #83 gap=169 ms | timer-excess=69 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 2081ms before last heartbeat | samples=1
+13:53:39.742    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:39.743    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:53:39.743       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:53:40.861 STALL #84 gap=171 ms | timer-excess=71 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 3181ms before last heartbeat | samples=1
+13:53:40.861    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:40.861    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:53:40.861       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:53:41.977 STALL #85 gap=184 ms | timer-excess=84 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 4281ms before last heartbeat | samples=1
+13:53:41.977    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:53:41.977    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:53:41.977       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:53:43.057 STALL #86 gap=200 ms | timer-excess=100 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:43.057    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:53:44.172 STALL #87 gap=216 ms | timer-excess=116 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:53:44.172    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:01.426 STALL #88 gap=228 ms | timer-excess=128 ms | screen=InfoBar -> ChannelSelection [ChannelSelection_PIG] | key=OK 140ms before last heartbeat | samples=1
+13:54:01.427    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:01.427    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:54:01.427       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: Element.setSuspend > Element.checkSuspend > Element.setSuspend > plugin._patchedDoSuspend > FrontendStatus.doSuspend > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:54:03.666 STALL #89 gap=205 ms | timer-excess=105 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 204ms after last heartbeat | samples=0
+13:54:03.667    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:07.013 STALL #90 gap=155 ms | timer-excess=55 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 442ms before last heartbeat | samples=0
+13:54:07.013    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:08.133 STALL #91 gap=171 ms | timer-excess=71 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 720ms before last heartbeat | samples=0
+13:54:08.133    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:09.262 STALL #92 gap=186 ms | timer-excess=86 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 843ms before last heartbeat | samples=0
+13:54:09.262    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:10.383 STALL #93 gap=223 ms | timer-excess=123 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1937ms before last heartbeat | samples=0
+13:54:10.383    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:11.523 STALL #94 gap=161 ms | timer-excess=61 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 41ms before last heartbeat | samples=0
+13:54:11.523    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:12.612 STALL #95 gap=154 ms | timer-excess=54 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 266ms before last heartbeat | samples=0
+13:54:12.612    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:13.730 STALL #96 gap=168 ms | timer-excess=68 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 213ms before last heartbeat | samples=0
+13:54:13.731    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:14.842 STALL #97 gap=183 ms | timer-excess=83 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 167ms before last heartbeat | samples=0
+13:54:14.842    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:16.012 STALL #98 gap=212 ms | timer-excess=112 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1267ms before last heartbeat | samples=0
+13:54:16.012    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:19.327 STALL #99 gap=165 ms | timer-excess=65 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 509ms before last heartbeat | samples=0
+13:54:19.327    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:20.440 STALL #100 gap=182 ms | timer-excess=82 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1609ms before last heartbeat | samples=0
+13:54:20.440    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:21.172 STALL #101 gap=182 ms | timer-excess=82 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 2309ms before last heartbeat | samples=1
+13:54:21.172    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:21.172    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:54:21.172       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:54:21.618 STALL #102 gap=222 ms | timer-excess=122 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 2715ms before last heartbeat | samples=0
+13:54:21.618    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:23.818 STALL #103 gap=159 ms | timer-excess=59 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 350ms before last heartbeat | samples=0
+13:54:23.818    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:24.933 STALL #104 gap=173 ms | timer-excess=73 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1450ms before last heartbeat | samples=0
+13:54:24.933    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:26.062 STALL #105 gap=198 ms | timer-excess=98 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 562ms before last heartbeat | samples=0
+13:54:26.063    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:27.183 STALL #106 gap=212 ms | timer-excess=112 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1662ms before last heartbeat | samples=0
+13:54:27.183    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:29.461 STALL #107 gap=160 ms | timer-excess=60 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 3962ms before last heartbeat | samples=1
+13:54:29.461    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:29.461    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+13:54:29.461       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+13:54:30.531 STALL #108 gap=171 ms | timer-excess=71 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:30.531    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:31.650 STALL #109 gap=188 ms | timer-excess=88 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 475ms before last heartbeat | samples=0
+13:54:31.650    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:32.770 STALL #110 gap=206 ms | timer-excess=106 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1575ms before last heartbeat | samples=0
+13:54:32.770    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:36.123 STALL #111 gap=162 ms | timer-excess=62 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 408ms before last heartbeat | samples=0
+13:54:36.124    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:37.264 STALL #112 gap=182 ms | timer-excess=82 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 1508ms before last heartbeat | samples=0
+13:54:37.264    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:38.363 STALL #113 gap=202 ms | timer-excess=102 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 2608ms before last heartbeat | samples=0
+13:54:38.363    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:39.476 STALL #114 gap=214 ms | timer-excess=114 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 3708ms before last heartbeat | samples=0
+13:54:39.476    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:41.815 STALL #115 gap=222 ms | timer-excess=122 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=2
+13:54:41.815    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:41.815    observed 2/2: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+13:54:41.815       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+13:54:42.833 STALL #116 gap=176 ms | timer-excess=76 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:42.833    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:43.952 STALL #117 gap=191 ms | timer-excess=91 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:43.952    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:45.111 STALL #118 gap=216 ms | timer-excess=116 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:54:45.111    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:45.111    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:54:45.111       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:54:47.344 STALL #119 gap=177 ms | timer-excess=77 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:47.344    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:48.431 STALL #120 gap=169 ms | timer-excess=69 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:48.432    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:48.432 ---- slow screens/actions (count / total timer excess / max excess) ----
+13:54:48.432      8x   10520 ms  max  3190 ms  InfoBar | -
+13:54:48.432     54x    4590 ms  max   122 ms  ChannelSelection [ChannelSelection_PIG] | -
+13:54:48.432     33x    2823 ms  max   161 ms  ChannelSelection [ChannelSelection_PIG] | DOWN
+13:54:48.432      6x    1893 ms  max   945 ms  Menu [Menumainmenu] | MENU
+13:54:48.432      5x     647 ms  max   256 ms  ChannelSelection [ChannelSelection_PIG] | OK
+13:54:48.432      2x     625 ms  max   524 ms  Menu [Menumainmenu] | -
+13:54:48.432      1x     566 ms  max   566 ms  FavTeamToast | -
+13:54:48.432      2x     501 ms  max   251 ms  InformationDistribution | OK
+13:54:48.432      5x     447 ms  max   118 ms  ChannelSelection [ChannelSelection_PIG] | UP
+13:54:48.432      1x     196 ms  max   196 ms  PluginBrowser [PluginBrowserGrid] | GREEN
+13:54:49.549 STALL #121 gap=188 ms | timer-excess=88 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:49.549    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:50.663 STALL #122 gap=202 ms | timer-excess=102 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:50.663    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:52.920 STALL #123 gap=158 ms | timer-excess=58 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 2078ms before last heartbeat | samples=0
+13:54:52.921    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:54.036 STALL #124 gap=174 ms | timer-excess=74 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 3178ms before last heartbeat | samples=0
+13:54:54.037    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:55.151 STALL #125 gap=189 ms | timer-excess=89 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=DOWN 4278ms before last heartbeat | samples=0
+13:54:55.151    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:56.265 STALL #126 gap=203 ms | timer-excess=103 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:54:56.265    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:54:59.652 STALL #127 gap=162 ms | timer-excess=62 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:54:59.652    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:54:59.652    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:biss_sync>:448 external_files_snapshot
+13:54:59.652       leaf: <skyshield2:biss_sync>:448 external_files_snapshot | chain: base.run > base.mainLoop
+13:55:00.739 STALL #128 gap=178 ms | timer-excess=78 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:55:00.740    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:55:01.893 STALL #129 gap=198 ms | timer-excess=98 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=1
+13:55:01.894    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:01.894    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:55:01.894       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:55:02.973 STALL #130 gap=212 ms | timer-excess=112 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=- | samples=0
+13:55:02.973    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:55:05.251 STALL #131 gap=156 ms | timer-excess=56 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 288ms before last heartbeat | samples=1
+13:55:05.251    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:05.251    observed 1/1: renderer yassinBackdropX [SKIN] at yassinBackdropX.py:919 _changedNow
+13:55:05.251       leaf: <frozen genericpath>:19 exists | chain: base.run > base.mainLoop > yassinBackdropX._onChgTimer > yassinBackdropX._changedNow
+13:55:05.251       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/yassinBackdropX.py:919 _changedNow
+13:55:06.373 STALL #132 gap=179 ms | timer-excess=79 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=UP 1388ms before last heartbeat | samples=1
+13:55:06.374    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:06.374    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:879 _yassinepg_plugin_dir
+13:55:06.374       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/yassinepg.py:879 _yassinepg_plugin_dir
+13:55:06.673 STALL #133 gap=201 ms | timer-excess=101 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 16ms after last heartbeat | samples=1
+13:55:06.673    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:06.673    observed 1/1: converter ConditionalShowHide [image/other] at ConditionalShowHide.py:74 __getattr__
+13:55:06.673       leaf: Components/Converter/ConditionalShowHide.py:74 __getattr__ | chain: Element.changed > CList.__call__ > ConditionalShowHide.changed > Element.changed > CList.__call__ > Pixmap.changed > ConditionalShowHide.__getattr__
+13:55:07.001 STALL #134 gap=245 ms | timer-excess=145 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 283ms before last heartbeat | samples=1
+13:55:07.001    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:07.001    observed 1/1: component ScrollLabel [image/other] at ScrollLabel.py:225 setText
+13:55:07.001       leaf: Components/ScrollLabel.py:225 setText | chain: base.run > base.mainLoop > Navigation.dispatchEvent > ServiceEventTracker.event > InfoBarGenerics.getEvent > InfoBarGenerics.setEvent > ScrollLabel.setText
+13:55:07.194 STALL #135 gap=153 ms | timer-excess=53 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 530ms before last heartbeat | samples=1
+13:55:07.194    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:07.194    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:07.194       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > plugin.fired > plugin.request > plugin._read > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:08.311 STALL #136 gap=217 ms | timer-excess=117 ms | screen=ChannelSelection [ChannelSelection_PIG] -> ChannelSelection [ChannelSelection_PIG] | key=OK 1583ms before last heartbeat | samples=1
+13:55:08.311    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:08.312    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:08.312       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:10.352 STALL #137 gap=159 ms | timer-excess=59 ms | screen=ChannelSelection [ChannelSelection_PIG] -> InfoBar | key=OK 0ms before last heartbeat | samples=1
+13:55:10.352    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:10.353    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:10.353       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: Element.setSuspend > Element.checkSuspend > Element.setSuspend > plugin._patchedDoSuspend > FrontendStatus.doSuspend > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:11.471 STALL #138 gap=176 ms | timer-excess=76 ms | screen=InfoBar -> InfoBar | key=OK 1088ms before last heartbeat | samples=1
+13:55:11.471    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:11.471    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:11.471       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:12.556 STALL #139 gap=199 ms | timer-excess=99 ms | screen=InfoBar -> InfoBar | key=OK 2188ms before last heartbeat | samples=0
+13:55:12.556    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:55:13.676 STALL #140 gap=217 ms | timer-excess=117 ms | screen=InfoBar -> InfoBar | key=OK 3288ms before last heartbeat | samples=0
+13:55:13.676    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:55:15.916 STALL #141 gap=155 ms | timer-excess=55 ms | screen=InfoBar -> InfoBar | key=- | samples=0
+13:55:15.916    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:55:17.064 STALL #142 gap=175 ms | timer-excess=75 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+13:55:17.064    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:17.064    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:55:17.064       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:55:20.591 STALL #143 gap=208 ms | timer-excess=108 ms | screen=InfoBar -> InfoBar | key=EPG 180ms before last heartbeat | samples=1
+13:55:20.591    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:20.591    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:20.591       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: Element.setSuspend > Element.checkSuspend > Element.setSuspend > plugin._patchedDoSuspend > FrontendStatus.doSuspend > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:21.708 STALL #144 gap=215 ms | timer-excess=115 ms | screen=InfoBar -> InfoBar | key=EPG 1280ms before last heartbeat | samples=1
+13:55:21.708    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:21.708    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:21.708       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:23.952 STALL #145 gap=156 ms | timer-excess=56 ms | screen=InfoBar -> InfoBar | key=EPG 3580ms before last heartbeat | samples=1
+13:55:23.952    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:23.953    observed 1/1: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:12038 _import_prepared_epg_raw
+13:55:23.953       leaf: Plugins/Extensions/YassinSetup/yassinepg.py:12038 _import_prepared_epg_raw | chain: base.run > base.mainLoop > yassinepg._eventslink_boot_restore_cb > yassinepg._import_prepared_epg_raw
+13:55:25.065 STALL #146 gap=173 ms | timer-excess=73 ms | screen=InfoBar -> InfoBar | key=EPG 4680ms before last heartbeat | samples=1
+13:55:25.065    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:25.065    observed 1/1: source FrontendStatus [image/other] at FrontendStatus.py:45 getFrontendStatus
+13:55:25.065       leaf: Components/Sources/FrontendStatus.py:45 getFrontendStatus | chain: base.run > base.mainLoop > FrontendStatus.updateFrontendStatus > FrontendStatus.getFrontendStatus
+13:55:32.979 STALL #147 gap=192 ms | timer-excess=92 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 2961ms before last heartbeat | samples=2
+13:55:32.979    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:55:32.979    observed 1/2: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1678 _openHome
+13:55:32.979       leaf: enigma.py:1793 __init__ | chain: GUIComponent.applySkin > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.foregroundColor > skin.parseColor > enigma.__init__
+13:55:32.979    observed 1/2: component YassinCompatibility while building YassinSetupHome [SKIN] at YassinCompatibility.py:408 cached_isfile
+13:55:32.979       leaf: <frozen genericpath>:39 isfile | chain: Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > skin.parsePixmap > YassinCompatibility.cached_isfile
+13:55:32.979       picture: /usr/share/enigma2/YASSIN-FHD/buttons/key_blue.png
+13:55:32.979       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/YassinCompatibility.py:408 cached_isfile
+13:56:18.346 STALL #148 gap=554 ms | timer-excess=454 ms | screen=YassinSetupHome -> YassinSetupHome | key=UP 4543ms before last heartbeat | samples=4
+13:56:18.346    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:56:18.346    observed 2/4: plugin Extensions/OpenWebif [image/other] at services.py:557 getServices
+13:56:18.346       leaf: enigma.py:537 __init__ | chain: http.requestReceived > server.process > server.render > base.render > web.P_getservices > services.getServices > enigma.__init__
+13:56:18.346    observed 1/4: plugin Extensions/OpenWebif [image/other] at base.py:107 loadTemplate
+13:56:18.346       leaf: <frozen importlib._bootstrap_external>:954 get_data | chain: http.lineReceived > http.allContentReceived > http.requestReceived > server.process > server.render > base.render > base.loadTemplate
+13:56:18.346    observed 1/4: plugin Extensions/OpenWebif [image/other] at info.py:593 getInfo
+13:56:18.346       leaf: Plugins/Extensions/OpenWebif/controllers/models/info.py:593 getInfo | chain: http.allContentReceived > http.requestReceived > server.process > server.render > base.render > web.P_deviceinfo > info.getInfo
+13:56:18.388    system after stall: load=0.29/0.49/0.35 MemAvailable=1105812kB SwapFree=809584kB VmRSS=443224 kB Threads=57
+13:56:18.388    observed during stall: GUI state=R wchan=0
+13:56:18.388    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=3.2% iowait=0.0% procCPU=11.0% guiCPU=8.0%
+13:56:18.782 STALL #149 gap=368 ms | timer-excess=268 ms | screen=YassinSetupHome -> YassinSetupHome | key=- | samples=3
+13:56:18.782    evidence=repeated candidate (sampling only; not measured function duration)
+13:56:18.782    observed 3/3: plugin Extensions/OpenWebif [image/other] at services.py:560 getServices
+13:56:18.782       leaf: Plugins/Extensions/OpenWebif/controllers/models/services.py:560 getServices | chain: http.allContentReceived > http.requestReceived > server.process > server.render > base.render > web.P_getservices > services.getServices
+13:56:18.797    system after stall: load=0.43/0.51/0.36 MemAvailable=1105812kB SwapFree=809584kB VmRSS=443224 kB Threads=57
+13:56:18.797    observed during stall: GUI state=R wchan=futex_wait_queue_me
+13:56:18.797    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=18.4% iowait=0.0% procCPU=68.1% guiCPU=66.2%
+13:56:19.175 STALL #150 gap=288 ms | timer-excess=188 ms | screen=YassinSetupHome -> YassinSetupHome | key=- | samples=2
+13:56:19.175    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:56:19.175    observed 2/2: enigma native or unclassified (not proven) [image/other] at server.py:665 encode
+13:56:19.175       leaf: /usr/lib/python3.14/site-packages/twisted/web/server.py:665 encode | chain: http.lineReceived > http.allContentReceived > http.requestReceived > server.process > server.render > server.write > server.encode
+13:56:19.177    system after stall: load=0.43/0.51/0.36 MemAvailable=1105812kB SwapFree=809584kB VmRSS=443488 kB Threads=57
+13:56:19.177    observed during stall: GUI state=R wchan=0
+13:56:19.177    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=18.4% iowait=0.0% procCPU=68.1% guiCPU=66.2%
+13:56:19.869 FREEZE still blocked 710 ms | last screen=YassinSetupHome | load=0.43/0.51/0.36 MemAvailable=1105896kB SwapFree=809584kB VmRSS=443488 kB Threads=57
+13:56:19.869    GUI.STACK /usr/lib/python3.14/site-packages/twisted/web/server.py:665 encode > /usr/lib/python3.14/site-packages/twisted/web/server.py:267 write > /usr/lib/python3.14/site-packages/twisted/web/server.py:383 render > /usr/lib/python3.14/site-packages/twisted/web/server.py:228 process > /usr/lib/python3.14/site-packages/twisted/web/http.py:1096 requestReceived
+13:56:19.870    GUI.STACK /usr/lib/python3.14/site-packages/twisted/web/http.py:2545 allContentReceived > /usr/lib/python3.14/site-packages/twisted/web/http.py:2413 lineReceived > /usr/lib/python3.14/site-packages/twisted/protocols/basic.py:549 dataReceived > /usr/lib/python3.14/site-packages/twisted/web/http.py:2359 dataReceived > /usr/lib/python3.14/site-packages/twisted/web/http.py:3289 dataReceived
+13:56:19.870    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:258 _dataReceived > /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:253 doRead > /usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite > /usr/lib/python3.14/site-packages/twisted/python/context.py:81 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/context.py:116 callWithContext
+13:56:19.870    GUI.STACK /usr/lib/python3.14/site-packages/twisted/python/log.py:81 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/log.py:97 callWithLogger > /usr/lib/enigma2/python/e2reactor.py:173 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/base.py:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/base.py:686 run
+13:56:19.870    GUI.STACK /usr/lib/enigma2/python/StartEnigma.py:703 runReactor > /usr/lib/enigma2/python/StartEnigma.py:532 runScreenTest > /usr/lib/enigma2/python/StartEnigma.py:1029 <module>
+13:56:19.886    thread 1  yassinPosterX-StaleDelete: renderer yassinPosterX [SKIN] at yassinPosterX.py:5768 _poster_stale_delete_worker
+13:56:19.886    thread 2  YassinMovieInfo-1: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+13:56:19.886    thread 3  YassinMovieInfo-0: converter YassinMovieInfo [SKIN] at YassinMovieInfo.py:271 _movieinfo_local_worker
+13:56:19.886    thread 4  Thread-49: renderer yassinPosterX [SKIN] obj=PosterAutoDB at yassinPosterX.py:6956 run
+13:56:19.886    thread 5  yassinPosterX-PosterDB-2: renderer yassinPosterX [SKIN] obj=PosterDB at yassinPosterX.py:6500 run
+13:56:19.886    thread 6  yassinPosterX-PosterDB-1: renderer yassinPosterX [SKIN] obj=PosterDB at yassinPosterX.py:6500 run
+13:56:20.137 FREEZE #151 gap=938 ms | timer-excess=838 ms | screen=YassinSetupHome -> YassinSetupHome | key=- | samples=11
+13:56:20.137    evidence=repeated candidate (sampling only; not measured function duration)
+13:56:20.137    observed 8/11: enigma native or unclassified (not proven) [image/other] at server.py:665 encode
+13:56:20.137       leaf: /usr/lib/python3.14/site-packages/twisted/web/server.py:665 encode | chain: http.lineReceived > http.allContentReceived > http.requestReceived > server.process > server.render > server.write > server.encode
+13:56:20.137    observed 1/11: plugin Extensions/OpenWebif [image/other] at epg.py:115 filterName
+13:56:20.137       leaf: /usr/lib/python3.14/html/__init__.py:20 escape | chain: server.render > base.render > web.P_epgmulti > services.getBouquetEpg > epg.getBouquetNowNextEpg > epg.convertEvent > epg.filterName
+13:56:20.137    observed 1/11: plugin Extensions/OpenWebif [image/other] at base.py:208 render
+13:56:20.138       leaf: /usr/lib/python3.14/json/encoder.py:263 iterencode | chain: basic.dataReceived > http.lineReceived > http.allContentReceived > http.requestReceived > server.process > server.render > base.render
+13:56:20.138    observed 1/11: enigma native or unclassified (not proven) [image/other] at server.py:672 finish
+13:56:20.138       leaf: /usr/lib/python3.14/site-packages/twisted/web/server.py:672 finish | chain: basic.dataReceived > http.lineReceived > http.allContentReceived > http.requestReceived > server.process > server.render > server.finish
+13:56:20.168    system after stall: load=0.43/0.51/0.36 MemAvailable=1105772kB SwapFree=809584kB VmRSS=444128 kB Threads=57
+13:56:20.169    observed during stall: GUI state=R wchan=0
+13:56:20.169    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=23.4% iowait=0.2% procCPU=84.6% guiCPU=78.7%
+13:56:46.157 STALL #152 gap=184 ms | timer-excess=84 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 53ms after last heartbeat | samples=1
+13:56:46.157    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:56:46.157    observed 1/1: plugin Extensions/YassinSetup while building YassinReportScreen [SKIN] at yassinreport.py:606 openReport
+13:56:46.157       leaf: enigma.py:1793 __init__ | chain: Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.foregroundColor > skin.parseColor > enigma.__init__
+13:56:48.445 ---- slow screens/actions (count / total timer excess / max excess) ----
+13:56:48.446     10x   10650 ms  max  3190 ms  InfoBar | -
+13:56:48.446     61x    5233 ms  max   122 ms  ChannelSelection [ChannelSelection_PIG] | -
+13:56:48.446     36x    3044 ms  max   161 ms  ChannelSelection [ChannelSelection_PIG] | DOWN
+13:56:48.446      6x    1893 ms  max   945 ms  Menu [Menumainmenu] | MENU
+13:56:48.446      3x    1294 ms  max   838 ms  YassinSetupHome | -
+13:56:48.446      9x    1063 ms  max   256 ms  ChannelSelection [ChannelSelection_PIG] | OK
+13:56:48.446      2x     625 ms  max   524 ms  Menu [Menumainmenu] | -
+13:56:48.446      7x     582 ms  max   118 ms  ChannelSelection [ChannelSelection_PIG] | UP
+13:56:48.446      1x     566 ms  max   566 ms  FavTeamToast | -
+13:56:48.446      2x     501 ms  max   251 ms  InformationDistribution | OK
+
+[CRASH LOGS]
+found: 1
+
+--- yassin-crash.log (2026-12-13 13:48)
+
+===== 2026-12-13 01:29:26  skin package 1.11-r173 =====
+
+===== 2026-12-13 01:34:49  skin package 1.11-r173 =====
+
+===== 2026-12-13 13:45:51  skin package 1.11-r173 =====
+
+===== 2026-12-13 13:48:48  skin package 1.11-r177 =====
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r4
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-audiopulse - 1.0.55
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-cacheflush - V1.17-git36+34549520+3454952d74-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r2
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-dvdplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 207-r90
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-mediascanner - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-minitv - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git402+b0571310+b057131028-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-quadpip - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.62
+enigma2-plugin-extensions-skybluebrowser - 9.3.4
+enigma2-plugin-extensions-skyblueiptv - 13.2.2
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin - V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-settings-defaultsat - 8.1.0~beta+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-yassin-fhd - 1.11-r177
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1217+006a6190+006a619c45-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-hotplug - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-videotune - 8.1.0~beta+git36374+43a541d0+43a541d7ac-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
