@@ -1,0 +1,606 @@
+YassinReport
+============================================================
+User      : haitham
+Receiver  : Vu+ Duo4K SE · OpenATV 8.1.0~beta
+Skin      : YASSIN-FHD 1.11-r185
+Date      : 2026-12-16 17:27:10
+Kernel    : 4.1.45-1.17
+
+[SYSTEM]
+Uptime    : 2 h 29 min
+Load      : 0.62 0.52 0.43 2/223 18800
+Memory    : 1581 MB total, 1150 MB available
+Swap      : 790 MB (free 790 MB)
+Flash     : 184062 MB free of 230099 MB
+CPU temp  : 46 C
+
+[TOP PROCESSES]
+top - 17:27:10 up  2:29,  2 users,  load average: 0.62, 0.52, 0.43
+Tasks: 138 total, 1 running, 136 sleep, 0 d-sleep, 0 stopped, 1 zombie
+%Cpu(s): 18.0 us,  2.2 sy,  0.0 ni, 79.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   1581.2 total,    636.3 free,    432.6 used,    539.7 buff/cache     
+MiB Swap:    790.6 total,    790.6 free,      0.0 used.   1148.7 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+16763 root      20   0 1378208 372616  53512 S  65.0  23.0   1:12.53 enigma2
+ 1551 root      20   0  533480   4128   3964 S   4.6   0.3   1:50.02 dvb_server
+    1 root      20   0    1836   1428   1348 S   0.0   0.1   0:02.03 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:02.04 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:08.29 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.29 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.28 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.25 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/2
+   17 root      rt   0       0      0      0 S   0.0   0.0   0:00.29 migration+
+   18 root      20   0       0      0      0 S   0.0   0.0   0:00.24 ksoftirqd+
+   20 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/2+
+
+[YASSIN LAG LOG - last start]
+##### YassinLag 1.7 start | python 3.14.9 | skin YASSIN-FHD/skin.xml | heartbeat=100 ms | gap >= 150 ms, freeze >= 700 ms | detail=False #####
+17:26:00.426 skin package 1.11-r185
+17:26:00.427 boot: skin start 15.3 s after enigma2 started (image, plugins and skin loading before it)
+17:26:00.428 r77 compatibility mode=r73-compatible | openbh-r77=False
+17:26:07.974 boot: main loop running 7.5 s after skin start
+17:26:07.978 boot: InfoBar on screen 7.5 s after skin start (22.8 s after enigma2 started)
+17:26:09.209 STALL #1 gap=618 ms | timer-excess=518 ms | screen=NoneType -> InfoBar | key=- | samples=6
+17:26:09.209    evidence=repeated candidate (sampling only; not measured function duration)
+17:26:09.209    observed 4/6: library openssl [image/other] at SSL.py:1990 __init__
+17:26:09.209       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:1990 __init__ | chain: protocol.makeConnection > endpoints.connectionMade > tls.makeConnection > _tls_legacy.connectionFactory > _sslverify.clientConnectionForTLS > _sslverify._makeTLSConnection > SSL.__init__
+17:26:09.209       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+17:26:09.209    observed 1/6: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:09.209       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: tcp.doConnect > tcp._connectDone > protocol.makeConnection > endpoints.connectionMade > tls.makeConnection > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:09.209       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+17:26:09.209    observed 1/6: enigma native or unclassified (not proven) [image/other] at socket.py:236 __init__
+17:26:09.209       leaf: /usr/lib/python3.14/socket.py:236 __init__ | chain: endpoints.iterateEndpoint > endpoints.connect > posixbase.connectTCP > base.connect > tcp._makeTransport > tcp.__init__ > tcp.createInternetSocket
+17:26:09.209       origin hint: network caller=/usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+17:26:09.212    system after stall: load=0.57/0.48/0.41 MemAvailable=1331100kB SwapFree=809584kB VmRSS=217108 kB Threads=46
+17:26:09.212    observed during stall: GUI state=S wchan=0
+17:26:09.212    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=46.4% iowait=0.0% procCPU=125.1% guiCPU=65.5%
+17:26:09.613 STALL #2 gap=368 ms | timer-excess=268 ms | screen=InfoBar -> InfoBar | key=- | samples=3
+17:26:09.613    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:09.613    observed 2/3: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:20514 _add
+17:26:09.613       leaf: /usr/lib/python3.14/re/__init__.py:208 sub | chain: yassinPosterX._fury_refresh_old_dedicated_title_cache > yassinPosterX._fury_channel_guide_url > yassinPosterX._fury_channel_saved_guide_info > yassinepg._events_link_direct_tvguide_url > yassinepg._events_link_load_direct_url_map > yassinepg._events_link_channel_key_candidates > yassinepg._add
+17:26:09.613    observed 1/3: plugin Extensions/OpenWebif [image/other] at __init__.py:19 _
+17:26:09.613       leaf: <frozen genericpath>:19 exists | chain: base.run > base.mainLoop > StartupTasks.runNext > base.<module> > config.<module> > __init__._
+17:26:09.613       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/OpenWebif/__init__.py:19 _
+17:26:09.617    system after stall: load=0.57/0.48/0.41 MemAvailable=1330064kB SwapFree=809584kB VmRSS=217964 kB Threads=48
+17:26:09.617    observed during stall: GUI state=R wchan=0
+17:26:09.617    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=46.4% iowait=0.0% procCPU=125.1% guiCPU=65.5%
+17:26:10.200 STALL #3 gap=546 ms | timer-excess=446 ms | screen=InfoBar -> InfoBar | key=- | samples=6
+17:26:10.200    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:10.201    observed 2/6: library openssl [image/other] at SSL.py:916 __init__
+17:26:10.201       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:916 __init__ | chain: tls.makeConnection > _tls_legacy.connectionFactory > _sslverify.clientConnectionForTLS > _sslverify._makeTLSConnection > _sslverify.getContext > _sslverify._makeContext > SSL.__init__
+17:26:10.201       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+17:26:10.201    observed 1/6: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:10.201       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: tcp.doConnect > tcp._connectDone > protocol.makeConnection > endpoints.connectionMade > tls.makeConnection > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:10.201       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+17:26:10.201    observed 1/6: library openssl [image/other] at SSL.py:2307 send
+17:26:10.201       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2307 send | chain: base.mainLoop > base.runUntilCurrent > tls._scheduledFlush > tls.flush > tls.write > tls._write > SSL.send
+17:26:10.201       origin hint: network caller=/usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+17:26:10.201    observed 1/6: enigma native or unclassified (not proven) [image/other] at tcp.py:573 createInternetSocket
+17:26:10.201       leaf: /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:573 createInternetSocket | chain: endpoints.iterateEndpoint > endpoints.connect > posixbase.connectTCP > base.connect > tcp._makeTransport > tcp.__init__ > tcp.createInternetSocket
+17:26:10.202    observed 1/6: enigma native or unclassified (not proven) [image/other] at tcp.py:604 doConnect
+17:26:10.202       leaf: /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:604 doConnect | chain: base.run > base.mainLoop > base.runUntilCurrent > tcp.resolveAddress > tcp._setRealAddress > tcp.doConnect
+17:26:10.222    system after stall: load=0.57/0.48/0.41 MemAvailable=1324064kB SwapFree=809584kB VmRSS=225744 kB Threads=50
+17:26:10.222    observed during stall: GUI state=R wchan=0
+17:26:10.222    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=42.2% iowait=1.0% procCPU=112.0% guiCPU=69.4%
+17:26:11.060 FREEZE still blocked 714 ms | last screen=InfoBar | load=0.57/0.48/0.41 MemAvailable=1306140kB SwapFree=809584kB VmRSS=241680 kB Threads=51
+17:26:11.061    GUI.STACK /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake > /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:258 _checkHandshakeStatus > /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:335 dataReceived > /usr/lib/python3.14/site-packages/twisted/internet/endpoints.py:195 dataReceived > /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:258 _dataReceived
+17:26:11.061    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:253 doRead > /usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite > /usr/lib/python3.14/site-packages/twisted/python/context.py:81 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/context.py:116 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/log.py:81 callWithContext
+17:26:11.061    GUI.STACK /usr/lib/python3.14/site-packages/twisted/python/log.py:97 callWithLogger > /usr/lib/enigma2/python/e2reactor.py:173 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/base.py:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/base.py:686 run > /usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+17:26:11.061    GUI.STACK /usr/lib/enigma2/python/StartEnigma.py:530 runScreenTest > /usr/lib/enigma2/python/StartEnigma.py:1027 <module>
+17:26:11.080    thread 1  Thread-31 (_google_time_worker): plugin Extensions/YassinSetup [SKIN] at yassinepg.py:18614 _yassinepg_google_ntp_sample
+17:26:11.080    thread 2  thread: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:8395 _yassinepg_read_big_json
+17:26:11.080    thread 3  YassinEPGWorker-0: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:8204 _worker
+17:26:11.080    thread 4  yassinReceiverInfo-cache: component YassinCompatibility [SKIN] at YassinCompatibility.py:123 worker_pause
+17:26:11.080    thread 5  yassinPosterX-Decode: renderer yassinPosterX [SKIN] at yassinPosterX.py:5872 _poster_decode_worker
+17:26:11.081    thread 6  PoolThread-twisted.internet.reactor-8: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+17:26:13.357 FREEZE #4 gap=2978 ms | timer-excess=2878 ms | screen=InfoBar -> InfoBar | key=- | samples=12
+17:26:13.357    evidence=repeated candidate (sampling only; not measured function duration)
+17:26:13.357    observed 10/12: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:13.357       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:13.357       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:13.357    observed 1/12: library openssl [image/other] at SSL.py:509 wrapper
+17:26:13.357       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:509 wrapper | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake > SSL.wrapper
+17:26:13.358       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:13.358    observed 1/12: library service_identity [image/other] at hazmat.py:136 _is_ip_address
+17:26:13.358       leaf: /usr/lib/python3.14/ipaddress.py:1206 _ip_int_from_string | chain: SSL.do_handshake > SSL.wrapper > _sslverify.verifyCallback > pyopenssl.extract_patterns > cryptography.extract_patterns > hazmat.from_bytes > hazmat._is_ip_address
+17:26:13.358       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:13.372    system after stall: load=0.76/0.52/0.42 MemAvailable=1276280kB SwapFree=809584kB VmRSS=275796 kB Threads=51
+17:26:13.373    observed during stall: GUI state=R wchan=0
+17:26:13.373    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=34.5% iowait=0.0% procCPU=110.5% guiCPU=22.7%
+17:26:14.454 FREEZE #5 gap=921 ms | timer-excess=821 ms | screen=InfoBar -> InfoBar | key=- | samples=10
+17:26:14.454    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:14.454    observed 4/10: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:14.454       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:14.455       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:14.455    observed 1/10: library openssl [image/other] at SSL.py:2057 _raise_ssl_error
+17:26:14.455       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2057 _raise_ssl_error | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake > SSL._raise_ssl_error
+17:26:14.455       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:14.455    observed 1/10: library openssl [image/other] at SSL.py:508 wrapper
+17:26:14.455       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:508 wrapper | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake > SSL.wrapper
+17:26:14.455       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:14.455    observed 1/10: library openssl [image/other] at SSL.py:2356 recv
+17:26:14.455       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2356 recv | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+17:26:14.455       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:14.455    observed 1/10: enigma native or unclassified (not proven) [image/other] at tcp.py:604 doConnect
+17:26:14.455       leaf: /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:604 doConnect | chain: base.run > base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > tcp.doConnect
+17:26:14.455    observed 1/10: library openssl [image/other] at SSL.py:916 __init__
+17:26:14.455       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:916 __init__ | chain: tls.makeConnection > _tls_legacy.connectionFactory > _sslverify.clientConnectionForTLS > _sslverify._makeTLSConnection > _sslverify.getContext > _sslverify._makeContext > SSL.__init__
+17:26:14.455       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:193 _doReadOrWrite
+17:26:14.460    system after stall: load=0.76/0.52/0.42 MemAvailable=1253436kB SwapFree=809584kB VmRSS=295264 kB Threads=50
+17:26:14.460    observed during stall: GUI state=S wchan=0
+17:26:14.460    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=36.0% iowait=0.0% procCPU=118.3% guiCPU=40.4%
+17:26:14.635 STALL #6 gap=179 ms | timer-excess=79 ms | screen=InfoBar -> InfoBar | key=- | samples=1
+17:26:14.635    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:14.635    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:2536 startup_state
+17:26:14.635       leaf: <skyshield2:plugin>:2536 startup_state | chain: base.run > base.mainLoop
+17:26:16.102 FREEZE still blocked 1472 ms | last screen=InfoBar | load=0.76/0.52/0.42 MemAvailable=1231360kB SwapFree=809584kB VmRSS=317532 kB Threads=52
+17:26:16.102    GUI.STACK /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2356 recv > /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:295 _flushReceiveBIO > /usr/lib/python3.14/site-packages/twisted/protocols/tls.py:350 dataReceived > /usr/lib/python3.14/site-packages/twisted/internet/endpoints.py:195 dataReceived > /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:258 _dataReceived
+17:26:16.102    GUI.STACK /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:253 doRead > /usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite > /usr/lib/python3.14/site-packages/twisted/python/context.py:81 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/context.py:116 callWithContext > /usr/lib/python3.14/site-packages/twisted/python/log.py:81 callWithContext
+17:26:16.102    GUI.STACK /usr/lib/python3.14/site-packages/twisted/python/log.py:97 callWithLogger > /usr/lib/enigma2/python/e2reactor.py:173 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/base.py:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/base.py:686 run > /usr/lib/enigma2/python/StartEnigma.py:701 runReactor
+17:26:16.102    GUI.STACK /usr/lib/enigma2/python/StartEnigma.py:530 runScreenTest > /usr/lib/enigma2/python/StartEnigma.py:1027 <module>
+17:26:16.124    thread 1  SkyBlueWebPanel: enigma native or unclassified (not proven) [image/other] at selectors.py:398 select
+17:26:16.124    thread 2  PoolThread-twisted.internet.reactor-9: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+17:26:16.124    thread 3  Thread-38 (_oa95dd9d137): enigma native or unclassified (not proven) [image/other] at selectors.py:398 select
+17:26:16.124    thread 4  thread: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:8395 _yassinepg_read_big_json
+17:26:16.124    thread 5  YassinEPGWorker-0: plugin Extensions/YassinSetup [SKIN] at yassinepg.py:8204 _worker
+17:26:16.124    thread 6  yassinReceiverInfo-cache: component YassinCompatibility [SKIN] at YassinCompatibility.py:123 worker_pause
+17:26:17.212 FREEZE #7 gap=2570 ms | timer-excess=2470 ms | screen=InfoBar -> FavTeamToast | key=- | samples=12
+17:26:17.212    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:17.212    observed 2/12: enigma native or unclassified (not proven) [image/other] at tcp.py:246 doRead
+17:26:17.212       leaf: /usr/lib/python3.14/site-packages/twisted/internet/tcp.py:246 doRead | chain: base.run > base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > tcp.doRead
+17:26:17.212    observed 2/12: plugin Extensions/SimplySports [image/other] at plugin.py:3761 log_diag
+17:26:17.212       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: defer._runCallbacks > defer._cbDeferred > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.log_diag
+17:26:17.212    observed 2/12: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:17.212       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:17.213       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:17.213    observed 1/12: library openssl [image/other] at SSL.py:2440 bio_read
+17:26:17.213       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2440 bio_read | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > tls._flushSendBIO > SSL.bio_read
+17:26:17.213       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:17.213    observed 1/12: library openssl [image/other] at SSL.py:2406 _handle_bio_errors
+17:26:17.213       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2406 _handle_bio_errors | chain: tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > tls._flushSendBIO > SSL.bio_read > SSL._handle_bio_errors
+17:26:17.213       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:17.213    observed 1/12: library openssl [image/other] at SSL.py:2627 shutdown
+17:26:17.213       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2627 shutdown | chain: _newclient.dispatcher > _newclient._finishResponse_WAITING > client.quiescentCallback > client._putConnection > tls.loseConnection > tls._shutdownTLS > SSL.shutdown
+17:26:17.213       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:17.231    system after stall: load=0.86/0.54/0.43 MemAvailable=1218784kB SwapFree=809584kB VmRSS=332568 kB Threads=55
+17:26:17.231    observed during stall: GUI state=S wchan=futex_wait_queue_me
+17:26:17.231    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=30.6% iowait=0.2% procCPU=83.9% guiCPU=20.3%
+17:26:18.522 FREEZE #8 gap=1288 ms | timer-excess=1188 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=12
+17:26:18.523    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:18.523    observed 5/12: library openssl [image/other] at SSL.py:2356 recv
+17:26:18.523       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2356 recv | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+17:26:18.523       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:18.523    observed 2/12: library openssl [image/other] at SSL.py:2486 do_handshake
+17:26:18.523       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2486 do_handshake | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake
+17:26:18.523       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:18.523    observed 1/12: plugin Extensions/SimplySports [image/other] at plugin.py:4861 build_match_snapshot
+17:26:18.523       leaf: Plugins/Extensions/SimplySports/plugin.py:4861 build_match_snapshot | chain: defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.finalize_batch > plugin.build_match_snapshot_safe > plugin.build_match_snapshot
+17:26:18.523    observed 1/12: library openssl [image/other] at SSL.py:2440 bio_read
+17:26:18.523       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2440 bio_read | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > tls._flushSendBIO > SSL.bio_read
+17:26:18.523       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:18.523    observed 1/12: plugin Extensions/SimplySports [image/other] at plugin.py:3761 log_diag
+17:26:18.524       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: defer._runCallbacks > defer._cbDeferred > defer.callback > defer._startRunCallbacks > defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.log_diag
+17:26:18.524    observed 1/12: library service_identity [image/other] at cryptography.py:133 extract_patterns
+17:26:18.524       leaf: /usr/lib/python3.14/site-packages/service_identity/cryptography.py:133 extract_patterns | chain: tls.dataReceived > tls._checkHandshakeStatus > SSL.do_handshake > SSL.wrapper > _sslverify.verifyCallback > pyopenssl.extract_patterns > cryptography.extract_patterns
+17:26:18.524       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:18.531    system after stall: load=0.86/0.54/0.43 MemAvailable=1204760kB SwapFree=809584kB VmRSS=341576 kB Threads=55
+17:26:18.531    observed during stall: GUI state=S wchan=futex_wait_queue_me
+17:26:18.531    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=44.4% iowait=0.0% procCPU=120.3% guiCPU=38.1%
+17:26:19.184 STALL #9 gap=573 ms | timer-excess=473 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=5
+17:26:19.184    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:19.184    observed 2/5: enigma native or unclassified (not proven) [image/other] at util.py:760 untilConcludes
+17:26:19.185       leaf: /usr/lib/python3.14/site-packages/twisted/python/util.py:760 untilConcludes | chain: base.mainLoop > log.callWithLogger > log.callWithContext > context.callWithContext > abstract.doWrite > tcp.writeSomeData > util.untilConcludes
+17:26:19.185    observed 1/5: library openssl [image/other] at SSL.py:2356 recv
+17:26:19.185       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2356 recv | chain: context.callWithContext > tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv
+17:26:19.185       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:19.185    observed 1/5: library openssl [image/other] at SSL.py:2057 _raise_ssl_error
+17:26:19.185       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2057 _raise_ssl_error | chain: tcp.doRead > tcp._dataReceived > endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > SSL.recv > SSL._raise_ssl_error
+17:26:19.185       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:19.185    observed 1/5: plugin Extensions/SimplySports [image/other] at plugin.py:3761 log_diag
+17:26:19.185       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.process_events_data > plugin.ensure_processing_active > plugin.do_lazy_process > plugin._run_lazy_process_events_data > plugin.log_diag
+17:26:19.191    system after stall: load=0.86/0.54/0.43 MemAvailable=1198320kB SwapFree=809584kB VmRSS=346952 kB Threads=55
+17:26:19.191    observed during stall: GUI state=R wchan=futex_wait_queue_me
+17:26:19.191    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=47.1% iowait=0.0% procCPU=127.0% guiCPU=35.2%
+17:26:19.663 STALL #10 gap=489 ms | timer-excess=389 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=4
+17:26:19.664    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:19.664    observed 2/4: library openssl [image/other] at SSL.py:2627 shutdown
+17:26:19.664       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2627 shutdown | chain: _newclient.dispatcher > _newclient._finishResponse_WAITING > client.quiescentCallback > client._putConnection > tls.loseConnection > tls._shutdownTLS > SSL.shutdown
+17:26:19.664       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:19.664    observed 1/4: library openssl [image/other] at SSL.py:2405 _handle_bio_errors
+17:26:19.664       leaf: /usr/lib/python3.14/site-packages/OpenSSL/SSL.py:2405 _handle_bio_errors | chain: endpoints.dataReceived > tls.dataReceived > tls._flushReceiveBIO > tls._tlsShutdownFinished > tls._flushSendBIO > SSL.bio_read > SSL._handle_bio_errors
+17:26:19.664       origin hint: network caller=/usr/lib/enigma2/python/e2reactor.py:190 _doReadOrWrite
+17:26:19.664    observed 1/4: plugin Extensions/SimplySports [image/other] at plugin.py:3761 log_diag
+17:26:19.664       leaf: /usr/lib/python3.14/logging/__init__.py:1137 flush | chain: defer._runCallbacks > plugin.collect_batch_response_incremental > plugin.process_events_data > plugin.ensure_processing_active > plugin.do_lazy_process > plugin._run_lazy_process_events_data > plugin.log_diag
+17:26:19.667    system after stall: load=0.86/0.54/0.43 MemAvailable=1195704kB SwapFree=809584kB VmRSS=351436 kB Threads=55
+17:26:19.667    observed during stall: GUI state=S wchan=futex_wait_queue_me
+17:26:19.667    recent CPU/IO (background window, not per-call): window=1.00s sysBusy=55.4% iowait=0.0% procCPU=107.8% guiCPU=32.0%
+17:26:19.866 STALL #11 gap=191 ms | timer-excess=91 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=0
+17:26:19.866    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+17:26:20.595 STALL #12 gap=228 ms | timer-excess=128 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=1
+17:26:20.595    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:20.595    observed 1/1: enigma native or unclassified (not proven) [image/other] at e2reactor.py:44 poll
+17:26:20.595       leaf: e2reactor.py:44 poll | chain: base.run > base.mainLoop
+17:26:24.423 STALL #13 gap=197 ms | timer-excess=97 ms | screen=FavTeamToast -> FavTeamToast | key=- | samples=1
+17:26:24.423    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:24.423    observed 1/1: enigma native or unclassified (not proven) [image/other] at Navigation.py:293 dispatchEvent
+17:26:24.423       leaf: Navigation.py:293 dispatchEvent | chain: base.run > base.mainLoop > Navigation.dispatchEvent
+17:26:36.152 STALL #14 gap=395 ms | timer-excess=295 ms | screen=InfoBar -> QuickMenu | key=BLUE 224ms before last heartbeat | samples=4
+17:26:36.152    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:36.152    observed 1/4: library pil while building QuickMenu [image/other] at Image.py:1365 copy
+17:26:36.152       leaf: /usr/lib/python3.14/site-packages/PIL/Image.py:1365 copy | chain: skin.applyAll > skin.applyOne > skin.selectionPixmap > YassinCompatibility.pix2k > yassin2k.picture_2k > Image.convert > Image.copy
+17:26:36.152       picture: /usr/share/enigma2/YASSIN-FHD/yassin/sel/gradient_0D9488/qm_main_sel.png
+17:26:36.152    observed 1/4: library pil while building QuickMenu [image/other] at Image.py:2438 resize
+17:26:36.152       leaf: /usr/lib/python3.14/site-packages/PIL/Image.py:2438 resize | chain: skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.selectionPixmap > YassinCompatibility.pix2k > yassin2k.picture_2k > Image.resize
+17:26:36.152       picture: /usr/share/enigma2/YASSIN-FHD/yassin/sel/gradient_0D9488/qm_sub_sel.png
+17:26:36.152    observed 1/4: plugin Extensions/YassinSetup [SKIN] at yassinsel.py:81 bar
+17:26:36.152       leaf: Plugins/Extensions/YassinSetup/yassinsel.py:81 bar | chain: InfoBarGenerics.quickMenuStart > YassinCompatibility.show > YassinCompatibility._sel_fit > YassinCompatibility.yassin_make > yassinsel.make_from_path > yassinsel.write > yassinsel.bar
+17:26:36.153       picture: /usr/share/enigma2/YASSIN-FHD/yassin/sel/gradient_0D9488/707x133.png
+17:26:36.153    observed 1/4: plugin Extensions/YassinSetup [SKIN] at yassinsel.py:53 _png
+17:26:36.153       leaf: Plugins/Extensions/YassinSetup/yassinsel.py:53 _png | chain: InfoBarGenerics.quickMenuStart > YassinCompatibility.show > YassinCompatibility._sel_fit > YassinCompatibility.yassin_make > yassinsel.make_from_path > yassinsel.write > yassinsel._png
+17:26:36.153       picture: /usr/share/enigma2/YASSIN-FHD/yassin/sel/gradient_0D9488/814x117.png
+17:26:36.158    system after stall: load=0.75/0.53/0.43 MemAvailable=1179464kB SwapFree=809584kB VmRSS=369832 kB Threads=52
+17:26:36.158    observed during stall: GUI state=R wchan=0
+17:26:36.158    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=45.2% iowait=0.0% procCPU=82.4% guiCPU=23.0%
+17:26:42.582 STALL #15 gap=347 ms | timer-excess=247 ms | screen=InfoBar -> PluginBrowser [PluginBrowserGrid] | key=GREEN 153ms before last heartbeat | samples=3
+17:26:42.582    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:42.582    observed 2/3: picture LoadPixmap while building PluginBrowser [image/other] at LoadPixmap.py:21 LoadPixmap
+17:26:42.582       leaf: Tools/LoadPixmap.py:21 LoadPixmap | chain: PluginBrowser.createGUIScreen > Screen.createGUIScreen > PluginBrowser.layoutFinished > PluginBrowser.updatePluginList > Plugin.__getattribute__ > Plugin.icon > LoadPixmap.LoadPixmap
+17:26:42.582       picture: /usr/lib/enigma2/python/Plugins/Extensions/ElieSatPanel/assets/icon/panel_logo.png
+17:26:42.582    observed 1/3: plugin Extensions/YassinSetup while building a screen [SKIN] at yassin_pluginbrowser.py:18 fixed
+17:26:42.582       leaf: <frozen genericpath>:19 exists | chain: base.mainLoop > ActionMap.action > InfoBarGenerics.keySelectSubservice > yassin_pluginbrowser.fixed > PluginBrowser.__init__ > Directories.resolveFilename > Directories.checkPaths
+17:26:42.583       origin hint: filesystem caller=/usr/lib/enigma2/python/Tools/Directories.py:125 checkPaths
+17:26:42.592    system after stall: load=0.71/0.53/0.43 MemAvailable=1178856kB SwapFree=809584kB VmRSS=370156 kB Threads=52
+17:26:42.593    observed during stall: GUI state=R wchan=0
+17:26:42.593    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=18.4% iowait=0.2% procCPU=70.7% guiCPU=4.9%
+17:26:46.387 STALL #16 gap=222 ms | timer-excess=122 ms | screen=InfoBar -> Menu [Menumainmenu] | key=MENU 77ms after last heartbeat | samples=1
+17:26:46.388    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:46.388    observed 1/1: enigma native or unclassified (not proven) [image/other] at <skyshield2:plugin>:200 load_settings
+17:26:46.388       leaf: <skyshield2:plugin>:200 load_settings | chain: base.run > base.mainLoop
+17:26:49.055 STALL #17 gap=607 ms | timer-excess=507 ms | screen=Menu [Menuinformation] -> InformationDistribution | key=OK 33ms after last heartbeat | samples=6
+17:26:49.055    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:26:49.055    observed 2/6: plugin Extensions/YassinSetup while building InformationDistribution [SKIN] at yassin2k.py:193 picture_2k
+17:26:49.056       leaf: <frozen genericpath>:19 exists | chain: Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > YassinCompatibility.pix2k > yassin2k.picture_2k
+17:26:49.056       picture: /usr/share/enigma2/YASSIN-FHD/boximage.png
+17:26:49.056       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/yassin2k.py:193 picture_2k
+17:26:49.056    observed 1/6: library pil while building InformationDistribution [image/other] at ImageFile.py:693 _encode_tile
+17:26:49.056       leaf: /usr/lib/python3.14/site-packages/PIL/ImageFile.py:693 _encode_tile | chain: skin.pixmap > YassinCompatibility.pix2k > yassin2k.picture_2k > Image.save > PngImagePlugin._save > ImageFile._save > ImageFile._encode_tile
+17:26:49.056       picture: /usr/share/enigma2/YASSIN-FHD/boximage.png
+17:26:49.056    observed 1/6: library pil while building InformationDistribution [image/other] at PngImagePlugin.py:155 _crc32
+17:26:49.056       leaf: /usr/lib/python3.14/site-packages/PIL/PngImagePlugin.py:155 _crc32 | chain: Image.save > PngImagePlugin._save > ImageFile._save > ImageFile._encode_tile > PngImagePlugin.write > PngImagePlugin.putchunk > PngImagePlugin._crc32
+17:26:49.056       picture: /usr/share/enigma2/YASSIN-FHD/boximage.png
+17:26:49.056    observed 1/6: renderer yassinBoxImage [SKIN] at yassinBoxImage.py:32 updateImage
+17:26:49.056       leaf: Components/Renderer/yassinBoxImage.py:32 updateImage | chain: Menu.runScreen > Menu.openDialog > YassinCompatibility.show > AnimationSetup.screenShow > Screen.show > yassinBoxImage.onShow > yassinBoxImage.updateImage
+17:26:49.056    observed 1/6: component ScrollLabel [image/other] at ScrollLabel.py:193 buildText
+17:26:49.056       leaf: Components/ScrollLabel.py:193 buildText | chain: base.run > base.mainLoop > Information.fetchInformation > Information.displayInformation > ScrollLabel.setText > ScrollLabel.buildText
+17:26:49.063    system after stall: load=0.65/0.52/0.43 MemAvailable=1179136kB SwapFree=809584kB VmRSS=371148 kB Threads=53
+17:26:49.063    observed during stall: GUI state=R wchan=0
+17:26:49.063    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=19.0% iowait=0.2% procCPU=71.8% guiCPU=7.8%
+17:27:02.383 STALL #18 gap=456 ms | timer-excess=356 ms | screen=PluginBrowser [PluginBrowserGrid] -> YassinSetupHome | key=OK 3060ms before last heartbeat | samples=4
+17:27:02.383    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:27:02.383    observed 2/4: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at yassin2k.py:173 picture_2k
+17:27:02.383       leaf: <frozen genericpath>:19 exists | chain: Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > YassinCompatibility.pix2k > yassin2k.picture_2k
+17:27:02.383       picture: /usr/share/enigma2/YASSIN-FHD/yassin/r2/r3_y7_logo.png
+17:27:02.384       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/yassin2k.py:173 picture_2k
+17:27:02.384    observed 1/4: component YassinCompatibility while building YassinSetupHome [SKIN] at YassinCompatibility.py:419 cached_isfile
+17:27:02.384       leaf: <frozen genericpath>:39 isfile | chain: YassinCompatibility.cached_read > YassinCompatibility.readSkin > skin.readSkin > skin.processScreen > skin.processPixmap > skin.collectAttributes > YassinCompatibility.cached_isfile
+17:27:02.384       picture: /usr/share/enigma2/YASSIN-FHD/yassin/r2/r3_y7_logo.png
+17:27:02.384       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/YassinCompatibility.py:419 cached_isfile
+17:27:02.384    observed 1/4: plugin Extensions/YassinSetup while building YassinSetupHome [SKIN] at plugin.py:1276 _posterStats
+17:27:02.384       leaf: <frozen genericpath>:86 getsize | chain: base.mainLoop > plugin.<lambda> > plugin._openHome > Screen.applySkin > Screen.createGUIScreen > plugin._fill > plugin._posterStats
+17:27:02.384       origin hint: filesystem caller=/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/plugin.py:1276 _posterStats
+17:27:02.406    system after stall: load=0.59/0.51/0.43 MemAvailable=1178680kB SwapFree=809584kB VmRSS=372152 kB Threads=53
+17:27:02.406    observed during stall: GUI state=R wchan=0
+17:27:02.406    recent CPU/IO (background window, not per-call): window=1.02s sysBusy=24.7% iowait=0.0% procCPU=85.1% guiCPU=15.7%
+17:27:04.465 STALL #19 gap=316 ms | timer-excess=216 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 96ms after last heartbeat | samples=3
+17:27:04.465    evidence=limited/mixed samples (sampling only; not measured function duration)
+17:27:04.465    observed 1/3: plugin Extensions/YassinSetup [SKIN] at plugin.py:1523 _open
+17:27:04.465       leaf: <frozen importlib._bootstrap>:491 _call_with_frames_removed | chain: base.run > base.mainLoop > ActionMap.action > plugin._open
+17:27:04.465    observed 1/3: component YassinCompatibility while building YassinReportScreen [SKIN] at YassinCompatibility.py:1164 readSkin
+17:27:04.465       leaf: skin.py:448 parseCoordinate | chain: YassinCompatibility.readSkin > skin.readSkin > skin.processScreen > skin.processLabel > skin.collectAttributes > skin.parse > skin.parseCoordinate
+17:27:04.465    observed 1/3: plugin Extensions/YassinSetup while building YassinReportScreen [SKIN] at yassinreport.py:54 _read
+17:27:04.465       leaf: Plugins/Extensions/YassinSetup/yassinreport.py:54 _read | chain: yassinreport.openReport > Screen.applySkin > Screen.createGUIScreen > yassinreport._fill > yassinreport.snapshot > yassinreport._meminfo > yassinreport._read
+17:27:04.471    system after stall: load=0.59/0.51/0.43 MemAvailable=1178692kB SwapFree=809584kB VmRSS=372540 kB Threads=53
+17:27:04.472    observed during stall: GUI state=R wchan=futex_wait_queue_me
+17:27:04.472    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=18.2% iowait=0.0% procCPU=66.4% guiCPU=4.0%
+
+[CRASH LOGS]
+found: 1
+
+--- yassin-crash.log (2026-12-16 17:26)
+
+===== 2026-12-13 01:29:26  skin package 1.11-r173 =====
+
+===== 2026-12-13 01:34:49  skin package 1.11-r173 =====
+
+===== 2026-12-13 13:45:51  skin package 1.11-r173 =====
+
+===== 2026-12-13 13:48:48  skin package 1.11-r177 =====
+
+===== 2026-12-13 14:08:04  skin package 1.11-r177 =====
+
+===== 2026-12-13 14:15:41  skin package 1.11-r178 =====
+
+===== 2026-12-13 14:16:23  skin package 1.11-r178 =====
+
+===== 2026-12-13 14:28:34  skin package 1.11-r179 =====
+
+===== 2026-12-13 14:42:56  skin package 1.11-r179 =====
+
+===== 2026-12-13 14:45:09  skin package 1.11-r179 =====
+
+===== 2026-12-13 14:46:24  skin package 1.11-r179 =====
+
+===== 2026-12-13 15:01:53  skin package 1.11-r179 =====
+
+===== 2026-12-13 15:50:37  skin package 1.11-r179 =====
+
+===== 2026-12-13 19:33:53  skin package 1.11-r179 =====
+
+===== 2026-12-13 19:46:06  skin package 1.11-r179 =====
+
+===== 2026-12-13 19:46:47  skin package 1.11-r179 =====
+
+===== 2026-12-13 19:48:31  skin package 1.11-r179 =====
+
+===== 2026-12-13 20:08:26  skin package 1.11-r179 =====
+
+===== 2026-12-13 20:08:50  skin package 1.11-r179 =====
+
+===== 2026-12-13 20:10:34  skin package 1.11-r179 =====
+... (199 lines cut) ...
+
+Thread 0xa0b833a0 [yassinTempWorke] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinTemp.py", line 300 in _temperature_worker
+  File "/usr/lib/enigma2/python/Components/Converter/yassinTemp.py", line 237 in _runner
+
+Thread 0xa438a3a0 [yassin-caid-ecm] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinCaidInfo3.py", line 287 in _ecm_cache_worker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa03823a0 [yassinAccess-ca] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinAccess.py", line 233 in _access_worker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0x9d2fb3a0 [yassin-ecm-cach] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassin2Access.py", line 280 in _yassin_ecm_worker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0x9baf83a0 [yassinBase-vide] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/YassinCompatibility.py", line 123 in worker_pause
+  File "/usr/lib/enigma2/python/Components/Converter/yassinBase.py", line 68 in _proc_video_worker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa1b853a0 [Thread-12] (most recent call first):
+  File "/usr/lib/python3.14/threading.py", line 369 in wait
+  File "/usr/lib/python3.14/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Components/Renderer/yassinBackdropX.py", line 436 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa33883a0 [Thread-11 (serv] (most recent call first):
+  File "/usr/lib/python3.14/selectors.py", line 398 in select
+  File "/usr/lib/python3.14/socketserver.py", line 235 in serve_forever
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0x9dafc3a0 [audioshift-usag] (most recent call first):
+  File "/usr/lib/python3.14/threading.py", line 373 in wait
+  File "/usr/lib/python3.14/threading.py", line 670 in wait
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0x9eb7f3a0 [Fury-install-st] (most recent call first):
+  File "/usr/lib/python3.14/threading.py", line 373 in wait
+  File "/usr/lib/python3.14/threading.py", line 670 in wait
+  File "/usr/lib/enigma2/python/Plugins/Extensions/Fury/plugin.py", line 584 in _stateWorker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa564b3a0 [YassinLag-watch] (most recent call first):
+  File "/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/YassinLag.py", line 629 in _watch
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa5e4c3a0 [YassinLag-write] (most recent call first):
+  File "/usr/lib/python3.14/threading.py", line 369 in wait
+  File "/usr/lib/python3.14/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup/YassinLag.py", line 127 in _writer
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa82243a0 [ajpWebServer] (most recent call first):
+  File "/usr/lib/python3.14/selectors.py", line 398 in select
+  File "/usr/lib/python3.14/socketserver.py", line 235 in serve_forever
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xa92263a0 [fury-lag-watchd] (most recent call first):
+  File "/usr/lib/enigma2/python/Plugins/Extensions/AIFury/furyLag.py", line 1668 in _watchdog_loop
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xaa9b53a0 [fury-lag-writer] (most recent call first):
+  File "/usr/lib/python3.14/threading.py", line 369 in wait
+  File "/usr/lib/python3.14/queue.py", line 199 in get
+  File "/usr/lib/enigma2/python/Plugins/Extensions/AIFury/furyLag.py", line 398 in _worker
+  File "/usr/lib/python3.14/threading.py", line 1024 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xae3be3a0 [Thread-1] (most recent call first):
+  File "/usr/lib/enigma2/python/Components/StackTrace.py", line 52 in run
+  File "/usr/lib/python3.14/threading.py", line 1082 in _bootstrap_inner
+  File "/usr/lib/python3.14/threading.py", line 1044 in _bootstrap
+
+Thread 0xb4ef5020 [enigma2] (most recent call first):
+  File "/usr/lib/enigma2/python/e2reactor.py", line 44 in poll
+  File "/usr/lib/enigma2/python/e2reactor.py", line 155 in doPoll
+  File "/usr/lib/python3.14/site-packages/twisted/internet/base.py", line 697 in mainLoop
+  File "/usr/lib/python3.14/site-packages/twisted/internet/base.py", line 686 in run
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 701 in runReactor
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 530 in runScreenTest
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 1027 in <module>
+
+Current thread's C stack trace (most recent call first):
+  <system returned no stack trace>
+
+Extension modules: _enigma, eBaseImpl, eConsoleImpl, zope.interface._zope_interface_coptimizations, _cffi_backend, src.IPAudioProBase, eIPaudioPro, Plugins.Extensions.IPaudioPro._eIPaudioPro, Plugins.Extensions.IPaudioPro.eIPaudioPro, src.commons, Plugins.Extensions.IPaudioPro.commons, Plugins.Extensions.IPaudioPro.IPAudioProBase, src.IPAudioProMain, src.IPAudioProSetup, Plugins.Extensions.IPaudioPro.IPAudioProSetup, src.comp.IPAudioProList, Plugins.Extensions.IPaudioPro.comp.IPAudioProList, Plugins.Extensions.IPaudioPro.IPAudioProMain, src.IPAudioProWebInterface, Plugins.Extensions.IPaudioPro.IPAudioProWebInterface, _sb_store_arm, _sb_sub_arm, _sb_core_arm, plugin, Plugins.Extensions.AIFury.plugin, Plugins.Extensions.FuryBiss.plugin, PIL._imaging, PIL._imagingft, Plugins.SystemPlugins.ServiceApp.serviceapp, audioshift_ui, core, Plugins.Extensions.AudioShift.core, Plugins.Extensions.AudioShift.audioshift_ui, alsactl, Plugins.Extensions.AudioShift.alsactl, netifaces, autosync, syncstore, Plugins.Extensions.AudioShift.syncstore, tracker, Plugins.Extensions.AudioShift.tracker, playbacksync, Plugins.Extensions.AudioShift.playbacksync, Plugins.Extensions.AudioShift.autosync, boxbranding, Cheetah._namemapper, web_server, Plugins.Extensions.FuryBiss.web_server (total: 48)
+
+===== 2026-12-15 15:02:52  skin package 1.11-r181 =====
+
+===== 2026-12-15 15:03:53  skin package 1.11-r181 =====
+
+===== 2026-12-15 15:07:38  skin package 1.11-r181 =====
+
+===== 2026-12-15 15:16:16  skin package 1.11-r181 =====
+
+===== 2026-12-15 16:32:12  skin package 1.11-r181 =====
+
+===== 2026-12-15 16:33:23  skin package 1.11-r181 =====
+
+===== 2026-12-15 16:38:37  skin package 1.11-r181 =====
+
+===== 2026-12-16 14:58:11  skin package 1.11-r181 =====
+
+===== 2026-12-16 15:00:25  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:00:54  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:04:35  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:12:19  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:13:43  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:16:52  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:45:09  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:52:32  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:53:41  skin package 1.11-r184 =====
+
+===== 2026-12-16 15:54:36  skin package 1.11-r184 =====
+
+===== 2026-12-16 16:29:02  skin package 1.11-r185 =====
+
+===== 2026-12-16 17:11:34  skin package 1.11-r185 =====
+
+===== 2026-12-16 17:18:11  skin package 1.11-r185 =====
+
+===== 2026-12-16 17:26:00  skin package 1.11-r185 =====
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r4
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-audiopulse - 1.0.20
+enigma2-plugin-extensions-audioshift - 2.0.1-r0
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-cacheflush - V1.17-git36+34549520+3454952d74-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r2
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-dvdplayer - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1808+3a4c82a0+3a4c82a658-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-ipaudio7 - 2.0.0
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-mediaplayer - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-mediascanner - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-minitv - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git404+90730b40+90730b4409-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git404+90730b40+90730b4409-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git12+9de293b0+9de293ba6f-r0
+enigma2-plugin-extensions-pictureplayer - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-quadpip - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.62
+enigma2-plugin-extensions-skybluebrowser - 9.3.4
+enigma2-plugin-extensions-skyblueiptv - 13.2.2
+enigma2-plugin-extensions-skybluesatpicons - 3.2
+enigma2-plugin-extensions-skybluestore - 0.9.17
+enigma2-plugin-extensions-ts-sateditor - 4.4
+enigma2-plugin-extensions-ultraquran - 1.7.4
+enigma2-plugin-extensions-weatherplugin - V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+enigma2-plugin-extensions-weatherplugin-icons - 1.1
+enigma2-plugin-font-wqy-microhei - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-settings-defaultsat - 8.1.0~beta+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-fury-fhd - 9.2-r16
+enigma2-plugin-skins-metrix-atv - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.1.0~beta+git3024+f758a530+f758a53ffe-r1
+enigma2-plugin-skins-yassin-fhd - 1.11-r185.3
+enigma2-plugin-softcams-oscam - 12073-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1220+e735be40+e735be45a9-r1
+enigma2-plugin-systemplugins-autoresolution - V1.0-git151+9f765240+9f7652464c-r0
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-hotplug - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git240+f81222d0+f81222d501-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git11+9ec83610+9ec8361dae-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-videotune - 8.1.0~beta+git36418+fd592ac0+fd592acc37-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
