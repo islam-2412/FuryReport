@@ -1,0 +1,310 @@
+YassinReport
+============================================================
+User      : tayeb
+Receiver  : Vu+ Zero4K · OpenViX 6.9
+Skin      : YASSIN-FHD 1.0
+Date      : 2026-12-19 13:31:36
+Kernel    : 4.1.20-1.9
+
+[SYSTEM]
+Uptime    : 0 h 38 min
+Load      : 0.16 0.63 0.58 1/301 1329
+Memory    : 1291 MB total, 978 MB available
+Swap      : 2693 MB (free 2693 MB)
+Flash     : 1290 MB free of 3569 MB
+CPU temp  : 66 C
+
+[TOP PROCESSES]
+top - 13:31:36 up 38 min,  1 user,  load average: 0.16, 0.63, 0.58
+Tasks: 112 total, 1 running, 111 sleep, 0 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  6.8 us,  4.5 sy,  0.0 ni, 86.4 id,  0.0 wa,  2.3 hi,  0.0 si,  0.0 st 
+MiB Mem :   1291.2 total,    596.8 free,    315.5 used,    396.7 buff/cache     
+MiB Swap:   2693.6 total,   2693.6 free,      0.0 used.    975.6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+21294 root      20   0  925904 252640  72844 S  14.2  19.1   0:54.92 enigma2
+ 1334 root      20   0    4764   3616   1704 R   9.5   0.3   0:00.02 top
+21928 root      19  -1   19508   6832   3936 S   4.7   0.5   0:00.79 ncam
+    1 root      20   0    1828   1396   1316 S   0.0   0.1   0:01.52 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:00.71 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.12 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:01.30 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.04 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 khelper
+   17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+
+[YASSIN LAG LOG - last start]
+##### YassinLag 1.7 start | python 3.14.9 | skin YASSIN-FHD/skin.xml | heartbeat=100 ms | gap >= 150 ms, freeze >= 700 ms | detail=False #####
+13:28:28.648 skin package 1.0
+13:28:28.651 boot: skin start 12.9 s after enigma2 started (image, plugins and skin loading before it)
+13:28:28.652 r77 compatibility mode=r73-compatible | openbh-r77=False
+13:28:32.259 boot: main loop running 3.6 s after skin start
+13:28:32.263 boot: InfoBar on screen 3.6 s after skin start (16.5 s after enigma2 started)
+13:28:37.456 STALL #1 gap=435 ms | timer-excess=335 ms | screen=ChannelSelection -> ChannelSelection | key=EXIT 138ms before last heartbeat | samples=0
+13:28:37.456    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:28:37.492    system after stall: load=1.01/1.01/0.67 MemAvailable=1030860kB SwapFree=2758228kB VmRSS=207596 kB Threads=37
+13:28:37.493    recent CPU/IO (background window, not per-call): window=1.15s sysBusy=50.2% iowait=1.3% procCPU=78.5% guiCPU=15.7%
+13:28:49.059 STALL #2 gap=497 ms | timer-excess=397 ms | screen=InfoBar -> InfoBar | key=UP 70ms after last heartbeat | samples=0
+13:28:49.059    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:28:49.084    system after stall: load=0.93/0.99/0.66 MemAvailable=1021188kB SwapFree=2758228kB VmRSS=221944 kB Threads=37
+13:28:49.085    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=7.5% iowait=0.0% procCPU=6.9% guiCPU=3.0%
+13:28:49.808 STALL #3 gap=153 ms | timer-excess=53 ms | screen=InfoBar -> ChannelSelection | key=UP 1029ms before last heartbeat | samples=0
+13:28:49.808    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:29:00.723 STALL #4 gap=369 ms | timer-excess=269 ms | screen=ChannelSelection -> ChannelSelection | key=OK 54ms after last heartbeat | samples=2
+13:29:00.724    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:00.727    observed 2/2: renderer Picon [image/other] obj=PiconLocator at Picon.py:90 findPicon
+13:29:00.729       leaf: <frozen genericpath>:19 exists | chain: base.run > base.mainLoop > Picon.getPiconName > Picon.findPicon
+13:29:00.730       origin hint: filesystem caller=/usr/lib/enigma2/python/Components/Renderer/Picon.py:90 findPicon
+13:29:00.741    system after stall: load=0.87/0.98/0.66 MemAvailable=1025952kB SwapFree=2758228kB VmRSS=218912 kB Threads=37
+13:29:00.742    observed during stall: GUI state=S wchan=0
+13:29:00.742    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=11.1% iowait=0.0% procCPU=15.9% guiCPU=6.9%
+13:29:05.925 STALL #5 gap=341 ms | timer-excess=241 ms | screen=ChannelSelection -> InfoBar | key=OK 91ms before last heartbeat | samples=1
+13:29:05.925    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:05.925    observed 1/1: component config [image/other] obj=ConfigFile at config.py:2298 getResolvedKey
+13:29:05.926       leaf: Components/config.py:2298 getResolvedKey | chain: base.run > base.mainLoop > Navigation._executePendingPlay > config.getResolvedKey
+13:29:05.937    system after stall: load=0.96/0.99/0.67 MemAvailable=1020448kB SwapFree=2758228kB VmRSS=229644 kB Threads=41
+13:29:05.937    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=14.4% iowait=0.0% procCPU=20.4% guiCPU=10.7%
+13:29:07.814 FREEZE still blocked 721 ms | last screen=InfoBar | load=0.88/0.98/0.67 MemAvailable=1010084kB SwapFree=2758228kB VmRSS=239948 kB Threads=47
+13:29:07.815    GUI.STACK /usr/lib/enigma2/python/Components/config.py:2152 __getattr__ > /usr/lib/enigma2/python/Components/Element.py:18 wrapper > /usr/lib/enigma2/python/Components/Renderer/Label.py:25 changed > /usr/lib/enigma2/python/Tools/CList.py:7 __call__ > /usr/lib/enigma2/python/Components/Element.py:92 changed
+13:29:07.816    GUI.STACK /usr/lib/enigma2/python/Tools/CList.py:7 __call__ > /usr/lib/enigma2/python/Components/Element.py:92 changed > /usr/lib/enigma2/python/Components/Sources/EventInfo.py:169 gotEvent > /usr/lib/enigma2/python/Components/PerServiceDisplay.py:15 event > /usr/lib/enigma2/python/Navigation.py:101 dispatchEvent
+13:29:07.816    GUI.STACK /usr/lib/enigma2/python/e2reactor.py:44 poll > /usr/lib/enigma2/python/e2reactor.py:148 doPoll > /usr/lib/python3.14/site-packages/twisted/internet/base.py:697 mainLoop > /usr/lib/python3.14/site-packages/twisted/internet/base.py:686 run > /usr/lib/enigma2/python/StartEnigma.py:585 runReactor
+13:29:07.816    GUI.STACK /usr/lib/enigma2/python/StartEnigma.py:408 runScreenTest > /usr/lib/enigma2/python/StartEnigma.py:810 <module>
+13:29:08.012    thread 1  YassinMovieInfo-1: enigma native or unclassified (not proven) [image/other] at ssl.py:1149 read
+13:29:08.013    thread 2  YassinMovieInfo-0: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+13:29:08.014    thread 3  yassin-boxinfo: converter yassinBoxInfo [SKIN] at yassinBoxInfo.py:169 _box_worker
+13:29:08.014    thread 4  yassinPosterX-Prefetch: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+13:29:08.014    thread 5  FuryEpgTranslate-1: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+13:29:08.014    thread 6  FuryEpgTranslate-0: enigma native or unclassified (not proven) [image/other] at threading.py:369 wait
+13:29:08.248 FREEZE #6 gap=1160 ms | timer-excess=1060 ms | screen=InfoBar -> InfoBar | key=OK 1563ms before last heartbeat | samples=11
+13:29:08.248    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:08.248    observed 5/11: component config [image/other] obj=Config at config.py:2152 __getattr__
+13:29:08.248       leaf: Components/config.py:2152 __getattr__ | chain: Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > Element.wrapper > config.__getattr__
+13:29:08.249    observed 2/11: converter YassinInfo [SKIN] obj=YassinInfo(EventSpan) at YassinInfo.py:341 changed
+13:29:08.249       leaf: Tools/CList.py:3 __getattr__ | chain: PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__ > YassinInfo.changed > Element.changed > CList.__getattr__
+13:29:08.249    observed 1/11: converter ServicePosition [image/other] obj=ServicePosition(1) at ServicePosition.py:183 getLength
+13:29:08.249       leaf: Components/Converter/ServicePosition.py:183 getLength | chain: ServicePosition.changed > CList.__call__ > Label.changed > Element.wrapper > ServicePosition.getText > Element.wrapper > ServicePosition.getLength
+13:29:08.249    observed 1/11: converter YassinInfo [SKIN] at YassinInfo.py:39 _ref
+13:29:08.249       leaf: Navigation.py:363 getCurrentlyPlayingServiceReference | chain: Label.changed > Element.wrapper > YassinInfo.getText > YassinInfo.is_iptv > YassinInfo._url > YassinInfo._ref > Navigation.getCurrentlyPlayingServiceReference
+13:29:08.249    observed 1/11: converter EventTime [image/other] obj=EventTime(1) at EventTime.py:116 changed
+13:29:08.249       leaf: Components/VariableText.py:16 setText | chain: EventTime.changed > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > VariableText.setText
+13:29:08.249    observed 1/11: enigma native or unclassified (not proven) [image/other] at <frozen genericpath>:19 exists
+13:29:08.249       leaf: <frozen genericpath>:19 exists | chain: base.run > base.mainLoop
+13:29:08.249       origin hint: filesystem caller=/usr/lib/enigma2/python/e2reactor.py:44 poll
+13:29:08.262    system after stall: load=0.88/0.98/0.67 MemAvailable=1009108kB SwapFree=2758228kB VmRSS=240832 kB Threads=47
+13:29:08.262    observed during stall: GUI state=R wchan=0
+13:29:08.263    recent CPU/IO (background window, not per-call): window=1.06s sysBusy=98.6% iowait=0.0% procCPU=157.1% guiCPU=19.9%
+13:29:10.772 FREEZE #7 gap=2501 ms | timer-excess=2401 ms | screen=InfoBar -> InfoBar | key=OK 2785ms before last heartbeat | samples=12
+13:29:10.773    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:10.773    observed 5/12: component config [image/other] obj=Config at config.py:2152 __getattr__
+13:29:10.773       leaf: Components/config.py:2152 __getattr__ | chain: EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > config.__getattr__
+13:29:10.773    observed 3/12: source EventInfo [image/other] at EventInfo.py:169 gotEvent
+13:29:10.773       leaf: /usr/lib/python3.14/re/__init__.py:183 sub | chain: PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Element.wrapper
+13:29:10.773    observed 1/12: component config [image/other] obj=ConfigSubsection at config.py:2152 __getattr__
+13:29:10.773       leaf: Components/config.py:2152 __getattr__ | chain: EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > config.__getattr__
+13:29:10.773    observed 1/12: converter YassinInfo [SKIN] obj=YassinInfo(IsFTA) at YassinInfo.py:341 changed
+13:29:10.773       leaf: Tools/CList.py:5 __call__ | chain: PerServiceDisplay.event > CurrentService.serviceEvent > Element.changed > CList.__call__ > YassinInfo.changed > Element.changed > CList.__call__
+13:29:10.774    observed 1/12: renderer yassinFitLabel [image/other] at Label.py:21 changed
+13:29:10.774       leaf: Components/Renderer/Label.py:21 changed | chain: PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed
+13:29:10.774    observed 1/12: converter YassinInfo [SKIN] obj=YassinInfo(EventSpan) at YassinInfo.py:184 getText
+13:29:10.774       leaf: Components/Converter/YassinInfo.py:184 getText | chain: CList.__call__ > YassinInfo.changed > Element.changed > CList.__call__ > Label.changed > Element.wrapper > YassinInfo.getText
+13:29:10.824    system after stall: load=0.88/0.98/0.67 MemAvailable=1007216kB SwapFree=2758228kB VmRSS=244812 kB Threads=47
+13:29:10.824    observed during stall: GUI state=R wchan=0
+13:29:10.825    recent CPU/IO (background window, not per-call): window=1.03s sysBusy=54.2% iowait=0.0% procCPU=91.3% guiCPU=85.4%
+13:29:14.651 STALL #8 gap=305 ms | timer-excess=205 ms | screen=ChannelSelection -> ChannelSelection | key=EXIT 217ms before last heartbeat | samples=1
+13:29:14.651    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:14.651    observed 1/1: source EventInfo [image/other] at EventInfo.py:169 gotEvent
+13:29:14.651       leaf: Tools/CList.py:5 __call__ | chain: base.run > base.mainLoop > Navigation.dispatchEvent > PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__
+13:29:14.654    system after stall: load=0.81/0.96/0.66 MemAvailable=1010316kB SwapFree=2758228kB VmRSS=240876 kB Threads=49
+13:29:14.654    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=13.6% iowait=0.0% procCPU=12.8% guiCPU=4.9%
+13:29:17.425 STALL #9 gap=170 ms | timer-excess=70 ms | screen=MainMenu [menu_mainmenu] -> MainMenu [menu_mainmenu] | key=DOWN 50ms after last heartbeat | samples=1
+13:29:17.425    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:17.426    observed 1/1: source EventInfo [image/other] at EventInfo.py:169 gotEvent
+13:29:17.426       leaf: Navigation.py:363 getCurrentlyPlayingServiceReference | chain: base.mainLoop > Navigation.dispatchEvent > PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__ > Navigation.getCurrentlyPlayingServiceReference
+13:29:20.311 STALL #10 gap=153 ms | timer-excess=53 ms | screen=PluginBrowser -> ArabicSaviorSetup | key=OK 65ms after last heartbeat | samples=0
+13:29:20.311    no live stack sample; watchdog may have missed the interval or could not acquire GIL; cause unknown
+13:29:25.773 STALL #11 gap=303 ms | timer-excess=203 ms | screen=PluginBrowser -> YassinSetupHome | key=OK 3045ms before last heartbeat | samples=2
+13:29:25.773    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:25.774    observed 1/2: picture LoadPixmap while building YassinSetupHome [image/other] at LoadPixmap.py:10 LoadPixmap
+13:29:25.774       leaf: Tools/LoadPixmap.py:10 LoadPixmap | chain: skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > YassinCompatibility.cached_loadPixmap > skin.loadPixmap > LoadPixmap.LoadPixmap
+13:29:25.774       picture: /usr/share/enigma2/YASSIN-FHD/yassin/home/rr/560x86r20_2563EB.png
+13:29:25.774    observed 1/2: screen-build YassinSetupHome [image/other] at skin.py (reading the skin of the screen)
+13:29:25.774       leaf: <frozen genericpath>:91 getmtime | chain: base.run > base.mainLoop > Screen.applySkin > Screen.createGUIScreen
+13:29:25.774       origin hint: filesystem caller=/usr/lib/enigma2/python/Screens/Screen.py:330 createGUIScreen
+13:29:25.777    system after stall: load=0.69/0.93/0.66 MemAvailable=1009596kB SwapFree=2758228kB VmRSS=242876 kB Threads=47
+13:29:25.777    observed during stall: GUI state=R wchan=0
+13:29:25.777    recent CPU/IO (background window, not per-call): window=1.04s sysBusy=36.1% iowait=2.0% procCPU=52.9% guiCPU=15.4%
+13:29:27.571 STALL #12 gap=200 ms | timer-excess=100 ms | screen=YassinSetupHome -> YassinSetupHome | key=OK 4945ms before last heartbeat | samples=1
+13:29:27.572    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:27.572    observed 1/1: source EventInfo [image/other] at EventInfo.py:169 gotEvent
+13:29:27.572       leaf: Tools/CList.py:5 __call__ | chain: Navigation.dispatchEvent > PerServiceDisplay.event > EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__
+13:29:29.964 STALL #13 gap=279 ms | timer-excess=179 ms | screen=YassinSetupHome -> YassinSetupScreen | key=OK 19ms after last heartbeat | samples=2
+13:29:29.964    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:29:29.964    observed 1/2: picture LoadPixmap while building YassinSetupScreen [image/other] at LoadPixmap.py:10 LoadPixmap
+13:29:29.964       leaf: Tools/LoadPixmap.py:10 LoadPixmap | chain: skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap > YassinCompatibility.cached_loadPixmap > skin.loadPixmap > LoadPixmap.LoadPixmap
+13:29:29.964       picture: /usr/share/enigma2/YASSIN-FHD/yassin/fhd185/setup/tip.png
+13:29:29.965    observed 1/2: screen-build YassinSetupScreen [image/other] at skin.py (reading the skin of the screen)
+13:29:29.965       leaf: /usr/lib/python3.14/base64.py:489 b85decode | chain: base.run > base.mainLoop > ActionMap.action > Screen.applySkin > Screen.createGUIScreen
+13:29:29.967    system after stall: load=0.63/0.91/0.65 MemAvailable=1006524kB SwapFree=2758228kB VmRSS=247804 kB Threads=47
+13:29:29.968    observed during stall: GUI state=R wchan=0
+13:29:29.968    recent CPU/IO (background window, not per-call): window=1.01s sysBusy=6.0% iowait=0.0% procCPU=5.0% guiCPU=3.0%
+13:30:06.631 STALL #14 gap=158 ms | timer-excess=58 ms | screen=YassinSetupScreen -> YassinSetupScreen | key=RIGHT 498ms before last heartbeat | samples=1
+13:30:06.631    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:30:06.631    observed 1/1: component config [image/other] obj=Config at config.py:2152 __getattr__
+13:30:06.631       leaf: Components/config.py:2152 __getattr__ | chain: Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > Element.wrapper > config.__getattr__
+13:30:28.670 ---- slow screens/actions (count / total timer excess / max excess) ----
+13:30:28.670      3x    3702 ms  max  2401 ms  InfoBar | OK
+13:30:28.670      2x     540 ms  max   335 ms  ChannelSelection | EXIT
+13:30:28.670      1x     397 ms  max   397 ms  InfoBar | UP
+13:30:28.670      2x     303 ms  max   203 ms  YassinSetupHome | OK
+13:30:28.671      1x     269 ms  max   269 ms  ChannelSelection | OK
+13:30:28.671      1x     179 ms  max   179 ms  YassinSetupScreen | OK
+13:30:28.671      1x      70 ms  max    70 ms  MainMenu [menu_mainmenu] | DOWN
+13:30:28.671      1x      58 ms  max    58 ms  YassinSetupScreen | RIGHT
+13:30:28.671      1x      53 ms  max    53 ms  ChannelSelection | UP
+13:30:28.671      1x      53 ms  max    53 ms  ArabicSaviorSetup | OK
+13:30:59.981 STALL #15 gap=214 ms | timer-excess=114 ms | screen=YassinSetupHome -> YassinReportScreen | key=OK 2ms after last heartbeat | samples=1
+13:30:59.982    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:30:59.982    observed 1/1: screen-build YassinReportScreen [image/other] at skin.py (reading the skin of the screen)
+13:30:59.982       leaf: skin.py:873 pixmap | chain: ActionMap.action > Screen.applySkin > Screen.createGUIScreen > skin.applyAllAttributes > skin.applyAll > skin.applyOne > skin.pixmap
+13:31:27.750 STALL #16 gap=169 ms | timer-excess=69 ms | screen=YassinReportScreen -> YassinReportScreen | key=RIGHT 679ms before last heartbeat | samples=1
+13:31:27.750    evidence=limited/mixed samples (sampling only; not measured function duration)
+13:31:27.750    observed 1/1: renderer yassinFitLabel [image/other] at Label.py:25 changed
+13:31:27.750       leaf: Components/Element.py:18 wrapper | chain: EventInfo.gotEvent > Element.changed > CList.__call__ > Element.changed > CList.__call__ > Label.changed > Element.wrapper
+
+[CRASH LOGS]
+found: 9
+
+--- yassin-crash.log (2026-12-19 13:28)
+
+===== 2026-12-19 13:21:11  skin package 1.0 =====
+
+===== 2026-12-19 13:22:01  skin package 1.0 =====
+
+===== 2026-12-19 13:23:32  skin package 1.0 =====
+
+===== 2026-12-19 13:25:21  skin package 1.0 =====
+
+===== 2026-12-19 13:26:31  skin package 1.0 =====
+
+===== 2026-12-19 13:28:28  skin package 1.0 =====
+
+--- enigma2_crash_1797602852.log (2026-12-18 15:07)
+OpenPLi Enigma2 crash log
+
+crashdate=ven. déc. 18 15:07:32 2026
+compiledate=Dec 13 2026
+skin=ROBOCOP-P-FHD/skin.xml
+sourcedate=2026-12-12
+branch=release-9.2
+rev=604ee2d
+component=Enigma2
+
+stbmodel=zero4k
+stbmodel=dm8000
+kernelcmdline=kexec=1 rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M rw bmem=699m@1317m kernel=/linuxrootfs3/zImage root=/dev/mmcblk0p7 rootsubdir=linuxrootfs3
+nimsockets=NIM Socket 0:
+imageissue=openpli 9.2-release %h
+
+
+Traceback (most recent call last):
+  File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 57, in readPluginList
+  File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+  File "/usr/lib/enigma2/python/Plugins/Extensions/WeatherPlugin/__init__.py", line 14
+    		print "[WeatherPlugin] fallback to default translation for", txt
+    		      ^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print("[WeatherPlugin] fallback to default translation for", txt)?
+Traceback (most recent call last):
+  File "/usr/lib/enigma2/python/Components/ActionMap.py", line 76, in action
+  File "/usr/lib/enigma2/python/Components/ActionMap.py", line 56, in action
+  File "/usr/lib/enigma2/python/Screens/SkinSelector.py", line 194, in save
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 296, in openWithCallback
+    dlg = self.open(screen, *arguments, **kwargs)
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 306, in open
+    dlg = self.current_dialog = self.instantiateDialog(screen, *arguments, **kwargs)
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 249, in instantiateDialog
+    return self.doInstantiateDialog(screen, arguments, kwargs, self.desktop)
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 273, in doInstantiateDialog
+    dlg.applySkin()
+  File "/usr/lib/enigma2/python/Screens/Screen.py", line 261, in applySkin
+  File "/usr/lib/enigma2/python/Screens/Screen.py", line 292, in createGUIScreen
+  File "skin applet", line 20, in <module>
+  File "/usr/lib/enigma2/python/enigma.py", line 1260, in __init__
+TypeError: in method 'new_ePoint', argument 1 of type 'int'
+[ePyObject] (CallObject(<bound method NumberActionMap.action of <Components.ActionMap.HelpableNumberActionMap object at 0xad6a14d8>>,('SetupActions', 'ok')) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git51+7c278db0+7c278db83a-r0
+enigma2-plugin-extensions-chocholousek-picons - 5.0.240904
+enigma2-plugin-extensions-e2iplayer - 2026.12.16.02-git6537+ccaf2540+ccaf2540ca-r0
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git55+d0aae160+d0aae161c4-r8
+enigma2-plugin-extensions-epgimport - 1.1+git317+7b28eb10+7b28eb1552-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-magicpanelmax - 15.4
+enigma2-plugin-extensions-mediaplayer - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-extensions-mediascanner - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f3720+273f372e7f-r0
+enigma2-plugin-extensions-openwebif - 2.4.1-git404+90730b40+90730b4409-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git404+90730b40+90730b4409-r0
+enigma2-plugin-extensions-panelaio - 18.2.4
+enigma2-plugin-extensions-pictureplayer - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-extensions-weatherplugin - V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+enigma2-plugin-font-wqy-microhei - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-settings-defaultsat - 6.9+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-aglare-fhd - 8.6
+enigma2-plugin-skins-fury-fhd - 9.1
+enigma2-plugin-skins-openvix-simple-ten-eighty - 6.9+git4293+0e018da0+0e018da4e1-r8
+enigma2-plugin-skins-yassin-fhd - 1.0
+enigma2-plugin-softcams-ncam - V15.8-r0
+enigma2-plugin-softcams-oscam - 11991-emu-r802
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1220+e735be40+e735be45a9-r1
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-hotplug - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-networkbrowser - V1.0-git330+d900e490+d900e494d7-r0
+enigma2-plugin-systemplugins-opentvzapper - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-positionersetup - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-serviceapp - 0.5+git269+387aa360+387aa369e3-r8
+enigma2-plugin-systemplugins-skinconfig - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-videoenhancement - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-videotune - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-vix - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+enigma2-plugin-systemplugins-wirelesslan - 6.9+git32002+d3b277d0+d3b277d812-r1
+enigma2-plugin-systemplugins-xmlupdate - V1.0-git50+2c31ce00+2c31ce004d-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
