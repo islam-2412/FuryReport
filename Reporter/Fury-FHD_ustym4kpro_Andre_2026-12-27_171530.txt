@@ -1,0 +1,144 @@
+FuryReport
+============================================================
+User      : Andre
+Receiver  : Uclan Ustym 4K PRO · OpenPLi 9.2
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-27 17:15:30
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 0 h 6 min
+Load      : 13.32 10.11 4.88 1/229 2173
+Memory    : 926 MB total, 602 MB available
+Swap      : none (free 0 MB)
+Flash     : 1320 MB free of 6938 MB
+
+[TOP PROCESSES]
+Mem: 465744K used, 483112K free, 436K shrd, 14012K buff, 114708K cached
+CPU:   0% usr   7% sys   2% nic  90% idle   0% io   0% irq   0% sirq
+Load average: 13.32 10.11 4.88 1/232 2176
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+ 1619     1 root     S     360m  39%   3% /usr/bin/libreader 720P_50
+ 1977  1974 root     R     472m  51%   1% /usr/bin/enigma2
+ 2175  2174 root     R     4636   0%   1% top -b -n 1
+  990     2 root     DW       0   0%   1% [HI_VPSS_Softwar]
+ 2075     2 root     SW       0   0%   1% [DmxSharedChanCb]
+ 1623     2 root     DW       0   0%   1% [HI_WIN_ReleaseF]
+ 1931     1 root     S    36252   4%   0% /usr/sbin/smbd
+ 1934  1931 root     S    35044   4%   0% {smbd-notifyd} /usr/sbin/smbd
+ 1935  1931 root     S    35036   4%   0% {cleanupd} /usr/sbin/smbd
+ 1963     1 root     S    27604   3%   0% /usr/bin/CCcam
+ 1936     1 root     S    25300   3%   0% /usr/sbin/nmbd
+ 1921     1 root     S    18644   2%   0% /usr/sbin/pcscd
+ 2174  1977 root     S     9440   1%   0% /bin/sh -c top -b -n 1 | head -n 25
+ 1974     1 root     S     7440   1%   0% {enigma2.sh} /bin/sh /usr/bin/enigma2.sh
+ 1787     1 root     S     5724   1%   0% wpa_supplicant -iwlan0 -c/etc/wpa_supplicant.wlan0.conf -B -dd -Dwext
+ 2176  2174 root     S     4636   0%   0% head -n 25
+ 1957     1 avahi    S     3232   0%   0% avahi-daemon: running [ustym4kpro.local]
+ 1234     1 root     S     3132   0%   0% /sbin/udevd -d
+ 1958  1957 avahi    S     3060   0%   0% avahi-daemon: chroot helper
+ 1901     1 root     S     2684   0%   0% /usr/sbin/inetd
+ 1899     1 root     S     2652   0%   0% /usr/sbin/crond -c /var/spool/cron/crontabs
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 1
+
+--- enigma2_crash.log (2025-12-07 20:46)
+OpenPLi Enigma2 crash log
+
+crashdate=dom dic  7 20:46:19 2025
+compiledate=Oct 19 2025
+skin=Fury-FHD/skin.xml
+sourcedate=2025-10-14
+branch=release-9.1
+rev=3972bf6
+component=Enigma2
+
+stbmodel=ustym4kpro
+stbmodel=dm8000
+kernelcmdline=console=ttyAMA0,115200 root=/dev/mmcblk0p16 rootsubdir=linuxrootfs4 rootfstype=ext4 kernel=/dev/mmcblk0p15 userdataroot=/dev/mmcblk0p16 userdatasubdir=userdata4 blkdevparts=mmcblk0:1M(boot),1M(bootargs),1M(bootoptions),3M(baseparam),4M(pqparam),4M(logo),4M(deviceinfo),4M(softwareinfo),4M(loaderdb),32M(loader),8M(trustedcore),16M(linuxkernel1),16M(linuxkernel2),16M(linuxkernel3),16M(linuxkernel4),-(userdata) coherent_pool=2M mem=1G mmz=ddr,0,0,72M vmalloc=500M MACHINEBUILD=ustym4kpro OEM=uclan MODEL=ustym4kpro
+nimsockets=NIM Socket 0:
+imageissue=openpli 9.1-release %h
+
+
+2025-12-07 20:42:32,981 - INFO - *************** NGSetting Initialized ***************
+2025-12-07 20:42:33,001 - INFO - Registrazione plugin Vhannibal AutoSetting versione 2.9
+2025-12-07 20:42:33,001 - INFO - Registrazione plugin Vhannibal AutoSetting versione 2.9
+2025-12-07 20:42:33,001 - INFO - Registrazione plugin Vhannibal AutoSetting versione 2.9
+2025-12-07 20:42:33,211 - DEBUG - Lettura file Date...
+2025-12-07 20:42:33,211 - DEBUG - Lettura file Date...
+2025-12-07 20:42:33,211 - DEBUG - Lettura file Date...
+2025-12-07 20:42:33,213 - INFO - Configurazione caricata: Vhannibal Hot Bird + DTT Lombardia (Data: 251207)
+2025-12-07 20:42:33,213 - INFO - Configurazione caricata: Vhannibal Hot Bird + DTT Lombardia (Data: 251207)
+2025-12-07 20:42:33,213 - INFO - Configurazione caricata: Vhannibal Hot Bird + DTT Lombardia (Data: 251207)
+[eListboxPythonConfigContent] second value of tuple is not a tuple.
+[eListboxPythonConfigContent] second value of tuple is not a tuple.
+[eListboxPythonConfigContent] second value of tuple is not a tuple.
+[eListboxPythonConfigContent] second value of tuple is not a tuple.
+Traceback (most recent call last):
+  File "/usr/lib/enigma2/python/Components/ActionMap.py", line 56, in action
+  File "/usr/lib/enigma2/python/Plugins/Extensions/SimpleZOOMPanel/plugin.py", line 1334, in okClicked
+    choice[1]()
+  File "/usr/lib/enigma2/python/Plugins/Extensions/SimpleZOOMPanel/plugin.py", line 742, in update
+    self.session.open(Console, _("Updating package..."), [
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 306, in open
+    dlg = self.current_dialog = self.instantiateDialog(screen, *arguments, **kwargs)
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 249, in instantiateDialog
+    return self.doInstantiateDialog(screen, arguments, kwargs, self.desktop)
+  File "/usr/lib/enigma2/python/StartEnigma.py", line 266, in doInstantiateDialog
+    dlg = screen(self, *arguments, **kwargs)
+TypeError: __init__() takes from 1 to 2 positional arguments but 4 were given
+[ePyObject] (CallObject(<bound method ActionMap.action of <Components.ActionMap.ActionMap object at 0xad92aa60>>,('OkCancelActions', 'ok')) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-audiosync - git5958+dc2c19c-r0.16
+enigma2-plugin-extensions-autobackup - 2.0+git316+7bde20f-r0.2
+enigma2-plugin-extensions-backupsuite - git575+dbe70c7-r0.7
+enigma2-plugin-extensions-bitrate - 2.0+git39+d55ee41-r1.4
+enigma2-plugin-extensions-cccaminfo - 1.9
+enigma2-plugin-extensions-chocholousek-picons - 5.0.240904
+enigma2-plugin-extensions-cutlisteditor - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-extensions-e2iplayer-deps - 1.0-r0.2
+enigma2-plugin-extensions-epgimport - 1.0+git275+6b93ad5-r0.2
+enigma2-plugin-extensions-epgimport-sources - git161+6f0fdee-r0.0
+enigma2-plugin-extensions-graphmultiepg - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-extensions-levi45-freeserver - 3.6
+enigma2-plugin-extensions-levi45iptv - 1.3
+enigma2-plugin-extensions-mediaplayer - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-extensions-mediascanner - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-extensions-moviecut - git78+483005f-r0.2
+enigma2-plugin-extensions-ngsetting-fhd - 2.9
+enigma2-plugin-extensions-openwebif - 1.5.2-279-ge46534fb-r0.2
+enigma2-plugin-extensions-oscamstatus - 2.0+git55+0004ed5-r1.4
+enigma2-plugin-extensions-pictureplayer - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-extensions-ppanel - 2.0+git22+3f07fff-r1.2
+enigma2-plugin-extensions-tvgarden - 2.9
+enigma2-plugin-extensions-vavoo - 1.38
+enigma2-plugin-extensions-xstreamity - 649+8353ba3-r0.11
+enigma2-plugin-extensions-youtube - py3-git1294-cbcf8b0-r0.0
+enigma2-plugin-skins-fury-fhd - 9.2
+enigma2-plugin-skins-pli-hd - 0.1+git2341+2d8cb04-r0.0
+enigma2-plugin-softcams-cccam - 2.3.2a-r0.0
+enigma2-plugin-softcams-ncam - V15.8-r0
+enigma2-plugin-softcams-oscam-emu - 11986-193-gbfeb6458-r0.2
+enigma2-plugin-systemplugins-cablescan - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-fastscan - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-hdmicec - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-hotplug - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-networkbrowser - git78+483005f-r0.2
+enigma2-plugin-systemplugins-osdpositionsetup - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-positionersetup - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-satfinder - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-serviceapp - 1+git176+947f62e-r0.119
+enigma2-plugin-systemplugins-servicemp3 - git73+bdb5a90-r0.15
+enigma2-plugin-systemplugins-setpasswd - git5958+dc2c19c-r0.16
+enigma2-plugin-systemplugins-softwaremanager - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-transcodingsetup - git5958+dc2c19c-r0.16
+enigma2-plugin-systemplugins-videomode - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-videotune - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugin-systemplugins-wirelesslan - 3.9+git21959+cd3fc68-r0.0
+enigma2-plugins - git5958+dc2c19c-r0.16
