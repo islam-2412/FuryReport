@@ -1,0 +1,140 @@
+FuryReport
+============================================================
+User      : khaled
+Receiver  : Vu+ Uno4K SE · OpenATV 8.0.1
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-28 21:29:10
+Kernel    : 4.1.20-1.9
+
+[SYSTEM]
+Uptime    : 0 h 1 min
+Load      : 0.34 0.22 0.09 1/207 2976
+Memory    : 706 MB total, 458 MB available
+Swap      : 353 MB (free 353 MB)
+Flash     : 56867 MB free of 58351 MB
+CPU temp  : 66 C
+
+[TOP PROCESSES]
+top - 21:29:10 up 1 min,  0 users,  load average: 0.34, 0.22, 0.09
+Tasks: 136 total, 1 running, 135 sleep, 0 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  3.9 us,  3.9 sy,  0.0 ni, 82.4 id,  3.9 wa,  2.0 hi,  3.9 si,  0.0 st 
+MiB Mem :    707.0 total,    251.6 free,    251.0 used,    220.2 buff/cache     
+MiB Swap:    353.5 total,    353.5 free,      0.0 used.    456.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 2978 root      20   0    8680   4208   2252 R   4.7   0.6   0:00.02 top
+    1 root      20   0    1840   1356   1276 S   0.0   0.2   0:01.71 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:00.07 ksoftirqd+
+    4 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:00.15 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.05 ksoftirqd+
+   14 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 khelper
+   17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 0
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-cacheflush - V2.0-git38+be738150+be73815f2d-r0
+enigma2-plugin-extensions-chromium2 - 1.0+20261112-r2
+enigma2-plugin-extensions-chromium2-cdm - 4.10.2252.0-r0
+enigma2-plugin-extensions-chromium2-hbbtv - 1.0+20261112-r0
+enigma2-plugin-extensions-ciefpplugins - 1.5
+enigma2-plugin-extensions-clearmem - 1.10
+enigma2-plugin-extensions-crashreporter - 0.7-git25+d0a9a810+d0a9a818f2-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-dmxcsamonitor - 1.1.1+git317+5e05c3d0+5e05c3dc4d-r0
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git61+43c9f680+43c9f68519-r8
+enigma2-plugin-extensions-e2iplayerupdater - 6.3
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1822+795445f0+795445f055-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-filmon - 2.7
+enigma2-plugin-extensions-gtiptvplayerpro - 2.1.1-r0
+enigma2-plugin-extensions-hasbahca - 2.3
+enigma2-plugin-extensions-imdb - V1.5-git394+58a08c60+58a08c69ce-r0
+enigma2-plugin-extensions-internet-speedtest - 1.8
+enigma2-plugin-extensions-ip_checker - v1.0
+enigma2-plugin-extensions-iptvremote - 1.0.8-py3
+enigma2-plugin-extensions-levi45addons - 10.3
+enigma2-plugin-extensions-lukaconnect - 1.5.1
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-minitv - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-online4tech - 7.5
+enigma2-plugin-extensions-online4techpanel - 1.9.12-إصلاحشكلكروتالاسكينات:الاسمكاملعلىسطرينمنغيرمايغطيزرارالتثبيت-إصلاحالقائمةالجانبية:إلغاءالمربعالأسودوتوسيطأسماءالأقساموالأزرار
+enigma2-plugin-extensions-openwebif - 2.4.1-git417+22c9a3e0+22c9a3e19a-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git417+22c9a3e0+22c9a3e19a-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-extensions-skyblue - 1.8.42
+enigma2-plugin-extensions-skyblue-subtitles - 0.4.70
+enigma2-plugin-extensions-skyblueaudiosync - 2.0.4
+enigma2-plugin-extensions-skybluebrowser - 9.3.4
+enigma2-plugin-extensions-skybluechroma - 2.0.1
+enigma2-plugin-extensions-skybluedisplay - 3.3-r1
+enigma2-plugin-extensions-skybluefeedbiss - 3.5-r0
+enigma2-plugin-extensions-skybluefree - 1.0.3
+enigma2-plugin-extensions-skyblueiptv - 13.2.7
+enigma2-plugin-extensions-skybluemusic - 4.0.3
+enigma2-plugin-extensions-skybluesignal - 1.3.1
+enigma2-plugin-extensions-skybluestore - 0.9.21
+enigma2-plugin-extensions-weather-msn - 1.3-r3_PY2_3_mod
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-settings-defaultsat - 8.0.1+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3030+ad8b8ee0+ad8b8ee285-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3030+ad8b8ee0+ad8b8ee285-r1
+enigma2-plugin-softcams-ncam - V15.2-r0
+enigma2-plugin-softcams-oscam-emu - 11996-git11115+2eb5a320+2eb5a329ee-r5
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5-git1224+710fda20+710fda206a-r1
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-fastchannelchange - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-serviceapp - 0.6+git246+de1dde00+de1dde0b2d-r8
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git14+0fe9d130+0fe9d1339d-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36441+df8a8b10+df8a8b15c0-r1
+packagegroup-oea-enigma2-plugins - 1.0-r0
