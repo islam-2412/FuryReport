@@ -1,0 +1,95 @@
+FuryReport
+============================================================
+User      : bill
+Receiver  : Uno 4K SE · hdsatelit 0.8.2
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-28 03:08:27
+Kernel    : 4.1.20-1.9
+
+[SYSTEM]
+Uptime    : 1 h 56 min
+Load      : 0.25 0.68 0.79 1/177 13005
+Memory    : 706 MB total, 265 MB available
+Swap      : 511 MB (free 494 MB)
+Flash     : 4411 MB free of 120059 MB
+CPU temp  : 66 C
+
+[TOP PROCESSES]
+top - 03:08:27 up  1:56,  0 users,  load average: 0.25, 0.68, 0.79
+Tasks: 99 total, 2 running, 96 sleep, 0 d-sleep, 0 stopped, 1 zombie
+%Cpu(s):  8.9 us, 11.1 sy,  0.0 ni, 80.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :    707.0 total,      8.9 free,    443.8 used,    264.7 buff/cache     
+MiB Swap:    512.0 total,    494.3 free,     17.7 used.    263.2 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+10721 root      20   0  860012 337484  33464 R  14.2  46.6   1:53.89 enigma2
+ 1510 root      20   0  536552   1256   1064 S   4.7   0.2   2:00.29 dvb_server
+12434 root      20   0   12344   5012   2892 S   4.7   0.7   0:10.29 python3
+    1 root      20   0    1828   1148   1064 S   0.0   0.2   0:01.71 init.sysv+
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:03.07 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:06.90 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.09 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.09 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.82 ksoftirqd+
+   14 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 khelper
+   17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 72
+
+--- enigma2_crash_1798419138.log (2026-12-28 02:52)
+HD Satelit: raport de eroare, plugin extern
+Plugin extern: Fury-FHD
+Components.HdsTemaExterna.EroareTema: elemente care nu se pot afisa: Components.Converter.furyMovieInfoOMDbEPG (ChannelSelection), Components.Converter.furyEventList (ChannelSelection)
+
+--- enigma2_crash_1795021031.log (2026-11-18 18:57)
+HD Satelit: raport de eroare, plugin extern
+Plugin extern: Fury-FHD
+Components.HdsTemaExterna.EroareTema: elemente care nu se pot afisa: component 'footer' not found (ServiceScan)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-dvb-usb-dib0700 - 1.0-r1.hds4
+enigma2-plugin-drivers-dvb-usb-turbo - 1.0-r0
+enigma2-plugin-drivers-dvb-usb-turbo2 - 1.0-r0
+enigma2-plugin-extensions-aisubtitles - v2.0
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-bitrate - 2.1
+enigma2-plugin-extensions-cacheflush - V1.17-git36+3454952-r0
+enigma2-plugin-extensions-dreamexplorer - V1.0-git44+d4f8e89-r0
+enigma2-plugin-extensions-e2iplayer - 2026.12.01.01+git6489+d4c6e26-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1:1.0+git55+d0aae16-r0
+enigma2-plugin-extensions-eliesatpanel - v3.00
+enigma2-plugin-extensions-epgimport - 1.1+git316+764ec3a-r5
+enigma2-plugin-extensions-epgtranslator - git3300+4a35314-r0
+enigma2-plugin-extensions-gtiptvplayerpro - 1.9.4+git44+3a322ac-r0
+enigma2-plugin-extensions-hdscutlisteditor - 0.8.2+git0+c90c7a7051-r101.a8
+enigma2-plugin-extensions-hdsfisiere - 0.8.2+git0+c90c7a7051-r101.a8
+enigma2-plugin-extensions-hdstunerretea - 0.1.5-r1.pyc1512a.trd1212a.dab1212a1.trp1312a1
+enigma2-plugin-extensions-levi45-addon - 10.2-r0
+enigma2-plugin-extensions-linuxsat-panel - 3.0.8
+enigma2-plugin-extensions-mediascanner - 0.8.2+git0+c90c7a7051-r101.a8
+enigma2-plugin-extensions-oaweather - 2.4-git165+273f372-r9
+enigma2-plugin-extensions-ppanel - V1.0-git29+bb195680+bb195687b3-r0
+enigma2-plugin-extensions-smartaddonspanel - v5.0.2
+enigma2-plugin-extensions-subssupport - V2.0.0-git213+2ea6bd4-r0
+enigma2-plugin-extensions-xstreamity - 5.75-20261108-git649+8353ba3-r1
+enigma2-plugin-skins-fury-fhd - 9.2
+enigma2-plugin-skins-malek-fhd - 2.0
+enigma2-plugin-softcams-ncam - 1:15.8+git11027+ae16635-r7
+enigma2-plugin-softcams-oscam - 2.26.12.12052.802-r11
+enigma2-plugin-softcams-oscam-emu - 2.26.12.12049.802-r11
+enigma2-plugin-softcams-oscam-retuned - 2.26.12.12052.802-r12
+enigma2-plugin-systemplugins-diseqctester - 0.8.2+git0+c90c7a7051-r101.a8
+enigma2-plugin-systemplugins-hdsrutevechi - 0.1.0-r2.pyc1512a
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-serviceapp - 1:0.5+git+hds0.8.20+485bb98ffc-r22.codec1
