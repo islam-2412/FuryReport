@@ -1,0 +1,105 @@
+FuryReport
+============================================================
+User      : ilivas
+Receiver  : Uclan Ustym 4K PRO · OpenPLi 10.0
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-28 17:31:32
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 0 h 4 min
+Load      : 13.25 8.47 3.69 5/273 11170
+Memory    : 926 MB total, 576 MB available
+Swap      : none (free 0 MB)
+Flash     : 136 MB free of 7210 MB
+
+[TOP PROCESSES]
+Mem: 527560K used, 421416K free, 560K shrd, 17564K buff, 142952K cached
+CPU:   0% usr   5% sys   0% nic  95% idle   0% io   0% irq   0% sirq
+Load average: 13.25 8.47 3.69 1/276 11173
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+ 2288  2285 root     S     547m  59%   1% /usr/bin/enigma2
+ 1799     1 root     S     360m  39%   1% /usr/bin/libreader 720P_50
+11172 11171 root     R     4240   0%   1% top -b -n 1
+ 1806     2 root     DW       0   0%   1% [AoEngineTask]
+ 2185     1 root     S    39284   4%   0% {S50streamlinksr} /usr/bin/python3 /etc/rc3.d/S50streamlinksrv start
+ 6272  6271 root     S<   34664   4%   0% /usr/bin/OSCam_11868-r802 --config-dir /etc/tuxbox/config --daemon --pidfile /tmp/OSCam_11868-r802.pid --restart 2
+ 2157     1 root     S    18516   2%   0% /usr/sbin/pcscd
+ 2133     1 root     S    11508   1%   0% /usr/sbin/chronyd
+ 6271     1 root     S     9512   1%   0% /usr/bin/OSCam_11868-r802 --config-dir /etc/tuxbox/config --daemon --pidfile /tmp/OSCam_11868-r802.pid --restart 2
+11171  2288 root     S     9028   1%   0% /bin/sh -c top -b -n 1 | head -n 25
+ 2285     1 root     S     7496   1%   0% {enigma2.sh} /bin/sh /usr/bin/enigma2.sh
+ 1282     1 root     S     6712   1%   0% /sbin/udevd -d
+11173 11171 root     S     4240   0%   0% head -n 25
+ 2130     1 root     S     3012   0%   0% /usr/sbin/crond -c /var/spool/cron/crontabs
+ 2137     1 root     S     3012   0%   0% /usr/sbin/inetd
+ 2099     1 root     S     2980   0%   0% udhcpc -R -n -p /var/run/udhcpc.eth0.pid -i eth0 -S -T6 -t10
+ 2163     1 root     S     2980   0%   0% /sbin/syslogd -n -O /var/log/messages
+ 2166     1 root     S     2980   0%   0% /sbin/klogd -n
+ 2173     1 avahi    S     2700   0%   0% avahi-daemon: running [ustym4kpro.local]
+ 2174  2173 avahi    S     2592   0%   0% avahi-daemon: chroot helper
+ 2153     1 root     S     2432   0%   0% /usr/sbin/rpc.mountd
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 1
+
+--- enigma2_crash.log (2026-12-23 18:02)
+
+
+[INSTALLED PLUGINS]
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-audiosync - git5973+147f9ae1+147f9aee8e-r0.9
+enigma2-plugin-extensions-autobackup - 2.0+git317+184c1551+184c1551a0-r2.11
+enigma2-plugin-extensions-bitrate - 2.0+git39+d55ee410+d55ee41490-r1.2.0
+enigma2-plugin-extensions-bouquetmakerxtream - 1.85.20261214
+enigma2-plugin-extensions-chocholousek-picons - 5.0.240904
+enigma2-plugin-extensions-e2iplayer-deps - 1.0-r0.7
+enigma2-plugin-extensions-e2m3u2bouquet - 3.0.4
+enigma2-plugin-extensions-epgimport - 2.6
+enigma2-plugin-extensions-estalker - 1.55.20261024
+enigma2-plugin-extensions-freearhey - 3.2
+enigma2-plugin-extensions-fysinema - 1.3.2
+enigma2-plugin-extensions-graphmultiepg - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-extensions-iptv-org-playlists - 1.0+git13+87e5d690+87e5d699b9-r0.3
+enigma2-plugin-extensions-junglem3utobouquet - 4.6
+enigma2-plugin-extensions-levi45-freeserver - 3.6
+enigma2-plugin-extensions-livetv-warder-evolution - 0.1.12-1
+enigma2-plugin-extensions-mediaplayer - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-extensions-mediascanner - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-extensions-mizouiptvfree - 1.5.3
+enigma2-plugin-extensions-moviecut - git126+5b96d840+5b96d84c5d-r0.0
+enigma2-plugin-extensions-neoradio - 3.3.0
+enigma2-plugin-extensions-oaweather - 4.1
+enigma2-plugin-extensions-openwebif - 2.4.1-git402+b0571311+b057131028-r0.2
+enigma2-plugin-extensions-oscamstatus - 2.0+git61+2ac34120+2ac3412cfb-r1.0
+enigma2-plugin-extensions-pictureplayer - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-extensions-ppanel - 2.0+git22+3f07fff0+3f07fff734-r1.0
+enigma2-plugin-extensions-rakutentv - 20240324
+enigma2-plugin-extensions-subextractorlite - 2.5.1
+enigma2-plugin-extensions-xklass - 1.80.20260325
+enigma2-plugin-extensions-xstreamity - 5.76.20261208
+enigma2-plugin-skins-cobaltfhd - OpenPLI-V3-16.11.2025
+enigma2-plugin-skins-e2darkos - 1.0+git310+25e85da0+25e85daf2f-r0.0
+enigma2-plugin-skins-fury-fhd - 9.2
+enigma2-plugin-softcams-ncam - V16.2-r0
+enigma2-plugin-softcams-oscam-emu - 11986-git11098+bfeb6450+bfeb64581b-r0.1
+enigma2-plugin-systemplugins-cablescan - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-fastscan - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-hdmicec - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-hotplug - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-networkbrowser - git126+5b96d840+5b96d84c5d-r0.0
+enigma2-plugin-systemplugins-osdpositionsetup - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-positionersetup - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-satfinder - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-serviceapp - 1+git176+947f62e0+947f62ed5c-r0.5
+enigma2-plugin-systemplugins-servicemp3 - git81+afdcedd0+afdcedd429-r0.5
+enigma2-plugin-systemplugins-softwaremanager - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-transcodingsetup - git5973+147f9ae1+147f9aee8e-r0.9
+enigma2-plugin-systemplugins-videomode - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-videotune - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugin-systemplugins-wirelesslan - 3.12+git22261+210ce285+210ce28794-r0.5
+enigma2-plugins - git5973+147f9ae1+147f9aee8e-r0.9
