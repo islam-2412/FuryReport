@@ -1,0 +1,366 @@
+FuryReport
+============================================================
+User      : DADI
+Receiver  : Vu+ Solo4K · OpenPLi 9.2
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-28 19:50:49
+Kernel    : 3.14.28-1.8
+
+[SYSTEM]
+Uptime    : 1 d 2 h 19 min
+Load      : 0.24 0.30 0.23 1/178 18582
+Memory    : 887 MB total, 611 MB available
+Swap      : 177 MB (free 177 MB)
+Flash     : 2774 MB free of 3564 MB
+
+[TOP PROCESSES]
+Mem: 673364K used, 235372K free, 1344K shrd, 21320K buff, 356584K cached
+CPU:   5% usr   0% sys   0% nic  95% idle   0% io   0% irq   0% sirq
+Load average: 0.24 0.30 0.23 1/181 18586
+  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND
+17466  8410 root     S     568m  64%   3% /usr/bin/enigma2
+18584 18583 root     R     4632   1%   3% top -b -n 1
+ 1178     1 root     S     550m  62%   0% /usr/bin/dvb_server
+ 1180     1 root     S     472m  53%   0% /usr/bin/init_client /lib/modules/3.14.28-1.8/extra/dvb-bcm.ko /lib/modules/3.14.28-1.8/extra/brcmfb.ko
+17535     1 root     S    89084  10%   0% /usr/bin/bsa_server -u /tmp/ -all=0 -p /lib/firmware/bcm20705/BCM20705B0.hcd
+ 1406     1 root     S    36296   4%   0% /usr/sbin/smbd
+ 1409  1406 root     S    35088   4%   0% {smbd-notifyd} /usr/sbin/smbd
+ 1410  1406 root     S    35080   4%   0% {cleanupd} /usr/sbin/smbd
+ 1411     1 root     S    25340   3%   0% /usr/sbin/nmbd
+ 1391     1 root     S    18628   2%   0% /usr/sbin/pcscd
+ 1452     1 root     S    10156   1%   0% /usr/bin/novacampro --config-dir /etc/tuxbox/config/novacampro --daemon --pidfile /tmp/novacampro.pid --restart 2
+18583 17466 root     S     9432   1%   0% /bin/sh -c top -b -n 1 | head -n 25
+ 8410     1 root     S     7432   1%   0% {enigma2.sh} /bin/sh /usr/bin/enigma2.sh
+18585 18583 root     S     4632   1%   0% head -n 25
+ 1359     1 root     S     4540   0%   0% /usr/libexec/bluetooth/bluetoothd
+17611     1 root     S     4500   0%   0% /usr/bin/streamproxy
+ 1437     1 avahi    S     3228   0%   0% avahi-daemon: running [vusolo4k.local]
+  765     1 root     S     3052   0%   0% /sbin/udevd -d
+ 1438  1437 avahi    S     3052   0%   0% avahi-daemon: chroot helper
+ 1367     1 root     S     2680   0%   0% /usr/sbin/inetd
+ 1364     1 root     S     2648   0%   0% /usr/sbin/crond -c /var/spool/cron/crontabs
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 205
+
+--- enigma2_crash_1798391053.log (2026-12-27 18:04)
+OpenPLi Enigma2 crash log
+
+crashdate=dim. déc. 27 18:04:13 2026
+compiledate=Nov 22 2026
+skin=Fury-FHD/skin.xml
+sourcedate=2026-11-17
+branch=release-9.2
+rev=38637ce
+component=enigma2
+
+stbmodel=solo4k
+stbmodel=dm8000
+kernelcmdline=root=/dev/mmcblk0p4 rootwait rw rootflags=data=journal debug coherent_pool=2M bmem=633m@387m bmem=499m@2573m
+nimsockets=NIM Socket 0:
+imageissue=openpli 9.2-release %h
+
+
+Traceback (most recent call last):
+  File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 57, in readPluginList
+  File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+  File "/usr/lib/enigma2/python/Plugins/Extensions/SubsSupport/__init__.py", line 34, in <module>
+    from subtitles import SubsSupport, SubsSupportStatus, initSubsSettings
+ModuleNotFoundError: No module named 'subtitles'
+Traceback (most recent call last):
+  File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 57, in readPluginList
+  File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+ImportError: bad magic number in 'Plugins.Extensions.PowerCAM': b'\xa7\r\r\n'
+REMOVE Peer vusolo4k
+REMOVE Peer vusolo4k
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eFixedMessagePump] write error Bad file descriptor
+
+--- enigma2_crash_1796586432.log (2026-12-06 20:47)
+OpenPLi Enigma2 crash log
+
+crashdate=dim. déc.  6 20:47:12 2026
+compiledate=Nov 22 2026
+skin=Fury-FHD/skin.xml
+sourcedate=2026-11-17
+branch=release-9.2
+rev=38637ce
+component=enigma2
+
+stbmodel=solo4k
+stbmodel=dm8000
+kernelcmdline=root=/dev/mmcblk0p4 rootwait rw rootflags=data=journal debug coherent_pool=2M bmem=633m@387m bmem=499m@2573m
+nimsockets=NIM Socket 0:
+imageissue=openpli 9.2-release %h
+
+
+oken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+... (231 lines cut) ...
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eMPEGStreamParserTS] broken startcode
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eDVBChannelQuery] ORDER BY .. string invalid.
+[eFixedMessagePump] write error Bad file descriptor
+
+[INSTALLED PLUGINS]
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-aisubtitles - v2.0
+enigma2-plugin-extensions-autobackup - 2.0+git316+7bde20f-r0.0
+enigma2-plugin-extensions-backupsuite - git575+dbe70c7-r0.0
+enigma2-plugin-extensions-bitrate - 2.0+git39+d55ee41-r1.2
+enigma2-plugin-extensions-cutlisteditor - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-extensions-datamonitor - 1.0
+enigma2-plugin-extensions-furydisk - 1.0
+enigma2-plugin-extensions-graphmultiepg - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-extensions-installipk - 0.5
+enigma2-plugin-extensions-mediaplayer - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-extensions-mediascanner - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-extensions-moviecut - git78+483005f-r0.1
+enigma2-plugin-extensions-netspeedtest - 2.1.3
+enigma2-plugin-extensions-novacam-supreme-py3.12 - 9.2-r0
+enigma2-plugin-extensions-novacam-supreme-py3.9 - 9.2-r0
+enigma2-plugin-extensions-novacampro-py3.11 - 4.0-r0
+enigma2-plugin-extensions-novacampro-py3.9 - 4.0-r0
+enigma2-plugin-extensions-novalerstore-py3.9 - 3.0-r0
+enigma2-plugin-extensions-novatv-py3.9 - 11.0-r0
+enigma2-plugin-extensions-openwebif - 1.5.2-279-ge46534fb-r0.0
+enigma2-plugin-extensions-oscamstatus - 2.0+git55+0004ed5-r1.2
+enigma2-plugin-extensions-permanentclock - git5958+dc2c19c-r0.5
+enigma2-plugin-extensions-pictureplayer - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-extensions-screengrabber - 2.6
+enigma2-plugin-extensions-subssupport - 1.5.8-44-g7d583fe-r0.1
+enigma2-plugin-extensions-subssupport-dbg - 1.5.8-44-g7d583fe-r0.1
+enigma2-plugin-extensions-weather-msn - 1.3-r3_PY2_3_mod
+enigma2-plugin-extensions-webkithbbtv - 1.1-20170105.r0.1
+enigma2-plugin-extensions-werbezapper - git5958+dc2c19c-r0.5
+enigma2-plugin-skins-fury-fhd - 9.2
+enigma2-plugin-skins-pli-hd - 0.1+git2341+2d8cb04-r0.0
+enigma2-plugin-softcams-oscam-emu - 11986-193-gbfeb6458-r0.0
+enigma2-plugin-systemplugins-bluetoothsetup - 1.0-20221118-py3.r1.1
+enigma2-plugin-systemplugins-cablescan - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-commoninterfaceassignment - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-fastchannelchange - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-fastscan - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-hdmicec - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-hotplug - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-networkbrowser - git78+483005f-r0.1
+enigma2-plugin-systemplugins-osd3dsetup - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-osdpositionsetup - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-positionersetup - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-quadpip - git48+a3195e6-r0.1
+enigma2-plugin-systemplugins-remotecontrolcode - experimental-git8516+b0fb252-r6.1
+enigma2-plugin-systemplugins-satfinder - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-serviceapp - 1+git176+947f62e-r0.120
+enigma2-plugin-systemplugins-servicemp3 - git73+bdb5a90-r0.12
+enigma2-plugin-systemplugins-transcodingsetup - git5958+dc2c19c-r0.5
+enigma2-plugin-systemplugins-videomode - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-videotune - 3.9+git21952+38637ce-r0.0
+enigma2-plugin-systemplugins-wirelesslan - 3.9+git21952+38637ce-r0.0
+enigma2-plugins - git5958+dc2c19c-r0.5
+enigma2-plugins-meta - git5958+dc2c19c-r0.5
