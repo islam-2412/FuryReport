@@ -1,0 +1,184 @@
+FuryReport
+============================================================
+User      : Franco
+Receiver  : GigaBlue UHD TRIO 4K · OpenATV 7.6.0
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-29 17:31:39
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 0 h 44 min
+Load      : 13.64 13.72 12.93 1/251 15256
+Memory    : 926 MB total, 546 MB available
+Swap      : none (free 0 MB)
+Flash     : 4012 MB free of 7277 MB
+
+[TOP PROCESSES]
+top - 17:31:39 up 44 min,  0 users,  load average: 13,64, 13,72, 12,93
+Tasks: 176 total, 1 running, 162 sleep, 13 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  4,4 us,  6,7 sy,  0,0 ni, 88,9 id,  0,0 wa,  0,0 hi,  0,0 si,  0,0 st 
+MiB Mem :    926,1 total,    346,0 free,    383,2 used,    243,6 buff/cache     
+MiB Swap:      0,0 total,      0,0 free,      0,0 used.    542,9 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+14400 root      20   0  369296   8048   5320 S   8,5   0,8   0:13.38 libreader
+14491 root      20   0  524160 171148  39560 S   8,5  18,0   1:54.88 enigma2
+15258 root      20   0    7364   4188   2216 R   8,5   0,4   0:00.03 top
+    1 root      20   0    1736   1260   1172 S   0,0   0,1   0:01.12 init
+    2 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0,0   0,0   0:00.15 ksoftirqd+
+    4 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    5 root       0 -20       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0,0   0,0   0:02.80 rcu_sched
+    8 root      20   0       0      0      0 S   0,0   0,0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0,0   0,0   0:00.08 migration+
+   10 root      rt   0       0      0      0 S   0,0   0,0   0:00.01 watchdog/0
+   11 root      rt   0       0      0      0 S   0,0   0,0   0:00.01 watchdog/1
+   12 root      rt   0       0      0      0 S   0,0   0,0   0:00.06 migration+
+   13 root      20   0       0      0      0 S   0,0   0,0   0:00.18 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0,0   0,0   0:00.00 kworker/1+
+   16 root      rt   0       0      0      0 S   0,0   0,0   0:00.00 watchdog/2
+   17 root      rt   0       0      0      0 S   0,0   0,0   0:00.03 migration+
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 1
+
+--- 20261229-170818-enigma2-crash.log (2026-12-29 17:08)
+OpenATV Enigma2 crash log
+
+crashdate=mar dic 29 17:08:18 2026
+compiledate=Mar  9 2026
+skin=Fury-FHD/skin.xml
+sourcedate=2026-03-09
+branch=7.6
+rev=34990+889b095
+component=Enigma2
+
+model=gbmv200
+machinebuild=gbtrio4k
+imageversion=7.6.0
+imagebuild=20260311
+
+kernelcmdline=console=ttyAMA0,115200 root=/dev/mmcblk0p16 rootsubdir=linuxrootfs3 rootfstype=ext4 kernel=/dev/mmcblk0p14 userdataroot=/dev/mmcblk0p16 userdatasubdir=userdata3 blkdevparts=mmcblk0:1M(boot),1M(bootargs),1M(bootoptions),3M(baseparam),4M(pqparam),4M(logo),4M(deviceinfo),4M(softwareinfo),4M(loaderdb),32M(loader),8M(trustedcore),16M(linuxkernel1),16M(linuxkernel2),16M(linuxkernel3),16M(linuxkernel4),-(userdata) coherent_pool=2M mem=1G mmz=ddr,0,0,72M vmalloc=500M MACHINEBUILD=gbtrio4k OEM=gigablue MODEL=gbtrio4k
+
+nimsockets:
+NIM Socket 0:
+Type: DVB-S2X
+Name: Si2166D
+Has_Outputs: no
+Frontend_Device: 0
+I2C_Device: 0
+NIM Socket 1:
+Type: DVB-T2
+Name: ATBM7821 DVB-T2/C
+Has_Outputs: no
+Frontend_Device: 1
+I2C_Device: 1
+
+
+
+=3c3efcf47c3577558812bb9d64019d65&query=Euronews+Now&language=it-IT&include_adult=false&page=1 HTTP/1.1" 200 None
+17:05:39.9812 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:05:39.9827 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:05:40.0896 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /t/p/w154/sEEoROmaiNU1CgONapK58J0bQZC.jpg HTTP/1.1" 200 9454
+17:05:40.0981 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /t/p/w154/sEEoROmaiNU1CgONapK58J0bQZC.jpg HTTP/1.1" 200 9454
+17:07:09.2915 [eDVBCSAEngine] init: csa_load_library failed
+17:07:09.2915 [eDVBCSASession] Failed to initialize CSA engine
+17:07:09.2915 [eDVBServicePlay] Failed to initialize CSA session
+17:07:09.6124 [eDVBPESReader] Created. Opening demux
+17:07:09.6196 [eDVBPESReader] DMX_SET_PES_FILTER pid=ffffffff:  Function not implemented
+17:07:09.6198 [eDVBPESReader] Created. Opening demux
+17:07:09.6199 [eDVBPESReader] Created. Opening demux
+17:07:12.6235 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:12.7872 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:12.9208 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:13.1803 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:13.3487 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /translate_a/single?client=gtx&sl=ru&tl=en&dt=t&q=%D0%A1%D0%B8%D0%BB%D0%B0%D1%82%D0%B0+%D0%BD%D0%B0+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0 HTTP/1.1" 200 None
+17:07:13.7986 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /translate_a/single?client=gtx&sl=ru&tl=en&dt=t&q=%D0%A7%D0%B5%D1%82%D0%B8%D1%80%D0%B8%D1%82%D0%B5+%D1%88%D0%B0%D0%BD%D1%86%D0%B8+%D0%B2+%D0%93%D0%B0%D1%80%D0%BC%D0%B8%D1%88+%D0%9F%D0%B0%D1%80%D1%82%D0%B5%D0%BD%D0%BA%D0%B8%D1%80%D1%85%D0%B5%D0%BD HTTP/1.1" 200 None
+17:07:14.8819 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:15.2009 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /translate_a/single?client=gtx&sl=ru&tl=en&dt=t&q=%D0%A1%D0%B8%D0%BB%D0%B0%D1%82%D0%B0+%D0%BD%D0%B0+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+Eurosport+1 HTTP/1.1" 200 None
+17:07:15.3878 DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): <server>:443
+17:07:15.5268 DEBUG:urllib3.connectionpool:https://<server>:443 "GET /t/p/w154/lEutdr4jzYXxvDlgzKeUo0PqH5v.jpg HTTP/1.1" 200 6098
+17:07:56.0964 Traceback (most recent call last):
+17:07:56.0966   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 62, in readPluginList
+17:07:56.0967   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+17:07:56.0967 ImportError: bad magic number in 'Plugins.Extensions.epanel': b'a\r\r\n'
+17:08:18.9822 Traceback (most recent call last):
+17:08:18.9825   File "/usr/lib/enigma2/python/Components/ActionMap.py", line 277, in action
+17:08:18.9825   File "/usr/lib/enigma2/python/Screens/PluginBrowser.py", line 1216, in keyGreen
+17:08:18.9826 UnboundLocalError: cannot access local variable 'text' where it is not associated with a value
+17:08:18.9827 [ePyObject] (PyObject_CallObject(<bound method ActionMap.action of <Components.ActionMap.HelpableActionMap object at 0x9bb53150>>,('ColorActions', 'green')) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu-rev2 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8822bu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-atilehd - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-autotimer - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-extensions-bitrate - 2.0+git39+d55ee410+d55ee41490-r1
+enigma2-plugin-extensions-bouquetmakerxtream - 1.72-20260125-git223+b75a6a70+b75a6a78c1-r4
+enigma2-plugin-extensions-cutlisteditor - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-dreamexplorer - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-extensions-dvdplayer - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1777+478d6600+478d66001d-r0
+enigma2-plugin-extensions-epanel - v5.8
+enigma2-plugin-extensions-epgimport - 1.1+git309+6f0d5e70+6f0d5e79fe-r0
+enigma2-plugin-extensions-epgsearch - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-extensions-filecommander - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-imdb - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-extensions-levi45-addon - 10.1-r26
+enigma2-plugin-extensions-levi45-freeserver - 3.6
+enigma2-plugin-extensions-mediaplayer - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-mediascanner - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-oaweather - 4.3
+enigma2-plugin-extensions-openwebif - 2.2.2-git271+bafdea90+bafdea9a45-r0
+enigma2-plugin-extensions-openwebif-themes - 2.2.2-git271+bafdea90+bafdea9a45-r0
+enigma2-plugin-extensions-openwebif-vxg - 2.2.2-git271+bafdea90+bafdea9a45-r0
+enigma2-plugin-extensions-permanentclock-maggy - 1.1
+enigma2-plugin-extensions-pictureplayer - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-programmlistenupdater - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-extensions-simple-zoom-panel - 2.3.4
+enigma2-plugin-extensions-turkvod - 14.00
+enigma2-plugin-extensions-xxxplugin - 1.3
+enigma2-plugin-font-wqy-microhei - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-freeplayer - 1.70.0
+enigma2-plugin-settings-vhannibal.dual.feeds - 1.0+git11472+4c9420a_r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 7.6.0+git2878+afe89d90+afe89d9567-r1
+enigma2-plugin-skins-metrix-atv-fhd-icons - 7.6.0+git2878+afe89d90+afe89d9567-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 7.6.0+git2878+afe89d90+afe89d9567-r1
+enigma2-plugin-softcams-oscam-emu-levi45 - 11945-803
+enigma2-plugin-softcams-oscam-tvsat - 11906
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.5+git1164+6dd527d0+6dd527d1a6-r0
+enigma2-plugin-systemplugins-blindscan - 7.6.0+gitr3959+343ea2e0+343ea2e4c9-r3
+enigma2-plugin-systemplugins-hotplug - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-mphelp - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-systemplugins-multitranscodingsetup - 7.6.0+gitr3959+343ea2e0+343ea2e4c9-r3
+enigma2-plugin-systemplugins-networkbrowser - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-systemplugins-networkwizard - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-positionersetup - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-remotecontrolcode - 7.6.0+gitr3959+343ea2e0+343ea2e4c9-r3
+enigma2-plugin-systemplugins-satfinder - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-softwaremanager - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-toolkit - 7.6.0+gitr7822+3af527a0+3af527a004-r8
+enigma2-plugin-systemplugins-vfdcontrol - 7.6.0+gitr3959+343ea2e0+343ea2e4c9-r3
+enigma2-plugin-systemplugins-videoenhancement - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-videotune - 7.6.0+git34990+889b0950+889b0959a9-r1
+enigma2-plugin-systemplugins-wirelesslan - 7.6.0+git34990+889b0950+889b0959a9-r1
