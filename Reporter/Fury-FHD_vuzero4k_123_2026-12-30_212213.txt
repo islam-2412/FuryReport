@@ -1,0 +1,372 @@
+FuryReport
+============================================================
+User      : 123
+Receiver  : Vu+ Zero4K · OpenATV 8.0.1
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-30 21:22:13
+Kernel    : 4.1.20-1.9
+
+[SYSTEM]
+Uptime    : 4 h 20 min
+Load      : 0.17 0.22 0.22 1/244 21874
+Memory    : 1291 MB total, 1066 MB available
+Swap      : none (free 0 MB)
+Flash     : 2333 MB free of 3569 MB
+CPU temp  : 59 C
+
+[TOP PROCESSES]
+top - 21:22:13 up  4:20,  0 users,  load average: 0.17, 0.22, 0.22
+Tasks: 130 total, 1 running, 129 sleep, 0 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  2.2 us,  6.7 sy,  0.0 ni, 88.9 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :   1291.2 total,    495.1 free,    227.9 used,    593.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   1063.3 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 5005 root      19  -1   42284  10728   8132 S   4.7   0.8   0:06.57 ncam
+    1 root      20   0    1840   1312   1232 S   0.0   0.1   0:01.64 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:01.95 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:02.15 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.05 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.01 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.08 ksoftirqd+
+   15 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+   16 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 khelper
+   17 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs
+   19 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 perf
+  344 root      20   0       0      0      0 S   0.0   0.0   0:00.01 khungtaskd
+  345 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 writeback
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 6
+
+--- 20261230-201624-enigma2-crash.log (2026-12-30 21:16)
+OpenATV Enigma2 crash log
+
+crashdate=Wed Dec 30 20:16:24 2026
+compiledate=Nov 22 2026
+skin=MetrixHD/skin.MySkin.xml
+sourcedate=2026-11-22
+branch=8.0
+rev=36322+b4ac3bd
+component=Enigma2
+
+model=vuzero4k
+machinebuild=vuzero4k
+imageversion=8.0.1
+imagebuild=20261123
+
+kernelcmdline=root=/dev/mmcblk0p7 rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M rw bmem=699m@1317m
+
+nimsockets:
+NIM Socket 0:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(SI2166)
+	Frontend_Device: 0
+	I2C_Device: 2
+
+
+
+20:09:44.2122 [Enigma] Python path is '/usr/lib/enigma2/python'.
+20:09:44.2124 [Enigma] DVB API version 5, DVB API version minor 12.
+20:09:44.2124 [Enigma] Enigma debug level 3.
+20:09:44.2124 [Enigma] sourcedate 2026-11-22 / 8.0 36322+b4ac3bd.
+20:09:59.2246 Traceback (most recent call last):
+20:09:59.2272   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+20:09:59.2273   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+20:09:59.2273   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/plugin.py", line 48, in <module>
+    from Plugins.Extensions.FreeServer.outils.Console3 import Console3
+20:09:59.2274   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/Console3.py", line 14, in <module>
+    from .MyStatus import MyStatus
+20:09:59.2274   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/MyStatus.py", line 27, in <module>
+    from Screens.ServiceInfo import *
+20:09:59.2275 ModuleNotFoundError: No module named 'Screens.ServiceInfo'
+20:09:59.2355   File "/usr/lib/enigma2/python/StartEnigma.py", line 1023, in <module>
+    runScreenTest()  # Start running the first screen.
+20:09:59.2356   File "/usr/lib/enigma2/python/StartEnigma.py", line 447, in runScreenTest
+    plugins.readPluginList(resolveFilename(SCOPE_PLUGINS))
+20:09:59.2356   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+20:09:59.2356   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+20:09:59.2357   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+20:09:59.2357   File "<frozen importlib._bootstrap>", line 1314, in _find_and_load_unlocked
+20:09:59.2357   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+20:09:59.2357   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+20:09:59.2358   File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+20:09:59.2358   File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+20:09:59.2358   File "<frozen importlib._bootstrap_external>", line 763, in exec_module
+20:09:59.2359   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+20:09:59.2359   File "/usr/lib/enigma2/python/Plugins/Extensions/E2Piconizer/__init__.py", line 38, in <module>
+    language.addCallback(localeInit())
+20:09:59.2359   File "/usr/lib/enigma2/python/Components/Language.py", line 34, in addCallback
+20:10:00.2594 2026-12-30 20:10:00,258 - OAWeather - INFO - OAWeather logging initialized
+20:10:00.2616 2026-12-30 20:10:00,260 - OAWeather - INFO - Writable path found: /etc/enigma2/oaweather_fav.json
+20:10:00.2625 2026-12-30 20:10:00,261 - OAWeather - INFO - Using favorite file: /etc/enigma2/oaweather_fav.json
+20:10:00.2641 2026-12-30 20:10:00,263 - OAWeather - INFO - Loaded 1 favorites from JSON
+20:10:00.2650 2026-12-30 20:10:00,264 - OAWeather - ERROR - Error updating config choices: weatherlocation
+20:10:00.2664 2026-12-30 20:10:00,265 - OAWeather - INFO - Loaded 1 favorites from JSON
+20:10:00.2672 2026-12-30 20:10:00,266 - OAWeather - ERROR - Error updating config choices: weatherlocation
+20:10:00.2683 2026-12-30 20:10:00,267 - OAWeather - INFO - Updated config choices
+20:10:00.2694 2026-12-30 20:10:00,268 - OAWeather - INFO - Using WeatherHandler
+20:10:00.2702 2026-12-30 20:10:00,269 - OAWeather - INFO - Python 3 getValid
+20:10:00.2708 2026-12-30 20:10:00,270 - OAWeather - INFO - Python 3 getSkydirs
+20:10:02.5445 2026-12-30 20:10:02,543 - OAWeather - INFO - Updated config choices
+20:10:04.7926 [eDVBPESReader] Created. Opening demux
+20:10:04.7928 [eDVBPESReader] Created. Opening demux
+20:14:53.7120 Traceback (most recent call last):
+20:14:53.7141   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+20:14:53.7142   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+20:14:53.7143   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/plugin.py", line 48, in <module>
+    from Plugins.Extensions.FreeServer.outils.Console3 import Console3
+20:14:53.7143   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/Console3.py", line 14, in <module>
+    from .MyStatus import MyStatus
+20:14:53.7144   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/MyStatus.py", line 27, in <module>
+    from Screens.ServiceInfo import *
+20:14:53.7145 ModuleNotFoundError: No module named 'Screens.ServiceInfo'
+20:16:24.1930 Traceback (most recent call last):
+20:16:24.2002   File "/usr/lib/enigma2/python/StartEnigma.py", line 105, in processDelay
+    callback(*retVal)
+    ~~~~~~~~^^^^^^^^^
+20:16:24.2003   File "/usr/lib/enigma2/python/Plugins/Extensions/EmuInstaller/plugin.py", line 2483, in add_reader_protocol_chosen
+    self.session.open(AddReaderInput, self.selected_softcam,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      protocol, self.add_reader_done)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20:16:24.2004   File "/usr/lib/enigma2/python/StartEnigma.py", line 207, in open
+    dialog = self.current_dialog = self.instantiateDialog(screen, *arguments, **kwargs)
+                                   ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20:16:24.2004   File "/usr/lib/enigma2/python/StartEnigma.py", line 143, in instantiateDialog
+    return self.doInstantiateDialog(screen, arguments, kwargs, self.desktop)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20:16:24.2005   File "/usr/lib/enigma2/python/StartEnigma.py", line 166, in doInstantiateDialog
+    dialog = screen(self, *arguments, **kwargs)  # Create dialog.
+20:16:24.2005   File "/usr/lib/enigma2/python/Plugins/Extensions/EmuInstaller/plugin.py", line 1760, in __init__
+    reader_title = _("Add Reader (%s)") % self.protocol.upper()
+                                          ^^^^^^^^^^^^^
+20:16:24.2006 AttributeError: 'AddReaderInput' object has no attribute 'protocol'
+20:16:24.2008 [ePyObject] (PyObject_CallObject(<bound method Session.processDelay of <__main__.Session object at 0xab79f760>>,()) failed)
+
+--- 20261230-154306-enigma2-crash.log (2026-12-30 16:43)
+OpenATV Enigma2 crash log
+
+crashdate=Wed Dec 30 15:43:06 2026
+compiledate=Nov 22 2026
+skin=MetrixHD/skin.MySkin.xml
+sourcedate=2026-11-22
+branch=8.0
+rev=36322+b4ac3bd
+component=Enigma2
+
+model=vuzero4k
+machinebuild=vuzero4k
+imageversion=8.0.1
+imagebuild=20261123
+
+kernelcmdline=root=/dev/mmcblk0p7 rootfstype=ext4 rootflags=data=journal rootwait rw coherent_pool=2M rw bmem=699m@1317m
+
+nimsockets:
+NIM Socket 0:
+	Type: DVB-S2X
+	Name: Vuplus DVB-S NIM(SI2166)
+	Frontend_Device: 0
+	I2C_Device: 2
+
+
+
+23:53:59.2165 [Enigma] Python path is '/usr/lib/enigma2/python'.
+23:53:59.2167 [Enigma] DVB API version 5, DVB API version minor 12.
+23:53:59.2167 [Enigma] Enigma debug level 3.
+23:53:59.2167 [Enigma] sourcedate 2026-11-22 / 8.0 36322+b4ac3bd.
+23:54:14.5445   File "/usr/lib/enigma2/python/StartEnigma.py", line 1023, in <module>
+    runScreenTest()  # Start running the first screen.
+23:54:14.5446   File "/usr/lib/enigma2/python/StartEnigma.py", line 447, in runScreenTest
+    plugins.readPluginList(resolveFilename(SCOPE_PLUGINS))
+23:54:14.5447   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+23:54:14.5447   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+23:54:14.5447   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+23:54:14.5447   File "<frozen importlib._bootstrap>", line 1314, in _find_and_load_unlocked
+23:54:14.5448   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+23:54:14.5448   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+23:54:14.5448   File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+23:54:14.5449   File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+23:54:14.5449   File "<frozen importlib._bootstrap_external>", line 763, in exec_module
+23:54:14.5449   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+23:54:14.5450   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/__init__.py", line 22, in <module>
+    language.addCallback(localeInit())
+23:54:14.5450   File "/usr/lib/enigma2/python/Components/Language.py", line 34, in addCallback
+23:54:14.7128 Traceback (most recent call last):
+23:54:14.7153   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+23:54:14.7155   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+23:54:14.7155   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/plugin.py", line 48, in <module>
+    from Plugins.Extensions.FreeServer.outils.Console3 import Console3
+23:54:14.7156   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/Console3.py", line 14, in <module>
+    from .MyStatus import MyStatus
+23:54:14.7157   File "/usr/lib/enigma2/python/Plugins/Extensions/FreeServer/outils/MyStatus.py", line 27, in <module>
+    from Screens.ServiceInfo import *
+23:54:14.7158 ModuleNotFoundError: No module named 'Screens.ServiceInfo'
+23:54:14.7239   File "/usr/lib/enigma2/python/StartEnigma.py", line 1023, in <module>
+    runScreenTest()  # Start running the first screen.
+23:54:14.7240   File "/usr/lib/enigma2/python/StartEnigma.py", line 447, in runScreenTest
+    plugins.readPluginList(resolveFilename(SCOPE_PLUGINS))
+23:54:14.7240   File "/usr/lib/enigma2/python/Components/PluginComponent.py", line 67, in readPluginList
+23:54:14.7241   File "/usr/lib/enigma2/python/Tools/Import.py", line 2, in my_import
+23:54:14.7241   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+23:54:14.7241   File "<frozen importlib._bootstrap>", line 1314, in _find_and_load_unlocked
+23:54:14.7241   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+23:54:14.7242   File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+23:54:14.7242   File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+23:54:14.7242   File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+23:54:14.7243   File "<frozen importlib._bootstrap_external>", line 763, in exec_module
+23:54:14.7243   File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+23:54:14.7243   File "/usr/lib/enigma2/python/Plugins/Extensions/E2Piconizer/__init__.py", line 38, in <module>
+    language.addCallback(localeInit())
+23:54:14.7243   File "/usr/lib/enigma2/python/Components/Language.py", line 34, in addCallback
+23:54:17.8543 Traceback (most recent call last):
+23:54:17.8577   File "/usr/lib/enigma2/python/StartEnigma.py", line 72, in __init__
+    plugin.__call__(reason=0, session=self)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+23:54:17.8578   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/plugin.py", line 2678, in sessionstart
+    CCcamPrioMaker.CCPrioMakerAutostart(kwargs["session"])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+23:54:17.8579   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/CCcamPrioMaker.py", line 45, in CCPrioMakerAutostart
+    if config.plugins.ccprio.autostart.value and CCPrioMaker_session and session:
+                                                 ^^^^^^^^^^^^^^^^^^^
+23:54:17.8580 UnboundLocalError: cannot access local variable 'CCPrioMaker_session' where it is not associated with a value
+23:54:18.9417 [eServicePeer] REMOVE Peer vuzero4k
+23:54:20.2292 [eDVBPESReader] Created. Opening demux
+23:54:20.2295 [eDVBPESReader] Created. Opening demux
+15:39:31.5417 [eServicePeer] REMOVE Peer vuzero4k
+15:41:50.9321 [eDVBPESReader] Created. Opening demux
+15:41:50.9323 [eDVBPESReader] Created. Opening demux
+15:42:15.9455 [eDVBPESReader] Created. Opening demux
+15:42:15.9457 [eDVBPESReader] Created. Opening demux
+15:42:19.9431 [eDVBPESReader] Created. Opening demux
+15:42:20.0227 [eDVBPESReader] Created. Opening demux
+15:42:20.0229 [eDVBPESReader] Created. Opening demux
+15:42:20.2492 [RDS] Invalid aac frame
+15:42:20.2493 [RDS] Invalid aac frame
+15:42:20.4630 [RDS] Invalid aac frame
+15:42:20.4631 [RDS] Invalid aac frame
+15:42:20.4631 [RDS] Invalid aac frame
+15:42:20.8897 [RDS] Invalid aac frame
+15:42:21.3163 [RDS] Invalid aac frame
+15:42:21.5300 [RDS] Invalid aac frame
+15:42:21.9568 [RDS] Invalid aac frame
+15:42:21.9569 [RDS] Invalid aac frame
+15:42:22.1700 [RDS] Invalid aac frame
+15:42:22.1701 [RDS] Invalid aac frame
+15:42:22.1701 [RDS] Invalid aac frame
+15:42:22.3837 [RDS] Invalid aac frame
+15:42:22.5972 [RDS] Invalid aac frame
+15:42:23.4760 [eDVBPESReader] Created. Opening demux
+15:42:23.4761 [eDVBPESReader] Created. Opening demux
+15:42:29.7018 [eDVBPESReader] Created. Opening demux
+15:42:29.7020 [eDVBPESReader] Created. Opening demux
+15:42:32.2076 [eDVBPESReader] Created. Opening demux
+15:42:32.2078 [eDVBPESReader] Created. Opening demux
+15:42:36.3420 [eDVBPESReader] Created. Opening demux
+15:42:36.3422 [eDVBPESReader] Created. Opening demux
+15:42:49.9293 [eDVBPESReader] Created. Opening demux
+15:42:49.9295 [eDVBPESReader] Created. Opening demux
+15:43:06.9042 Traceback (most recent call last):
+15:43:06.9073   File "/usr/lib/enigma2/python/Components/ActionMap.py", line 311, in action
+15:43:06.9075   File "/usr/lib/enigma2/python/Components/ActionMap.py", line 277, in action
+15:43:06.9075   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/plugin.py", line 1294, in okClicked
+    self.keyNumberGlobal(self["menu"].getSelectedIndex())
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+15:43:06.9076   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/plugin.py", line 1210, in keyNumberGlobal
+    getPage(self.url + "/servers", self.showCCcamServers, self.getWebpageError)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+15:43:06.9076   File "/usr/lib/enigma2/python/Plugins/Extensions/CCcamInfo/plugin.py", line 209, in getPage
+    callback(data)
+             ^^^^
+15:43:06.9077 UnboundLocalError: cannot access local variable 'data' where it is not associated with a value
+15:43:06.9079 [ePyObject] (PyObject_CallObject(<bound method NumberActionMap.action of <Components.ActionMap.NumberActionMap object at 0xab22f538>>,('CCcamInfoActions', 'ok')) failed)
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-atilehd - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-audiosync - V1.2-git88+ed607d70+ed607d70ae-r0
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-chocholousek-picons - 5.0.240904
+enigma2-plugin-extensions-crashreporter - 0.7-git24+752b4cc0+752b4ccca5-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git53+da0bae20+da0bae214e-r8
+enigma2-plugin-extensions-e2piconizer - 1.22
+enigma2-plugin-extensions-emuinstaller - 2.0.0
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1804+a3769660+a376966b06-r0
+enigma2-plugin-extensions-epgimport - 1.1+git317+7b28eb10+7b28eb1552-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-freeserver - 8.3.8
+enigma2-plugin-extensions-imdb - V1.3-git369+f0df8e70+f0df8e7f8e-r0
+enigma2-plugin-extensions-levi45emulator - 1.4
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-moviesmanager - 1.0
+enigma2-plugin-extensions-oaweather - 4.0
+enigma2-plugin-extensions-opencamview - 2.0.3
+enigma2-plugin-extensions-openwebif - 2.4.1-git389+56bf7840+56bf784a87-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git389+56bf7840+56bf784a87-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-ppanel - V1.0-git29+bb195680+bb195687b3-r0
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-extensions-skyblue422 - 1.1.5
+enigma2-plugin-extensions-skybluebitrate - 1.0.2
+enigma2-plugin-extensions-skyblueiptv - 13.2.7
+enigma2-plugin-extensions-skyblueskins - 1.0.2
+enigma2-plugin-extensions-skybluestore - 0.9.21
+enigma2-plugin-extensions-theweatheriet5 - 5.8
+enigma2-plugin-extensions-weatherplugin - V1.0-git131+cb2a2ea0+cb2a2eafd4-r0
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-settings-defaultsat - 8.0.1+git137+6b809e40+6b809e4e4d-r0
+enigma2-plugin-skincomponents-skinparts-metrixhd-hd75hdpack - 0.0+git49+672fb190+672fb19a8e-r1
+enigma2-plugin-skincomponents-weathercomponent - V1.0-git1+f924b650+f924b6566a-r0
+enigma2-plugin-skins-aglare-fhd - 8.5
+enigma2-plugin-skins-bardo-fhd - 3.7.2
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3020+2c38cb50+2c38cb5907-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3020+2c38cb50+2c38cb5907-r1
+enigma2-plugin-softcams-ncam - V15.8-r0
+enigma2-plugin-softcams-oscam - 11986-emu-r802
+enigma2-plugin-systemplugins-blindscan - V1.0-git435+6b8de230+6b8de231f8-r0
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-commoninterfaceassignment - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-remotecontrolcode - V1.0-git109+46772050+46772051c4-r0
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-serviceapp - 0.5+git224+505bee00+505bee0bce-r7
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36322+b4ac3bd0+b4ac3bd50a-r1
+enigma2-plugin-systemplugins-weathercomponenthandler - V1.1-git10+da9f2050+da9f205746-r0
+packagegroup-oea-enigma2-plugins - 1.0-r0
