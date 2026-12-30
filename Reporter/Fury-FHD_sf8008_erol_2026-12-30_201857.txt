@@ -1,0 +1,106 @@
+FuryReport
+============================================================
+User      : erol
+Receiver  : Octagon SF8008 4K UHD · OpenATV 8.0.1
+Skin      : Fury-FHD 9.2
+Date      : 2026-12-30 20:18:56
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 0 h 4 min
+Load      : 13.47 7.89 3.29 4/282 4603
+Memory    : 914 MB total, 534 MB available
+Swap      : 510 MB (free 510 MB)
+Flash     : 3870 MB free of 7270 MB
+
+[TOP PROCESSES]
+top - 20:18:57 up 4 min,  0 users,  load average: 13,47, 7,89, 3,29
+Tasks: 191 total, 1 running, 178 sleep, 12 d-sleep, 0 stopped, 0 zombie
+%Cpu(s): 11,8 us, 14,3 sy,  0,0 ni, 73,9 id,  0,0 wa,  0,0 hi,  0,0 si,  0,0 st 
+MiB Mem :    914,4 total,    288,8 free,    382,0 used,    265,4 buff/cache     
+MiB Swap:    511,0 total,    511,0 free,      0,0 used.    532,4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 1710 root      20   0  415268  10212   6152 S  22,8   1,1   0:30.11 libreader
+ 2796 root      20   0  587188 170364  41868 S  22,8  18,2   3:12.15 enigma2
+ 4606 root      20   0    8676   4264   2308 R  19,0   0,5   0:00.14 top
+ 1204 root      rt   0       0      0      0 D  11,4   0,0   0:26.28 HI_VPSS_S+
+ 1715 root      rt   0       0      0      0 S   3,8   0,0   0:04.44 HI_VFMW_V+
+ 1716 root      rt   0       0      0      0 S   3,8   0,0   0:03.12 VDH_Distr+
+ 1717 root      20   0       0      0      0 D   3,8   0,0   0:06.78 AoEngineT+
+ 3450 root      20   0       0      0      0 S   3,8   0,0   0:00.21 kdvb-ad-0+
+    1 root      20   0    1836   1356   1276 S   0,0   0,1   0:01.18 init
+    2 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0,0   0,0   0:00.10 ksoftirqd+
+    4 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    5 root       0 -20       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0,0   0,0   0:00.10 kworker/u+
+    7 root      20   0       0      0      0 S   0,0   0,0   0:00.91 rcu_sched
+    8 root      20   0       0      0      0 S   0,0   0,0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0,0   0,0   0:00.13 migration+
+   10 root      rt   0       0      0      0 S   0,0   0,0   0:00.00 watchdog/0
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 0
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8188fu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-atilehd - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-btdevicesmanager - V1.1-git136+7fb54950+7fb5495f16-r0
+enigma2-plugin-extensions-crashreporter - 0.7-git26+ea476d40+ea476d4595-r0
+enigma2-plugin-extensions-cutlisteditor - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-dvdplayer - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-e2iplayer - 2026.12.28.01-git6583+4afc8980+4afc898549-r1
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git61+43c9f680+43c9f68519-r8
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1827+14e54a50+14e54a5d46-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-filecommander - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-imdb - V1.5-git394+58a08c60+58a08c69ce-r0
+enigma2-plugin-extensions-mediaplayer - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-mediascanner - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-openwebif - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-piconbrowser - V1.0-git18+ee0c1840+ee0c184ce8-r0
+enigma2-plugin-extensions-pictureplayer - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-font-wqy-microhei - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-settings-ciefp-42e.39e.28e.23e.19e.16e.13e.9e.7e.4.8e.1.9e.0.8w.5w - 1.1+git363+6ccf54b_r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.0.1+git3037+35008b10+35008b1d70-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.0.1+git3037+35008b10+35008b1d70-r1
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.6-git1226+a4c20090+a4c2009d21-r1
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-systemplugins-hotplug - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-systemplugins-satfinder - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git14+0fe9d130+0fe9d1339d-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+enigma2-plugin-systemplugins-videotune - 8.0.1+git36456+3f4bc9f0+3f4bc9fd9a-r1
+packagegroup-oea-enigma2-plugins - 1.0-r0
