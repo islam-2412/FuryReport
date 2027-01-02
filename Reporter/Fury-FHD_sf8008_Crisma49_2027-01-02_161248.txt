@@ -1,0 +1,136 @@
+FuryReport
+============================================================
+User      : Crisma49
+Receiver  : Octagon SF8008 4K Twin · EGAMI 11.0
+Skin      : Fury-FHD 9.2
+Date      : 2027-01-02 16:12:47
+Kernel    : 4.4.35
+
+[SYSTEM]
+Uptime    : 2 h 1 min
+Load      : 13.66 13.54 13.48 1/347 701
+Memory    : 926 MB total, 505 MB available
+Swap      : none (free 0 MB)
+Flash     : 812 MB free of 1951 MB
+
+[TOP PROCESSES]
+top - 16:12:48 up  2:01,  0 users,  load average: 13,66, 13,54, 13,48
+Tasks: 239 total, 1 running, 225 sleep, 13 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  4,2 us,  6,2 sy,  0,0 ni, 89,6 id,  0,0 wa,  0,0 hi,  0,0 si,  0,0 st 
+MiB Mem :    926,5 total,     26,2 free,    423,9 used,    500,2 buff/cache     
+MiB Swap:      0,0 total,      0,0 free,      0,0 used.    502,6 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  703 root      20   0    7364   4204   2232 R  16,2   0,4   0:00.03 top
+ 1021 root      rt   0       0      0      0 D   8,1   0,0   4:19.60 HI_VPSS_S+
+ 2286 root      20   0       0      0      0 S   8,1   0,0   1:31.11 RTW_CMD_T+
+31776 root      20   0  378940   8332   5572 S   8,1   0,9   0:23.83 libreader
+31782 root      20   0       0      0      0 D   8,1   0,0   0:00.76 HI_WIN_Re+
+31850 root      20   0  622108 180272  43280 S   8,1  19,0   1:15.95 enigma2
+    1 root      20   0    1736   1272   1184 S   0,0   0,1   0:01.18 init
+    2 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0,0   0,0   0:02.49 ksoftirqd+
+    4 root      20   0       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    5 root       0 -20       0      0      0 S   0,0   0,0   0:00.00 kworker/0+
+    7 root      20   0       0      0      0 S   0,0   0,0   0:05.70 rcu_sched
+    8 root      20   0       0      0      0 S   0,0   0,0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0,0   0,0   0:00.10 migration+
+   10 root      rt   0       0      0      0 S   0,0   0,0   0:00.02 watchdog/0
+   11 root      rt   0       0      0      0 S   0,0   0,0   0:00.02 watchdog/1
+   12 root      rt   0       0      0      0 S   0,0   0,0   0:00.11 migration+
+   13 root      20   0       0      0      0 S   0,0   0,0   0:00.27 ksoftirqd+
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 0
+
+[INSTALLED PLUGINS]
+enigma2-plugin-cams-cccam-aarch - 64-2.3.9
+enigma2-plugin-cams-cccam-arm - 2.3.9
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r2
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8188fu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8192cu-rev2 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.5
+enigma2-plugin-extensions-archivczsk - 3.7.0
+enigma2-plugin-extensions-ardmediathek - V1.0-git80+cdd6cc90+cdd6cc9827-r0
+enigma2-plugin-extensions-ardmediathek-dbg - V1.0-git80+cdd6cc90+cdd6cc9827-r0
+enigma2-plugin-extensions-ardmediathek-dev - V1.0-git80+cdd6cc90+cdd6cc9827-r0
+enigma2-plugin-extensions-ardmediathek-src - V1.0-git80+cdd6cc90+cdd6cc9827-r0
+enigma2-plugin-extensions-autostandby - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - 2.0+git39+d55ee410+d55ee41490-r1
+enigma2-plugin-extensions-btdevicesmanager - V1.1-git136+7fb54950+7fb5495f16-r0
+enigma2-plugin-extensions-dvdplayer - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-e2iplayer - 2026.12.28.02-git6583+4afc8980+4afc898549-r0
+enigma2-plugin-extensions-e2iplayer-deps - 1.0+git61+43c9f680+43c9f68519-r7
+enigma2-plugin-extensions-egamiaio - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-egamiboot - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-egamiclearmem - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-egaminews - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-egamipermanentclock - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1827+14e54a50+14e54a5d46-r0
+enigma2-plugin-extensions-epgimport - 1.1+git319+442437a0+442437a1e8-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-estalker - 1.57-20261227-git74+eec5c3e0+eec5c3e00d-r0
+enigma2-plugin-extensions-filecommander - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-levi45-addon - 10.4
+enigma2-plugin-extensions-levi45-freeserver - 3.6
+enigma2-plugin-extensions-levi45emulator - 1.3
+enigma2-plugin-extensions-levi45multicammanager - 10.2-r6
+enigma2-plugin-extensions-linuxsat-panel - 3.0.6
+enigma2-plugin-extensions-mediaplayer - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-mediascanner - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-ngsetting-fhd - 2.9
+enigma2-plugin-extensions-oaweather - 3.1
+enigma2-plugin-extensions-openwebif - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-pictureplayer - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-restartstream - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-extensions-streamlinkproxy - 8.1.2
+enigma2-plugin-extensions-tvmanager - 3.8
+enigma2-plugin-extensions-vavoo - 2.00
+enigma2-plugin-extensions-youtube - git1299+0f48a890+0f48a89429-r0
+enigma2-plugin-extensions-zdfmediathek - V1.0-git67+a5cddea0+a5cddea7f7-r0
+enigma2-plugin-font-wqy-microhei - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-skins-fury-fhd - 9.2-r16
+enigma2-plugin-skins.egami-odreamyfhd - 1.0+git731+be6f7ea0+be6f7ea91a-r54
+enigma2-plugin-softcams-cccam-levi45 - 232
+enigma2-plugin-softcams-ncam - 15.0
+enigma2-plugin-softcams-oscam - 11886-emu-r802
+enigma2-plugin-softcams-oscam-emu-pcsc-levi45 - 12100-803
+enigma2-plugin-softcams-oscam-tvsat - 11906
+enigma2-plugin-softcams-oscamicamall - V.9.1.Update-no-Kitte888
+enigma2-plugin-systemplugins-blindscan - V1.0-git439+539f0450+539f045d51-r0
+enigma2-plugin-systemplugins-cablescan - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-hotplug - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-multitranscodingsetup - V1.0-git103+89a45240+89a452459b-r0
+enigma2-plugin-systemplugins-networkbrowser - V1.0-git330+d900e490+d900e494d7-r0
+enigma2-plugin-systemplugins-networkwizard - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-positionersetup - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-satfinder - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-serviceapp - 0.5+git250+71472b40+71472b4457-r7
+enigma2-plugin-systemplugins-softwaremanager - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-videoenhancement - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-videotune - 11.0+git369+28873d30+28873d31d3-r1
+enigma2-plugin-systemplugins-wirelesslan - 11.0+git369+28873d30+28873d31d3-r1
