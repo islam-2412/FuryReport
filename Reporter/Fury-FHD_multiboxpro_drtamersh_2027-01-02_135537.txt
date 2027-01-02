@@ -1,0 +1,153 @@
+FuryReport
+============================================================
+User      : drtamersh
+Receiver  : NOVALER Multibox 4K PRO · OpenATV 8.1.0~beta
+Skin      : Fury-FHD 9.2
+Date      : 2027-01-02 13:55:37
+Kernel    : 4.4.176
+
+[SYSTEM]
+Uptime    : 0 h 13 min
+Load      : 14.32 13.55 8.41 2/242 5905
+Memory    : 1863 MB total, 1372 MB available
+Swap      : 4002 MB (free 4002 MB)
+Flash     : 117613 MB free of 120375 MB
+CPU temp  : 61 C
+
+[TOP PROCESSES]
+top - 13:55:37 up 13 min,  0 users,  load average: 14.32, 13.55, 8.41
+Tasks: 191 total, 1 running, 176 sleep, 14 d-sleep, 0 stopped, 0 zombie
+%Cpu(s):  3.3 us,  7.7 sy,  0.0 ni, 89.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   1863.0 total,   1035.8 free,    495.0 used,    435.6 buff/cache     
+MiB Swap:   4002.5 total,   4002.5 free,      0.0 used.   1368.0 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 5430 root      20   0  629016 267840  62744 S  13.8  14.0   0:59.68 enigma2
+ 1364 root      rt   0       0      0      0 D   4.6   0.0   0:32.03 HI_VPSS_S+
+ 1527 root      20   0   85008   7496   5524 S   4.6   0.4   0:36.31 exe
+ 1652 root      20   0       0      0      0 D   4.6   0.0   0:14.52 AoEngineT+
+ 5907 root      20   0    6096   3960   2008 R   4.6   0.2   0:00.03 top
+    1 root      20   0    1832   1368   1288 S   0.0   0.1   0:01.19 init
+    2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S   0.0   0.0   0:00.06 ksoftirqd+
+    5 root       0 -20       0      0      0 S   0.0   0.0   0:00.00 kworker/0+
+    6 root      20   0       0      0      0 S   0.0   0.0   0:00.18 kworker/u+
+    7 root      20   0       0      0      0 S   0.0   0.0   0:00.75 rcu_sched
+    8 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_bh
+    9 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   10 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/0
+   11 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 watchdog/1
+   12 root      rt   0       0      0      0 S   0.0   0.0   0:00.00 migration+
+   13 root      20   0       0      0      0 S   0.0   0.0   0:00.02 ksoftirqd+
+   14 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kworker/1+
+
+[LAG LOG]
+(no lag log)
+
+[CRASH LOGS]
+found: 0
+
+[INSTALLED PLUGINS]
+enigma2-plugin-drivers-exfat - 1.0-r0
+enigma2-plugin-drivers-network-usb-ath9k-htc - 1.0-r0
+enigma2-plugin-drivers-network-usb-carl9170 - 1.0-r0
+enigma2-plugin-drivers-network-usb-mt7601u - 1.0-r3
+enigma2-plugin-drivers-network-usb-r8188eu - 1.0-r0
+enigma2-plugin-drivers-network-usb-r8712u - 1.0-r1
+enigma2-plugin-drivers-network-usb-rt2500 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt2800 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rt73 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8187 - 1.0-r0
+enigma2-plugin-drivers-network-usb-rtl8192cu - 1.0-r2
+enigma2-plugin-drivers-network-usb-rtl8192eu - 1.0-r3
+enigma2-plugin-drivers-network-usb-rtl8812au - 1.0-r1
+enigma2-plugin-drivers-network-usb-rtl8821cu - 1.0-r4
+enigma2-plugin-drivers-network-usb-rtl8822cu - 1.0-r1
+enigma2-plugin-drivers-network-usb-zd1211rw - 1.0-r0
+enigma2-plugin-drivers-ntfs-3g - 1.0-r0
+enigma2-plugin-drivers-usbserial - 1.0-r0
+enigma2-plugin-extensions-aifury - 7.2.3
+enigma2-plugin-extensions-ajpanel - v10.8.6
+enigma2-plugin-extensions-alkuds - r280
+enigma2-plugin-extensions-atilehd - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-audiopulse - 1.0.88
+enigma2-plugin-extensions-audioshift - 2.2.0-r1
+enigma2-plugin-extensions-autostartmanager - 3.0
+enigma2-plugin-extensions-autotimer - V1.0-git1140+077bc9d0+077bc9d4db-r0
+enigma2-plugin-extensions-bitrate - V1.0-git50+455a9830+455a9833b3-r0
+enigma2-plugin-extensions-cacheflush-pro - 2.0
+enigma2-plugin-extensions-crashreporter - 0.7-git26+ea476d40+ea476d4595-r0
+enigma2-plugin-extensions-cutlisteditor - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-dvdplayer - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-enhancedmoviecenter - 4.0.+git1832+98ab2d30+98ab2d3611-r0
+enigma2-plugin-extensions-enigma2uninstaller - 1.1
+enigma2-plugin-extensions-epgimport - 1.1+git319+442437a0+442437a1e8-r0
+enigma2-plugin-extensions-epgsearch - V1.0-git361+33a69bd0+33a69bdc47-r0
+enigma2-plugin-extensions-epgtarek - 1.0.5
+enigma2-plugin-extensions-epgtranslatorng - 1.0-r0
+enigma2-plugin-extensions-filecommander - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-furybiss - 7.3
+enigma2-plugin-extensions-furycaster - 3.0
+enigma2-plugin-extensions-furylink - 1.3
+enigma2-plugin-extensions-imdb - V1.5-git394+58a08c60+58a08c69ce-r0
+enigma2-plugin-extensions-infobarweather - 0.18
+enigma2-plugin-extensions-ipaudio7 - 2.0-R1
+enigma2-plugin-extensions-ipaudioplus - 2.6.0
+enigma2-plugin-extensions-ipaudiopro - 2.5
+enigma2-plugin-extensions-ipstreamer - 1.4.0
+enigma2-plugin-extensions-kanasa - 0.8.61
+enigma2-plugin-extensions-keyboardmap - 3.8
+enigma2-plugin-extensions-livefeed - 1.1.0-r0
+enigma2-plugin-extensions-mediaplayer - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-mediascanner - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-mixaudio - 1.0-r20261226-1808
+enigma2-plugin-extensions-myhits - 2.1.0
+enigma2-plugin-extensions-mystreamer - 1.2.0
+enigma2-plugin-extensions-mytranslator - 1.85
+enigma2-plugin-extensions-novalerstore-py3.14 - 5.0-r0
+enigma2-plugin-extensions-online4techpanel - 1.9.12-إصلاحشكلكروتالاسكينات:الاسمكاملعلىسطرينمنغيرمايغطيزرارالتثبيت-إصلاحالقائمةالجانبية:إلغاءالمربعالأسودوتوسيطأسماءالأقساموالأزرار
+enigma2-plugin-extensions-openwebif - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-openwebif-themes - 2.4.1-git420+15819120+15819124b4-r0
+enigma2-plugin-extensions-pictureplayer - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-programmlistenupdater - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-extensions-qurankareem - 2.1.0
+enigma2-plugin-extensions-satelliweblivefeeds - 3.4-r4
+enigma2-plugin-extensions-servercoloring - 6.0
+enigma2-plugin-extensions-signalmeterfirebase - 1.14.0
+enigma2-plugin-extensions-skyblue422 - 1.1.5
+enigma2-plugin-extensions-skyblueaudiosync - 2.0.10
+enigma2-plugin-extensions-skybluefeedbiss - 3.5-r0
+enigma2-plugin-extensions-skybluesignal - 1.4.9
+enigma2-plugin-extensions-skybluestore - 0.9.21
+enigma2-plugin-extensions-systemtools - V0.7-git34+6dcf8e30+6dcf8e36ad-r0
+enigma2-plugin-extensions-thamermychannels - 1.18.7
+enigma2-plugin-extensions-thamerpanel - 2.1.0
+enigma2-plugin-extensions-theweatheriet5 - 6.0
+enigma2-plugin-extensions-timeshiftpro - 66-rel
+enigma2-plugin-extensions-tiviepg - 1.0.27
+enigma2-plugin-extensions-ultraaudio - 1.0.39
+enigma2-plugin-extensions-ultrastalker - 9.4.0
+enigma2-plugin-extensions-xmlupdatebyiet5 - 1.6
+enigma2-plugin-font-wqy-microhei - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-settings-defaultsat - 8.1.0~beta+git138+58c4ef10+58c4ef19ed-r0
+enigma2-plugin-skins-fury-fhd - 9.2-r14
+enigma2-plugin-skins-metrix-atv - 8.1.0~beta+git3142+38a3b8c0+38a3b8ced3-r1
+enigma2-plugin-skins-metrix-atv-weather-icons - 8.1.0~beta+git3142+38a3b8c0+38a3b8ced3-r1
+enigma2-plugin-skins-thamernavyblue - 1.1.169
+enigma2-plugin-skins-xDreamy - 7.6.0
+enigma2-plugin-softcams-ncam - V15.8-r0
+enigma2-plugin-softcams-oscam-emu-pcsc-levi45 - 12100-803
+enigma2-plugin-systemplugins-autobouquetsmaker - 3.6-git1226+a4c20090+a4c2009d21-r1
+enigma2-plugin-systemplugins-blindscan - V1.0-git440+9a11e700+9a11e70bc1-r0
+enigma2-plugin-systemplugins-cablescan - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-systemplugins-hotplug - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-systemplugins-mphelp - V1.0-git95+632eb4c0+632eb4cfa7-r0
+enigma2-plugin-systemplugins-positionersetup - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-systemplugins-satfinder - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-systemplugins-serviceapp - V0.7.2-git250+71472b4-r8
+enigma2-plugin-systemplugins-servicehisilicon - git27+b8fe9b40+b8fe9b44d9-r3
+enigma2-plugin-systemplugins-toolkit - V1.0-git24+c891f390+c891f398db-r0
+enigma2-plugin-systemplugins-transcodingsettings - V0.0-git14+0fe9d130+0fe9d1339d-r0
+enigma2-plugin-systemplugins-videoenhancement - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+enigma2-plugin-systemplugins-videotune - 8.1.0~beta+git36676+f8254ce0+f8254ce458-r1
+packagegroup-oea-enigma2-plugins - 1.0-r0
